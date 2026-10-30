@@ -1,0 +1,49 @@
+{
+  "date": "2026-10-30",
+  "host_label": "ekin",
+  "baseline_commit": "19ae831ccb522af8e66cad73677655d6e676d764",
+  "branch_at_execution": "hipeac-study",
+  "evidence_source": "User-supplied terminal transcripts; not independently executed by the assistant",
+  "original_log_directory": "/home/ekin/Desktop/hipeac/hipeac-results/ekin/baseline",
+  "environment": {
+    "os": "Ubuntu 22.04.5 LTS",
+    "kernel": "6.8.0-138-generic",
+    "architecture": "x86_64",
+    "cpu": "13th Gen Intel(R) Core(TM) i5-1335U",
+    "reported_cores": 10,
+    "logical_cpus": 12,
+    "reported_usable_ram": "30Gi",
+    "gcc": "11.4.0",
+    "make": "4.3",
+    "python": "3.10.12"
+  },
+  "build": {
+    "standard": "C++17",
+    "optimization": "-O3",
+    "parallel_jobs": 4,
+    "compile_time_pim_target": "PIM_DEVICE_NONE"
+  },
+  "simulation": {
+    "device": "PIM_FUNCTIONAL",
+    "target": "PIM_DEVICE_BANK_LEVEL",
+    "launcher_target": 3,
+    "memory_config": "configs/taco/DDR4_8Gb_x16_3200.ini",
+    "num_ranks": 1,
+    "banks_per_rank": 128,
+    "subarrays_per_bank": 32,
+    "rows_per_subarray": 1024,
+    "cols_per_subarray": 8192,
+    "max_threads": 4,
+    "load_balanced": true,
+    "verification_enabled": true
+  },
+  "process_exit_codes": null,
+  "simulator_wall_seconds": null,
+  "post_build_working_tree_status": "not supplied",
+  "limitations": [
+    "Three small smoke cases only",
+    "AXPY/GEMM pass evidence is absence of mismatch output with verification enabled",
+    "Modeled performance/energy are separate from host simulator runtime",
+    "No physical PIM validation"
+  ]
+}
