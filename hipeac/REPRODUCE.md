@@ -45,7 +45,7 @@ Use the same environment/toolchain record as the archived environment.txt, or co
 
 ## Next: LPDDR4, GDDR5 and HBM2
 
-These checks have not been run in the recorded evidence yet.
+The first nine runs are recorded under results/20261030T043406Z-ekin-memory-smoke. Their functional checks passed; LPDDR/GDDR energy results require the correction described below. Repeat into a new directory after rebuilding the corrected model.
 
 ```bash
 set -o pipefail
@@ -81,3 +81,33 @@ The loop stops on a failing process/pipeline status. Numerical mismatches still 
 Expected evidence: GEMV prints Correct Answer!!; GEMM reaches Starting verification......; AXPY/GEMM report no Wrong answer, Incorrect Result, Abort, PIM-Error or assertion failure. All cases must reach their final statistics. The three kernels should copy 12288, 8448 and 17408 bytes in total, respectively, for these fixed cases.
 
 Save verified results and failures with their revision and settings. Keep modeled copy/command runtimes separate from simulator wall time.
+
+## Activation-energy correction and regression
+
+The separate correction changes the IDD0 multiplier from tRP to tRAS in the LPDDR and GDDR activation getters. It aligns them with DDR/HBM and the existing combined getter. This repairs internal consistency; timing-unit conventions and physical energy calibration remain separate audit work.
+
+After applying the correction and recording the code revision, force a clean rebuild: the original library Makefile does not list headers as object dependencies.
+
+```bash
+make -C libpimeval clean
+make -C libpimeval -j4
+make -C PIMbench/axpy/PIM -j4
+make -C PIMbench/gemv/PIM -j4
+make -C PIMbench/gemm/PIM -j4
+```
+
+Run the diagnostic added by the correction patch:
+
+```bash
+g++ -std=c++17 -O2 -Ilibpimeval/src \\
+    hipeac/diagnostics/check_activation_energy.cpp \\
+    -Llibpimeval/lib -lpimeval -o /tmp/hipeac-check-activation-energy
+
+/tmp/hipeac-check-activation-energy \\
+    configs/taco/DDR4_8Gb_x16_3200.ini \\
+    configs/lpddr/LPDDR4_8Gb_x16_2400.ini \\
+    configs/gddr/GDDR5_8Gb_x32.ini \\
+    configs/hbm/HBM2_8Gb_x128.ini
+```
+
+Expected after correction: nonnegative=1 and consistent=1 for all four profiles, exit status zero. The original model fails these checks for LPDDR4 and GDDR5. Repeat both workload sections above; check numerical outputs, timing/traffic stability and corrected energy separately. The parameter diagnostic alone does not replace those end-to-end checks.

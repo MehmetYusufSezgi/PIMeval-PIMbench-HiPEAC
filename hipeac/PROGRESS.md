@@ -51,12 +51,37 @@ Evidence: [results/2026-10-30-ekin-ddr4](results/2026-10-30-ekin-ddr4). Reported
 
 This record adds documentation and test evidence; no simulator, benchmark or memory-profile source changes had been made at the time of these runs.
 
+## 2026-10-30 — LPDDR4/GDDR5/HBM2 smoke checks and energy anomaly
+
+Evidence: [results/20261030T043406Z-ekin-memory-smoke](results/20261030T043406Z-ekin-memory-smoke), executed at revision 9d0ab1da1150b6f431812fa4458bfe30253d75df (study records added; simulator source unchanged from the original baseline).
+
+- All nine expected runs are present. Their recorded pipefail pipeline statuses are zero; no numerical mismatch/error was reported.
+- Each GEMV printed Correct Answer!!; each GEMM reached its verification stage.
+- Geometry, thread count, load balancing, copied bytes and PIM command counts match the DDR4 cases.
+- Saved profile timings agree with the reported row-read and tCCD values; copy times agree with the current rank-bandwidth equation to printed precision.
+- Source working-tree status at execution shows only the new results directory as untracked.
+- [smoke-comparison-2026-10-30.csv](results/smoke-comparison-2026-10-30.csv) combines the three DDR4 cases and nine new cases. Raw energy values are preserved and explicitly flagged.
+
+| Profile | AXPY: copy + commands (µs) | GEMV: copy + commands (µs) | GEMM: copy + commands (µs) | Energy status |
+| --- | --- | --- | --- | --- |
+| DDR4 | 0.622 | 5.237 | 39.753 | Nonnegative; physical accuracy not validated |
+| LPDDR4 | 0.584 | 4.455 | 33.654 | Activation formula inconsistent |
+| GDDR5 | 0.615 | 5.629 | 43.145 | Negative command energy in all three cases |
+| HBM2 | 0.197 | 4.879 | 38.737 | Nonnegative; physical accuracy not validated |
+
+These are sums of rounded analytical copy and PIM command times. They exclude unreported host work/invocation overhead, and are not broad workload performance conclusions.
+
+Concrete issue: LPDDR and GDDR activation-energy getters multiply IDD0 by tRP while DDR/HBM use tRAS. For the supplied profiles this makes activation negative and breaks the identity activation + precharge = combined activation/precharge. The bank-level model consumes the split getters. See [findings/activation-energy-2026-10-30.md](findings/activation-energy-2026-10-30.md).
+
+The unmodified results are retained. A separate two-line correction and regression diagnostic are prepared; clean rebuilding and end-to-end reruns on the user PC are pending. No energy-efficiency ranking for LPDDR/GDDR should use the original figures.
+
 ## Current status
 
 - [x] W1-01: PC environment, original builds and first bounded DDR4 correctness checks recorded on the Ekin PC.
 - [ ] W1-04: Complete the four-profile parameter/provenance and transfer-equation audit.
 - [ ] W1-06: Define the full size/resource comparison matrix and repeatable result collection.
-- [ ] W2-03: Verify all three kernels on LPDDR4, GDDR5 and HBM2 before larger experiments.
+- [x] W2-03: Initial functional smoke checks complete for all three kernels on LPDDR4, GDDR5 and HBM2.
+- [ ] Correct the LPDDR/GDDR activation-energy inconsistency, clean rebuild, and rerun the small cases before energy comparisons.
 - [ ] Main experiments, report and late Jetson reproduction.
 
 ## Findings to carry forward
@@ -69,4 +94,4 @@ This record adds documentation and test evidence; no simulator, benchmark or mem
 
 ## Next session
 
-Run the same small cases on the three remaining profiles using REPRODUCE.md. Save the raw output inside hipeac/results/, check verification and copied-byte totals, then add a dated result entry before selecting larger workloads.
+Apply the separate activation-energy correction, clean rebuild the library and three executables (the library Makefile does not track header dependencies), run the energy diagnostic, then repeat the DDR4 and other-profile checks with new timestamped logs. Keep the original evidence above.
