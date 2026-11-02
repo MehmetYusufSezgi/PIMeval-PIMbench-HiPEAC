@@ -1,0 +1,10 @@
+ M hipeac/PROGRESS.md
+ M hipeac/README.md
+ M hipeac/REPRODUCE.md
+ M hipeac/findings/activation-energy-2026-10-30.md
+ M libpimeval/src/pimParamsGDDRDram.h
+ M libpimeval/src/pimParamsLPDDRDram.h
+?? hipeac/diagnostics/
+?? hipeac/results/20261102T035818Z-ekin-energy-check/
+?? hipeac/results/20261102T040725003575Z-energy-regression/
+?? hipeac/scripts/

@@ -1,0 +1,5 @@
+profile,activate,precharge,sum,combined,nonnegative,consistent,rank_bw,row_read_ns,tccd_s_ns
+configs/taco/DDR4_8Gb_x16_3200.ini,2433.6,1531.2,3964.8,3964.8,1,1,25.6,46.62,2.52
+configs/lpddr/LPDDR4_8Gb_x16_2400.ini,1267.2,828,2095.2,2095.2,1,1,25.6,39.01,3.32
+configs/gddr/GDDR5_8Gb_x32.ini,840,396,1236,1236,1,1,25.6,53.36,1.334
+configs/hbm/HBM2_8Gb_x128.ini,396.000030518,420.000030518,816.000061035,816.000061035,1,1,285,47,2

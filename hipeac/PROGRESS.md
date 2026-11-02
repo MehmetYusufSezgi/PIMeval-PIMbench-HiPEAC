@@ -10,7 +10,7 @@
 - Target: full report draft by 20 November 2026; supervisor handoff by 22 November; feedback and submission by 30 November.
 - Original upstream: https://github.com/UVA-LavaLab/PIMeval-PIMbench
 - Baseline commit: 19ae831ccb522af8e66cad73677655d6e676d764.
-- Working fork: https://github.com/MehmetYusufSezgi/PIMeval-PIMbench-HiPEAC
+- Working repository: https://github.com/MehmetYusufSezgi/PIMeval-PIMbench-HiPEAC (now private, as reported on 2 November).
 - Working branch: hipeac-study.
 
 LPDDR/GDDR support already exists in the paper and public code. The paper omits their detailed evaluation (section 10, page 22). Effective transfer bandwidth, invocation overhead and resident-data reuse are already discussed. Our claims must distinguish reproduction/additional evaluation from a new implementation or model.
@@ -75,13 +75,41 @@ Concrete issue: LPDDR and GDDR activation-energy getters multiply IDD0 by tRP wh
 
 The unmodified results are retained. A separate two-line correction and regression diagnostic are prepared; clean rebuilding and end-to-end reruns on the user PC are pending. No energy-efficiency ranking for LPDDR/GDDR should use the original figures.
 
+## 2026-11-02 — Correction applied and PC parameter check passed
+
+Based on the supplied Ekin PC terminal output:
+
+- Applied the two activation-energy corrections and added the C++ parameter diagnostic on hipeac-study.
+- Clean rebuilt libpimeval and rebuilt AXPY, GEMV and GEMM with the original optimized build settings.
+- Compiled and ran the diagnostic on all four memory profiles. Every profile reported nonnegative=1 and consistent=1; the command completed successfully.
+- LPDDR4 activation changed from -364.8 to 1267.2; GDDR5 changed from -2568 to 840, in the getters' existing model units. Activation + precharge now equals the combined getter.
+- DDR4/HBM2 values and all four reported bandwidth/row-read/tCCD values match the earlier diagnostic.
+
+Direct captures were saved on the PC under [results/20261102T035818Z-ekin-energy-check](results/20261102T035818Z-ekin-energy-check). The source parent revision is in that directory's parent-commit.txt; the correction was still a working-tree change during the check. The raw captures have not been independently downloaded for review; the terminal transcript establishes this entry.
+
+The 12 corrected workload reruns remain pending. A new [runner](scripts/run_energy_regression.py) compares their numerical-verification evidence, traffic, command counts, rounded modeled times and energy against the original raw logs. The runner also records simulator wall time separately. Neither the parameter check nor this bounded regression establishes physical energy accuracy.
+
+## 2026-11-02 — Corrected workload regression passed: 12/12
+
+The supplied Ekin PC terminal output from scripts/run_energy_regression.py reports 12/12 cases passed. Actual run directory: [results/20261102T040725003575Z-energy-regression](results/20261102T040725003575Z-energy-regression). This entry reviews the runner's console summary; the raw captures/validation JSON remain on the PC and have not been independently downloaded.
+
+- All three fixed-size kernels passed the runner's existing-verifier output checks for all four profiles, with zero launcher status and completed statistics.
+- Expected copied bytes and command counts matched. Modeled copy/command times and copy energy matched their original values at printed precision.
+- DDR4/HBM2 PIM-command energies were unchanged in all six reference cases.
+- LPDDR4 PIM-command energies increased to 0.001127 mJ (AXPY), 0.036247 mJ (GEMV), and 0.219827 mJ (GEMM).
+- GDDR5 PIM-command energies changed from negative values to 0.000706 mJ (AXPY), 0.022700 mJ (GEMV), and 0.140371 mJ (GEMM).
+- The runner checked the INIs against the original baseline before execution and captured revision/working changes, hashes, configurations, commands, logs, exit statuses, summary.csv and validation.json in the new directory.
+
+Detailed energy comparison: [findings/activation-energy-regression-2026-11-02.md](findings/activation-energy-regression-2026-11-02.md). The correction and bounded regression are ready to commit with their evidence. This is a validated internal consistency correction for these cases, not a performance optimization or physical calibration. The dimensional/provenance audit and main size/resource experiments remain pending.
+
 ## Current status
 
 - [x] W1-01: PC environment, original builds and first bounded DDR4 correctness checks recorded on the Ekin PC.
 - [ ] W1-04: Complete the four-profile parameter/provenance and transfer-equation audit.
 - [ ] W1-06: Define the full size/resource comparison matrix and repeatable result collection.
 - [x] W2-03: Initial functional smoke checks complete for all three kernels on LPDDR4, GDDR5 and HBM2.
-- [ ] Correct the LPDDR/GDDR activation-energy inconsistency, clean rebuild, and rerun the small cases before energy comparisons.
+- [x] Apply the activation-energy correction, clean rebuild and pass the four-profile parameter diagnostic on the Ekin PC.
+- [x] Rerun the 12 small workload cases and compare timing, traffic, verification evidence and energy; 12/12 passed on the Ekin PC.
 - [ ] Main experiments, report and late Jetson reproduction.
 
 ## Findings to carry forward
@@ -94,4 +122,4 @@ The unmodified results are retained. A separate two-line correction and regressi
 
 ## Next session
 
-Apply the separate activation-energy correction, clean rebuild the library and three executables (the library Makefile does not track header dependencies), run the energy diagnostic, then repeat the DDR4 and other-profile checks with new timestamped logs. Keep the original evidence above.
+Commit the two-header correction, diagnostic, runner, progress/findings and both new Ekin validation directories. Then complete W1-04: audit timing/energy units, profile provenance, bandwidth defaults and resource assumptions before choosing the main size/resource comparison matrix. Preserve the original results and keep physical-energy claims pending that audit.

@@ -33,10 +33,10 @@ Replace IDD0 * tRP with IDD0 * tRAS in those two activation getters, matching DD
 
 This is not a new PIM architecture, pipeline or bandwidth model. It repairs the parameter algebra required by the existing LPDDR/GDDR study. It does not finish the power-parameter provenance audit or prove physical accuracy; do not clamp negative output or silently overwrite the old results.
 
-## Remaining validation
+## Validation status
 
-1. Apply the separate correction and commit its revision.
-2. Clean rebuild libpimeval: its current Makefile does not track header dependencies. Rebuild all three executables.
-3. Run the parameter diagnostic on the PC.
-4. Repeat the four-profile workload smoke cases into fresh timestamped directories; verify numerical answers and unchanged traffic/timing, then compare energy.
-5. Complete timing-unit, current-measurement condition and physical profile/provenance checks before energy-efficiency claims.
+Update, 2 November 2026: the supplied Ekin PC terminal output confirms application of the correction, a clean library rebuild, rebuilding all three workloads, and a passing four-profile parameter diagnostic. Direct logs were saved under ../results/20261102T035818Z-ekin-energy-check/. LPDDR4/GDDR5 activation values now read 1267.2/840, and both nonnegative and consistency flags are 1 for all profiles. End-to-end corrected workload runs and the dimensional/provenance audit remain pending. The automated runner is ../scripts/run_energy_regression.py.
+
+Subsequent update, 2 November 2026: the Ekin PC workload regression reports 12/12 passed under ../results/20261102T040725003575Z-energy-regression/. DDR4/HBM2 command energies were unchanged; all three LPDDR4 energies increased and all three GDDR5 energies became positive. Traffic, command counts, modeled times and copy energy matched at printed precision, and the original-verifier output checks passed. See [the workload comparison](activation-energy-regression-2026-11-02.md). This update is based on the supplied runner console output; raw files remain on the PC.
+
+Remaining: commit the correction with its recorded evidence; complete timing-unit, current-measurement condition and physical profile/provenance checks before energy-efficiency claims. Wider inputs and architectures are not covered by this 12-case regression.

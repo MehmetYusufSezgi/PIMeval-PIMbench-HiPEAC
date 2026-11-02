@@ -99,15 +99,33 @@ make -C PIMbench/gemm/PIM -j4
 Run the diagnostic added by the correction patch:
 
 ```bash
-g++ -std=c++17 -O2 -Ilibpimeval/src \\
-    hipeac/diagnostics/check_activation_energy.cpp \\
+g++ -std=c++17 -O2 -Ilibpimeval/src \
+    hipeac/diagnostics/check_activation_energy.cpp \
     -Llibpimeval/lib -lpimeval -o /tmp/hipeac-check-activation-energy
 
-/tmp/hipeac-check-activation-energy \\
-    configs/taco/DDR4_8Gb_x16_3200.ini \\
-    configs/lpddr/LPDDR4_8Gb_x16_2400.ini \\
-    configs/gddr/GDDR5_8Gb_x32.ini \\
+/tmp/hipeac-check-activation-energy \
+    configs/taco/DDR4_8Gb_x16_3200.ini \
+    configs/lpddr/LPDDR4_8Gb_x16_2400.ini \
+    configs/gddr/GDDR5_8Gb_x32.ini \
     configs/hbm/HBM2_8Gb_x128.ini
 ```
 
 Expected after correction: nonnegative=1 and consistent=1 for all four profiles, exit status zero. The original model fails these checks for LPDDR4 and GDDR5. Repeat both workload sections above; check numerical outputs, timing/traffic stability and corrected energy separately. The parameter diagnostic alone does not replace those end-to-end checks.
+
+## Automated corrected-workload regression
+
+The clean rebuild and parameter check passed on the Ekin PC on 2 November 2026. After that rebuild, use the fixed smoke runner in place of manually repeating the earlier workload loops. It requires Python 3.8 or later and only the standard library; the Ekin PC has Python 3.10.
+
+```bash
+python3 hipeac/scripts/run_energy_regression.py
+```
+
+The runner executes AXPY 1024, GEMV 64 x 32 and GEMM (32 x 16) x (16 x 8) for DDR4, LPDDR4, GDDR5 and HBM2, using target 3, the original geometry, four simulator threads and verification enabled. It checks that the four INIs match the pinned baseline before running. Original raw logs under results/2026-10-30-ekin-ddr4 and results/20261030T043406Z-ekin-memory-smoke must be present.
+
+Expected: 12/12 cases pass. For each case it requires zero launcher status, expected verification/configuration markers, no printed numerical mismatch, expected traffic/command counts, and completed statistics. It compares modeled times and copy energy exactly at their printed precision. DDR4/HBM2 command energy should be unchanged; LPDDR4/GDDR5 command energy should increase and all new total command energies should be nonnegative. AXPY/GEMM verification evidence is still limited to their original verifiers' output.
+
+Each run creates a fresh UTC timestamped results directory with the source parent revision, working-tree diff, source/binary/config/baseline hashes, INI snapshots, exact commands, raw logs, exit statuses, per-case validation.json and summary.csv. A copy of the runner is included. Simulator wall time is measured separately from analytical copy/command time. Existing results are never overwritten. A nonzero runner exit or fewer than 12 passing cases requires inspection before claiming success.
+
+The runner captures uncommitted source changes as well as the parent commit. It does not rebuild, commit, push, update PROGRESS.md automatically or establish physical energy calibration. Save its outcome and review the logs before the next commit.
+
+Runner validation in the assistant environment: parsed all 12 original logs, then exercised simulated successful output and deliberate negative-energy, zero-exit numerical-mismatch, timing-change, reference-energy-change and missing-statistics cases. Each injected fault caused a failure. A modified INI was rejected before execution. These checks validate the collection/comparison tool; they are not actual corrected PIM workload runs on either PC.

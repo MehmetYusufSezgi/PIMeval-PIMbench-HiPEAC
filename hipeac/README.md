@@ -5,6 +5,7 @@ This directory tracks the LPDDR/GDDR evaluation and its reproduction on differen
 - [PROGRESS.md](PROGRESS.md): completed work, decisions, pending work and limitations.
 - [results/2026-10-30-ekin-ddr4/](results/2026-10-30-ekin-ddr4/): the first verified DDR4 smoke checks on the Ekin PC.
 - [REPRODUCE.md](REPRODUCE.md): build and verification commands, plus the next LPDDR4/GDDR5/HBM2 checks.
+- [scripts/run_energy_regression.py](scripts/run_energy_regression.py): rerun the 12 bounded cases after the activation-energy correction and compare with the original logs.
 
 ## Recording future work
 

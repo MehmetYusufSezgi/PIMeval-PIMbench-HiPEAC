@@ -1,0 +1,164 @@
+{
+  "expected_cases": 12,
+  "observed_cases": 12,
+  "passed_cases": 12,
+  "cases": [
+    {
+      "case": "axpy-ddr4",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.020472907000112173,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "reference_command_energy_unchanged": true
+      },
+      "passed": true
+    },
+    {
+      "case": "gemv-ddr4",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.018488411999896925,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "reference_command_energy_unchanged": true
+      },
+      "passed": true
+    },
+    {
+      "case": "gemm-ddr4",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.02072682200014242,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "reference_command_energy_unchanged": true
+      },
+      "passed": true
+    },
+    {
+      "case": "axpy-lpddr4",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.020004143999813095,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "corrected_command_energy_increased": true
+      },
+      "passed": true
+    },
+    {
+      "case": "gemv-lpddr4",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.02241977499988934,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "corrected_command_energy_increased": true
+      },
+      "passed": true
+    },
+    {
+      "case": "gemm-lpddr4",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.019731708000108483,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "corrected_command_energy_increased": true
+      },
+      "passed": true
+    },
+    {
+      "case": "axpy-gddr5",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.022570948000065982,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "corrected_command_energy_increased": true
+      },
+      "passed": true
+    },
+    {
+      "case": "gemv-gddr5",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.022991598999851703,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "corrected_command_energy_increased": true
+      },
+      "passed": true
+    },
+    {
+      "case": "gemm-gddr5",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.021409587000107422,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "corrected_command_energy_increased": true
+      },
+      "passed": true
+    },
+    {
+      "case": "axpy-hbm2",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.015070700999785913,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "reference_command_energy_unchanged": true
+      },
+      "passed": true
+    },
+    {
+      "case": "gemv-hbm2",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.02297940399989784,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "reference_command_energy_unchanged": true
+      },
+      "passed": true
+    },
+    {
+      "case": "gemm-hbm2",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.021177827999963483,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "reference_command_energy_unchanged": true
+      },
+      "passed": true
+    }
+  ],
+  "scope": "Bounded regression; no claim of physical energy calibration"
+}
