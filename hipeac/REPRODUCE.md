@@ -129,3 +129,43 @@ Each run creates a fresh UTC timestamped results directory with the source paren
 The runner captures uncommitted source changes as well as the parent commit. It does not rebuild, commit, push, update PROGRESS.md automatically or establish physical energy calibration. Save its outcome and review the logs before the next commit.
 
 Runner validation in the assistant environment: parsed all 12 original logs, then exercised simulated successful output and deliberate negative-energy, zero-exit numerical-mismatch, timing-change, reference-energy-change and missing-statistics cases. Each injected fault caused a failure. A modified INI was rejected before execution. These checks validate the collection/comparison tool; they are not actual corrected PIM workload runs on either PC.
+
+## Current-checkout parameter audit
+
+After the completed clean rebuild, collect the expanded parameter table and unit-sensitivity observations:
+
+```bash
+python3 hipeac/scripts/audit_memory_parameters.py
+```
+
+This compiles the new C++ inspector against the current library and saves a fresh results directory. Four original profiles and four temporary copies with doubled tCK are inspected. Production profiles and simulator source are unchanged. An exit status of zero means the collection completed; it does not clear the open energy-unit/provenance questions. See findings/memory-parameter-audit-2026-11-02.md for interpretation. Preserve the collector output together with its actual private source revision before any further model changes.
+
+## Separate activation/precharge clock-unit correction
+
+The Ekin audit recorded at results/20261102T044229042932Z-parameter-audit reproduced the missing clock dependence in all four activation/precharge parameter classes. A separate candidate multiplies the three affected energy getters by tCK. After applying that candidate:
+
+```bash
+bash hipeac/scripts/check_clock_energy_fix.sh \
+    hipeac/results/20261102T044229042932Z-parameter-audit
+```
+
+This clean rebuilds the library and the three executables, retaining build logs and exit statuses, then invokes the audit with --compare-to. Expected: all four row-read and combined ACT/PRE ratios are 2, and the eight-row clock-unit comparison reports PASS. It checks the converted components against the old values times tCK, unchanged timing/bandwidth/read-write/background getters and original INI fields, nonnegativity and the sum identity. Outputs remain in fresh timestamped directories.
+
+After that clean rebuild, use the clock-specific workload comparison against the November 2 first-fix capture.
+
+```bash
+python3 -B hipeac/scripts/run_energy_regression.py --clock-fix
+```
+
+Expected: 12/12 cases pass. This mode predicts the change in PIM-command energy from the activation/precharge terms, with exact printed agreement for HBM2. The Ekin evidence is under [results/20261105T041851710339Z-clock-energy-regression](results/20261105T041851710339Z-clock-energy-regression).
+
+## Size and bank-count comparison
+
+With the same clean both-fixes build, the default pilot runs 36 cases. The `large-64` tier runs the 12 additional cases at 65,536 outputs and 64 banks.
+
+```bash
+python3 -B hipeac/scripts/run_size_pilot.py
+python3 -B hipeac/scripts/run_size_pilot.py --tier large-64
+```
+
+Each invocation writes a fresh capture. The completed Ekin pilot is under [results/20261105T042535409674Z-size-pilot](results/20261105T042535409674Z-size-pilot). See the [pilot findings and copy audit](findings/clock-regression-copy-audit-and-size-pilot-2026-11-05.md) for workload shapes, the transfer-energy limitation and the expected command-time scaling.

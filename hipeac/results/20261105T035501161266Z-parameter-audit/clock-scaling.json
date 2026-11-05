@@ -1,0 +1,38 @@
+{
+  "ddr4": {
+    "tck_ns_ratio": 2.0,
+    "row_read_ns_ratio": 2.0,
+    "activate_raw_ratio": 2.0,
+    "precharge_raw_ratio": 2.0,
+    "actpre_raw_ratio": 2.0,
+    "read_raw_ratio": 2.0,
+    "write_raw_ratio": 2.0
+  },
+  "lpddr4": {
+    "tck_ns_ratio": 2.0,
+    "row_read_ns_ratio": 2.0,
+    "activate_raw_ratio": 2.0,
+    "precharge_raw_ratio": 2.0,
+    "actpre_raw_ratio": 2.0,
+    "read_raw_ratio": 2.0,
+    "write_raw_ratio": 2.0
+  },
+  "gddr5": {
+    "tck_ns_ratio": 2.0,
+    "row_read_ns_ratio": 2.0,
+    "activate_raw_ratio": 2.0,
+    "precharge_raw_ratio": 2.0,
+    "actpre_raw_ratio": 2.0,
+    "read_raw_ratio": 2.0,
+    "write_raw_ratio": 2.0
+  },
+  "hbm2": {
+    "tck_ns_ratio": 2.0,
+    "row_read_ns_ratio": 2.0,
+    "activate_raw_ratio": 1.9999999999974747,
+    "precharge_raw_ratio": 1.999999999997619,
+    "actpre_raw_ratio": 2.0,
+    "read_raw_ratio": 2.000000000004146,
+    "write_raw_ratio": 1.999999999996879
+  }
+}

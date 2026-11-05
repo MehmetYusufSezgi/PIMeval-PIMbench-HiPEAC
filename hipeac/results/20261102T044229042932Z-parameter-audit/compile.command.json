@@ -1,0 +1,11 @@
+[
+  "g++",
+  "-std=c++17",
+  "-O2",
+  "-Ilibpimeval/src",
+  "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/diagnostics/inspect_memory_parameters.cpp",
+  "-Llibpimeval/lib",
+  "-lpimeval",
+  "-o",
+  "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261102T044229042932Z-parameter-audit/probe.out"
+]

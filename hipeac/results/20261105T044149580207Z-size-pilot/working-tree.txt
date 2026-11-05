@@ -1,0 +1,24 @@
+ M hipeac/PROGRESS.md
+ M hipeac/README.md
+ M hipeac/REPRODUCE.md
+ M hipeac/scripts/run_energy_regression.py
+ M libpimeval/src/pimParamsDDRDram.h
+ M libpimeval/src/pimParamsGDDRDram.h
+ M libpimeval/src/pimParamsHBMDram.h
+ M libpimeval/src/pimParamsLPDDRDram.h
+?? hipeac/diagnostics/check_copy_model.cpp
+?? hipeac/diagnostics/inspect_memory_parameters.cpp
+?? hipeac/findings/assistant-clock-scaling.json
+?? hipeac/findings/assistant-clock-unit-check.json
+?? hipeac/findings/clock-energy-units-2026-11-02.md
+?? hipeac/findings/clock-regression-copy-audit-and-size-pilot-2026-11-05.md
+?? hipeac/findings/memory-parameter-audit-2026-11-02.md
+?? hipeac/results/20261102T044229042932Z-parameter-audit/
+?? hipeac/results/20261105T035451702049068Z-clock-unit-rebuild/
+?? hipeac/results/20261105T035501161266Z-parameter-audit/
+?? hipeac/results/20261105T041851710339Z-clock-energy-regression/
+?? hipeac/results/20261105T042535409674Z-size-pilot/
+?? hipeac/results/20261105T044149580207Z-size-pilot/
+?? hipeac/scripts/audit_memory_parameters.py
+?? hipeac/scripts/check_clock_energy_fix.sh
+?? hipeac/scripts/run_size_pilot.py

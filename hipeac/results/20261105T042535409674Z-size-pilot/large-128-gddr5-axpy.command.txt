@@ -1,0 +1,1 @@
+/usr/bin/python3 app_launcher.py 3 PIMbench/axpy/PIM/axpy.out --mem-config configs/gddr/GDDR5_8Gb_x32.ini --ra 1 --ba 128 --sa 32 --ro 1024 --co 8192 --max-threads 4 --load-balance 1 -l 65536 -v t

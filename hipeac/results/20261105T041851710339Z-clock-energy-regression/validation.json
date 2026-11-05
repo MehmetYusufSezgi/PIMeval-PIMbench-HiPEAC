@@ -1,0 +1,213 @@
+{
+  "expected_cases": 12,
+  "observed_cases": 12,
+  "passed_cases": 12,
+  "cases": [
+    {
+      "case": "axpy-ddr4",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.018960441999979594,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "command_energy_delta_matches_clock_model": true
+      },
+      "passed": true,
+      "first_fix_pim_command_energy_mj": "0.002127",
+      "expected_pim_command_energy_delta_mj": "-0.000751091712",
+      "observed_pim_command_energy_delta_mj": "-0.000751",
+      "delta_tolerance_mj": "0.000001"
+    },
+    {
+      "case": "gemv-ddr4",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.01611777399989478,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "command_energy_delta_matches_clock_model": true
+      },
+      "passed": true,
+      "first_fix_pim_command_energy_mj": "0.067694",
+      "expected_pim_command_energy_delta_mj": "-0.024222707712",
+      "observed_pim_command_energy_delta_mj": "-0.024222",
+      "delta_tolerance_mj": "0.000001"
+    },
+    {
+      "case": "gemm-ddr4",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.01644321700018736,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "command_energy_delta_matches_clock_model": true
+      },
+      "passed": true,
+      "first_fix_pim_command_energy_mj": "0.409705",
+      "expected_pim_command_energy_delta_mj": "-0.145711792128",
+      "observed_pim_command_energy_delta_mj": "-0.145711",
+      "delta_tolerance_mj": "0.000001"
+    },
+    {
+      "case": "axpy-lpddr4",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.01725202500006162,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "command_energy_delta_matches_clock_model": true
+      },
+      "passed": true,
+      "first_fix_pim_command_energy_mj": "0.001127",
+      "expected_pim_command_energy_delta_mj": "-0.000182366208",
+      "observed_pim_command_energy_delta_mj": "-0.000183",
+      "delta_tolerance_mj": "0.000001"
+    },
+    {
+      "case": "gemv-lpddr4",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.014482460000181163,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "command_energy_delta_matches_clock_model": true
+      },
+      "passed": true,
+      "first_fix_pim_command_energy_mj": "0.036247",
+      "expected_pim_command_energy_delta_mj": "-0.005881310208",
+      "observed_pim_command_energy_delta_mj": "-0.005882",
+      "delta_tolerance_mj": "0.000001"
+    },
+    {
+      "case": "gemm-lpddr4",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.018004870999902778,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "command_energy_delta_matches_clock_model": true
+      },
+      "passed": true,
+      "first_fix_pim_command_energy_mj": "0.219827",
+      "expected_pim_command_energy_delta_mj": "-0.035379044352",
+      "observed_pim_command_energy_delta_mj": "-0.035379",
+      "delta_tolerance_mj": "0.000001"
+    },
+    {
+      "case": "axpy-gddr5",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.016235219000009238,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "command_energy_delta_matches_clock_model": true
+      },
+      "passed": true,
+      "first_fix_pim_command_energy_mj": "0.000706",
+      "expected_pim_command_energy_delta_mj": "-0.0002107330560",
+      "observed_pim_command_energy_delta_mj": "-0.000211",
+      "delta_tolerance_mj": "0.000001"
+    },
+    {
+      "case": "gemv-gddr5",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.01557766999985688,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "command_energy_delta_matches_clock_model": true
+      },
+      "passed": true,
+      "first_fix_pim_command_energy_mj": "0.022700",
+      "expected_pim_command_energy_delta_mj": "-0.0067961410560",
+      "observed_pim_command_energy_delta_mj": "-0.006796",
+      "delta_tolerance_mj": "0.000001"
+    },
+    {
+      "case": "gemm-gddr5",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.020890967000013916,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "command_energy_delta_matches_clock_model": true
+      },
+      "passed": true,
+      "first_fix_pim_command_energy_mj": "0.140371",
+      "expected_pim_command_energy_delta_mj": "-0.0408822128640",
+      "observed_pim_command_energy_delta_mj": "-0.040882",
+      "delta_tolerance_mj": "0.000001"
+    },
+    {
+      "case": "axpy-hbm2",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.018020885999931124,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "command_energy_delta_matches_clock_model": true
+      },
+      "passed": true,
+      "first_fix_pim_command_energy_mj": "0.000506",
+      "expected_pim_command_energy_delta_mj": "0E-10",
+      "observed_pim_command_energy_delta_mj": "0.000000",
+      "delta_tolerance_mj": "0"
+    },
+    {
+      "case": "gemv-hbm2",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.015780529000039678,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "command_energy_delta_matches_clock_model": true
+      },
+      "passed": true,
+      "first_fix_pim_command_energy_mj": "0.016277",
+      "expected_pim_command_energy_delta_mj": "0E-10",
+      "observed_pim_command_energy_delta_mj": "0.000000",
+      "delta_tolerance_mj": "0"
+    },
+    {
+      "case": "gemm-hbm2",
+      "process_exit_code": 0,
+      "simulator_wall_seconds": 0.016607812999836824,
+      "checks": {
+        "traffic_and_command_counts_unchanged": true,
+        "modeled_times_unchanged_to_printed_precision": true,
+        "copy_energy_unchanged_to_printed_precision": true,
+        "nonnegative_energy": true,
+        "command_energy_delta_matches_clock_model": true
+      },
+      "passed": true,
+      "first_fix_pim_command_energy_mj": "0.099491",
+      "expected_pim_command_energy_delta_mj": "0E-10",
+      "observed_pim_command_energy_delta_mj": "0.000000",
+      "delta_tolerance_mj": "0"
+    }
+  ],
+  "scope": "Bounded regression; no claim of physical energy calibration",
+  "reference_directory": "hipeac/results/20261102T040725003575Z-energy-regression"
+}

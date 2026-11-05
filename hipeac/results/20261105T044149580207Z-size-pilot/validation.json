@@ -1,0 +1,138 @@
+{
+  "expected_cases": 12,
+  "passed_cases": 12,
+  "cases": [
+    {
+      "case": "large-64-ddr4-axpy",
+      "tier": "large-64",
+      "memory": "ddr4",
+      "workload": "axpy",
+      "output_length": 65536,
+      "banks_per_rank": 64,
+      "passed": true,
+      "exit_status": 0,
+      "simulator_wall_seconds": 0.03206166999962079
+    },
+    {
+      "case": "large-64-ddr4-gemv",
+      "tier": "large-64",
+      "memory": "ddr4",
+      "workload": "gemv",
+      "output_length": 65536,
+      "banks_per_rank": 64,
+      "passed": true,
+      "exit_status": 0,
+      "simulator_wall_seconds": 0.06409463499994672
+    },
+    {
+      "case": "large-64-ddr4-gemm",
+      "tier": "large-64",
+      "memory": "ddr4",
+      "workload": "gemm",
+      "output_length": 65536,
+      "banks_per_rank": 64,
+      "passed": true,
+      "exit_status": 0,
+      "simulator_wall_seconds": 0.2644433229997958
+    },
+    {
+      "case": "large-64-lpddr4-axpy",
+      "tier": "large-64",
+      "memory": "lpddr4",
+      "workload": "axpy",
+      "output_length": 65536,
+      "banks_per_rank": 64,
+      "passed": true,
+      "exit_status": 0,
+      "simulator_wall_seconds": 0.03216397699998197
+    },
+    {
+      "case": "large-64-lpddr4-gemv",
+      "tier": "large-64",
+      "memory": "lpddr4",
+      "workload": "gemv",
+      "output_length": 65536,
+      "banks_per_rank": 64,
+      "passed": true,
+      "exit_status": 0,
+      "simulator_wall_seconds": 0.06392685699984213
+    },
+    {
+      "case": "large-64-lpddr4-gemm",
+      "tier": "large-64",
+      "memory": "lpddr4",
+      "workload": "gemm",
+      "output_length": 65536,
+      "banks_per_rank": 64,
+      "passed": true,
+      "exit_status": 0,
+      "simulator_wall_seconds": 0.26460769899995285
+    },
+    {
+      "case": "large-64-gddr5-axpy",
+      "tier": "large-64",
+      "memory": "gddr5",
+      "workload": "axpy",
+      "output_length": 65536,
+      "banks_per_rank": 64,
+      "passed": true,
+      "exit_status": 0,
+      "simulator_wall_seconds": 0.031896937000055914
+    },
+    {
+      "case": "large-64-gddr5-gemv",
+      "tier": "large-64",
+      "memory": "gddr5",
+      "workload": "gemv",
+      "output_length": 65536,
+      "banks_per_rank": 64,
+      "passed": true,
+      "exit_status": 0,
+      "simulator_wall_seconds": 0.06414912099990033
+    },
+    {
+      "case": "large-64-gddr5-gemm",
+      "tier": "large-64",
+      "memory": "gddr5",
+      "workload": "gemm",
+      "output_length": 65536,
+      "banks_per_rank": 64,
+      "passed": true,
+      "exit_status": 0,
+      "simulator_wall_seconds": 0.2645103989998461
+    },
+    {
+      "case": "large-64-hbm2-axpy",
+      "tier": "large-64",
+      "memory": "hbm2",
+      "workload": "axpy",
+      "output_length": 65536,
+      "banks_per_rank": 64,
+      "passed": true,
+      "exit_status": 0,
+      "simulator_wall_seconds": 0.03209109899989926
+    },
+    {
+      "case": "large-64-hbm2-gemv",
+      "tier": "large-64",
+      "memory": "hbm2",
+      "workload": "gemv",
+      "output_length": 65536,
+      "banks_per_rank": 64,
+      "passed": true,
+      "exit_status": 0,
+      "simulator_wall_seconds": 0.06391487700011567
+    },
+    {
+      "case": "large-64-hbm2-gemm",
+      "tier": "large-64",
+      "memory": "hbm2",
+      "workload": "gemm",
+      "output_length": 65536,
+      "banks_per_rank": 64,
+      "passed": true,
+      "exit_status": 0,
+      "simulator_wall_seconds": 0.26436177300001873
+    }
+  ]
+}

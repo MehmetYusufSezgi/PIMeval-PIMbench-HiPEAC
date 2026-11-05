@@ -1,0 +1,8 @@
+Saving audit to hipeac/results/20261105T035501161266Z-parameter-audit
+ddr4: GDL=128 bits, BW label=25.6 GB/s; tCK x2 gives row-read x2, combined ACT/PRE x2
+lpddr4: GDL=256 bits, BW label=25.6 GB/s; tCK x2 gives row-read x2, combined ACT/PRE x2
+gddr5: GDL=256 bits, BW label=25.6 GB/s; tCK x2 gives row-read x2, combined ACT/PRE x2
+hbm2: GDL=256 bits, BW label=285 GB/s; tCK x2 gives row-read x2, combined ACT/PRE x2
+Audit captured. Energy units/provenance still require review.
+Results: hipeac/results/20261105T035501161266Z-parameter-audit
+Clock-unit comparison: PASS (8 parameter rows; see clock-unit-validation.json)

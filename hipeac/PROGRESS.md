@@ -102,14 +102,59 @@ The supplied Ekin PC terminal output from scripts/run_energy_regression.py repor
 
 Detailed energy comparison: [findings/activation-energy-regression-2026-11-02.md](findings/activation-energy-regression-2026-11-02.md). The correction and bounded regression are ready to commit with their evidence. This is a validated internal consistency correction for these cases, not a performance optimization or physical calibration. The dimensional/provenance audit and main size/resource experiments remain pending.
 
+## 2026-11-02 — Push confirmed; parameter audit started
+
+The user confirmed pushing the preceding correction and validation work. The exact new private commit SHA was not provided; the next collector records it directly from the local checkout.
+
+The [parameter audit](findings/memory-parameter-audit-2026-11-02.md) records the four profiles, their actual GDL/SIMD widths, default bandwidths, timing conversions and synthetic geometry. Source tracing and compiled parameter probing were completed in the assistant environment against pinned code plus the two activation corrections. A read-only collector is prepared for the current Ekin checkout.
+
+Open audit items include clock-cycle-to-time conversion in activation/precharge energy, dimensions in the host-copy energy equation, physical current/profile provenance and the system/channel interpretation. No further simulator-model correction is made in this audit. The earlier 12-case regression remains valid for its recorded model revision.
+
+## 2026-11-02 — Ekin audit collected; clock-conversion discrepancy reproduced
+
+The supplied console output from [results/20261102T044229042932Z-parameter-audit](results/20261102T044229042932Z-parameter-audit) shows that doubling tCK doubles row-read time but leaves combined activation/precharge energy unchanged for all four profiles. The reported GDL widths and bandwidth defaults agree with the source audit. Raw audit CSV/JSON and the actual private revision are captured on the PC; they have not been independently downloaded.
+
+Downstream tracing shows these cycle-valued activation/precharge terms are converted directly as pJ, without a later clock factor in the bank-level energy contribution. A [separate candidate correction](findings/clock-energy-units-2026-11-02.md) adds tCK to the activate, precharge and combined getters in all four parameter classes. This retains the earlier LPDDR/GDDR timing-term correction.
+
+The candidate passed the eight-row parameter comparison in the assistant environment. A deliberately stale library failed the comparison as intended. The prior 12/12 workload result belongs to the first correction's model stage.
+
+## 2026-11-05 — Ekin clock-period validation passed
+
+The supplied Ekin console output records a clean rebuild of libpimeval and relinking of AXPY, GEMV and GEMM. Doubling tCK now doubles both the reported row-read time and the combined activation/precharge energy for DDR4, LPDDR4, GDDR5 and HBM2. The comparison against the November 2 audit passed all eight parameter rows, covering both clock settings for each profile.
+
+The [audit review](results/20261105T035501161266Z-parameter-audit/REVIEW.md) links the parameter report and the rebuild logs. The [clock conversion finding](findings/clock-energy-units-2026-11-02.md) records the implementation change and its validation. The workload comparison followed this parameter check.
+
+## 2026-11-05 — Ekin clock workload regression and size pilot
+
+Both captures used parent revision `ef0387262582793240e6a98b40c0c8f3114c2354` with the clock correction in the working tree. The archive includes the raw logs, per-case validation and input hashes. All 65 shared source, library, executable and profile hashes agree between the two captures.
+
+- [Clock workload regression](results/20261105T041851710339Z-clock-energy-regression) passed 12/12 against the first-fix captures. Traffic, command counts, modeled timing and copy energy matched at printed precision. The command-energy changes matched the clock conversion model.
+- [Size pilot](results/20261105T042535409674Z-size-pilot) passed 36/36. It covers 32,768 and 65,536 outputs at 128 banks, and 32,768 outputs at 64 banks. The modeled metrics match the local reproduction at printed precision.
+- [Pilot findings and copy audit](findings/clock-regression-copy-audit-and-size-pilot-2026-11-05.md) record the profile comparison, the equal timing for the two-region cases and the unit mismatch in the host-copy dynamic-energy term. Use copy energy as a diagnostic and report modeled copy and PIM-command times separately.
+
+## 2026-11-05 — Initial size and bank-count matrix completed
+
+The Ekin summary from [results/20261105T044149580207Z-size-pilot](results/20261105T044149580207Z-size-pilot) reports 12/12 passing cases at 65,536 outputs and 64 banks. Together with the preceding pilot, this completes 48 cases across four memory profiles, three workloads, two output lengths and two bank counts.
+
+- All 12 final CSV rows have launcher status 0 and a passing verdict. Their modeled fields agree with the local reproduction at printed precision.
+- At 65,536 outputs, reducing bank count from 128 to 64 increases modeled command time by 1.95–1.99 times. Copy times match at printed precision because payload and rank count agree.
+- The four-region command times agree with the model prediction to within 0.002 µs, inside the 0.003 µs rounding allowance.
+- [Combined 48-case CSV](results/size-bank-matrix-2026-11-05.csv) preserves the original values and identifies the source capture for each row.
+
+The final-tier evidence supplied for this review is its summary CSV. The preceding archive provided the raw logs and metadata for the original 36 pilot cases. Keep the final-tier raw capture on Ekin with the earlier records.
+
 ## Current status
 
 - [x] W1-01: PC environment, original builds and first bounded DDR4 correctness checks recorded on the Ekin PC.
-- [ ] W1-04: Complete the four-profile parameter/provenance and transfer-equation audit.
-- [ ] W1-06: Define the full size/resource comparison matrix and repeatable result collection.
+- [ ] W1-04: Complete the four-profile parameter and transfer-equation audit. Ekin collection, the clock-period check and the host-copy dimensional trace are complete. Physical parameter provenance and the intended dynamic transfer-energy model remain open.
+- [x] W1-06: Define the initial two-size, two-bank matrix and repeatable result collection.
 - [x] W2-03: Initial functional smoke checks complete for all three kernels on LPDDR4, GDDR5 and HBM2.
 - [x] Apply the activation-energy correction, clean rebuild and pass the four-profile parameter diagnostic on the Ekin PC.
 - [x] Rerun the 12 small workload cases and compare timing, traffic, verification evidence and energy; 12/12 passed on the Ekin PC.
+- [x] Apply the clock-period correction, cleanly rebuild on Ekin and pass the eight-row parameter comparison.
+- [x] Rerun the 12 workloads with both energy corrections and compare them with the first-fix captures.
+- [x] Reproduce the 36-case size and bank-count pilot on Ekin.
+- [x] Capture the 12 additional Ekin cases at 65,536 outputs and 64 banks to complete the initial 48-case matrix.
 - [ ] Main experiments, report and late Jetson reproduction.
 
 ## Findings to carry forward
@@ -122,4 +167,4 @@ Detailed energy comparison: [findings/activation-energy-regression-2026-11-02.md
 
 ## Next session
 
-Commit the two-header correction, diagnostic, runner, progress/findings and both new Ekin validation directories. Then complete W1-04: audit timing/energy units, profile provenance, bandwidth defaults and resource assumptions before choosing the main size/resource comparison matrix. Preserve the original results and keep physical-energy claims pending that audit.
+Review the current Git status and commit the validated clock correction, runners, findings and result captures as a reproducible checkpoint. Then prepare the comparison figures and report section for the initial matrix, retaining separate modeled transfer/command timings and the documented energy limitations. Broader workload-shape coverage and physical profile provenance remain study tasks.
