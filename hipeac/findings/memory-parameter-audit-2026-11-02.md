@@ -2,7 +2,7 @@
 
 ## Scope and status
 
-The user confirmed pushing the correction and earlier validation records. The new private commit SHA was not supplied; the collector below records the actual checkout's revision and source diff. The assistant cannot currently inspect the private remote through its GitHub connection.
+This note records the audit after the activation cycle-count fix and before the clock-period fix. The collector saves the checkout's revision and source diff with each capture.
 
 This source audit uses upstream revision 19ae831ccb522af8e66cad73677655d6e676d764 plus the two already-validated LPDDR/GDDR activation corrections. Relevant base/bank-level/device/configuration files were fetched at that exact revision. Parameter-source blobs already fetched from the documentation-only descendant 9d0ab1d were retained; they are unchanged by that documentation commit. Saved source bytes were checked against the returned Git blob hashes before inspection.
 
@@ -38,7 +38,7 @@ The transfer equation is bytes / (rankBW * numRanks * 1024^3 / 1000), yielding m
 
 ## Energy-unit questions requiring resolution
 
-1. The corrected activate, precharge and combined getters still use VDD * current * cycle-valued timings, without tCK. The base model divides their output by 10^9 as if it were pJ. In contrast, the read/write/logic getters include tCK. With current and cycle parameters held fixed, conversion from V*mA*cycles to V*mA*ns requires tCK. This is a dimensional concern affecting all four parameter classes; positive output alone does not settle it.
+1. The first-fix activate, precharge and combined getters used VDD * current * cycle-valued timings. The base model divided the output by 10^9 as if it were pJ. The later clock-period correction multiplies by tCK to convert V*mA*cycles to V*mA*ns in all four classes.
 2. The host-copy path multiplies m_eW or m_eR, already stored as mJ, by msRuntime, then adds a W * ms background term. Under the declared units, the first term has units mJ*ms rather than mJ. Resolving the intended event count versus power interpretation requires a separate model decision. No correction is included in this audit.
 3. Current values and the bank-level arithmetic-energy constants require provenance/operating-condition review. The paper describes Micron-based DRAM energy and Fulcrum-derived ALU energy; the profile filenames alone do not identify manufacturer part numbers or establish a common current measurement condition across technologies.
 
@@ -58,12 +58,12 @@ Exit zero means collection completed. The ratios describe the modeled parameters
 
 ## Consequences for the main study
 
-The Ekin [November 2 audit](../results/20261102T044229042932Z-parameter-audit) reproduced row-read ×2 and combined ACT/PRE ×1 for all four profiles when tCK doubled. After applying the [clock-period correction](clock-energy-units-2026-11-02.md), the Ekin [November 5 audit review](../results/20261105T035501161266Z-parameter-audit/REVIEW.md) records combined ACT/PRE ×2 for every profile and a pass across all eight parameter rows. Workload validation for the corrected model remains pending.
+The Ekin [November 2 audit](../results/20261102T044229042932Z-parameter-audit) reproduced row-read ×2 and combined ACT/PRE ×1 for all four profiles when tCK doubled. After applying the [clock-period correction](clock-energy-units-2026-11-02.md), the [November 5 audit](../results/20261105T035501161266Z-parameter-audit/REVIEW.md) recorded combined ACT/PRE ×2 for every profile and a pass across all eight parameter rows. The subsequent [workload regression](../results/20261105T041851710339Z-clock-energy-regression) passed 12/12.
 
 - Keep performance/copy/energy results separate and describe the current geometry as a controlled model comparison.
 - Use the actual 128/256/256/256-bit widths and documented bandwidth convention when interpreting results.
-- Finish current-checkout collection, energy dimensions and profile provenance before making absolute energy-efficiency rankings. Do not extend the original negative-energy figures into rankings.
-- Define the main input-size matrix after the parameter table is verified. Keep bounded inputs and check INT32 accumulation overflow when enlarging GEMV/GEMM dimensions.
+- The host-copy dimensional audit identifies the dynamic term as a diagnostic. Physical profile provenance and the intended transfer-energy model remain open. [Copy audit](clock-regression-copy-audit-and-size-pilot-2026-11-05.md#host-copy-model-audit)
+- The PC study covers the [48-case size and bank-count matrix](../results/size-bank-matrix-2026-11-05.csv) and the [32-case shape sweep](../results/20261106T040600853459Z-shape-sweep). Both use bounded INT32 inputs.
 - Preserve the tested correction, current baseline behavior and any later energy-model revision as separate recorded stages.
 
 ## Primary sources

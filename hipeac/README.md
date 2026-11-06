@@ -1,11 +1,13 @@
 # HiPEAC study records
 
-This directory tracks the LPDDR/GDDR evaluation and its reproduction on different host platforms.
+This directory records the bank-level LPDDR4 and GDDR5 evaluation against DDR4 and HBM2. The PC checkpoint includes the two energy corrections, the 48-case size and bank-count matrix, and the 32-case GEMV and GEMM shape sweep.
 
 - [PROGRESS.md](PROGRESS.md): completed work, decisions, pending work and limitations.
-- [results/2026-10-30-ekin-ddr4/](results/2026-10-30-ekin-ddr4/): the first verified DDR4 smoke checks on the Ekin PC.
-- [REPRODUCE.md](REPRODUCE.md): build and verification commands, plus the next LPDDR4/GDDR5/HBM2 checks.
-- [scripts/run_energy_regression.py](scripts/run_energy_regression.py): rerun the 12 bounded cases after the activation-energy correction and compare with the original logs.
+- [REPRODUCE.md](REPRODUCE.md) gives the build commands, the regression for both energy fixes, and the two experiment runners.
+- [Initial matrix](results/size-bank-matrix-2026-11-05.csv) combines the 48 Ekin cases and identifies each source capture.
+- [Shape sweep](results/20261106T040600853459Z-shape-sweep/) holds the 32 Ekin cases, including eight repeated controls.
+- [Results draft](report/HiPEAC_Results_Draft.md) and [comparison figures](report/HiPEAC_Initial_Matrix_Figures.pdf) present the PC evaluation.
+- [Clock regression](results/20261105T041851710339Z-clock-energy-regression/) holds the 12-case comparison with both energy fixes.
 - [findings/memory-parameter-audit-2026-11-02.md](findings/memory-parameter-audit-2026-11-02.md): profile table, bandwidth/geometry interpretation and unresolved energy-unit questions.
 - [scripts/audit_memory_parameters.py](scripts/audit_memory_parameters.py): collect compiled parameters and controlled clock-scaling observations from the current checkout.
 

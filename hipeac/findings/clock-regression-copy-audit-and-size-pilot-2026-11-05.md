@@ -160,8 +160,8 @@ The Ekin fourth-tier summary is from
 All 12 rows report passing verdicts and launcher status 0. Their modeled
 statistics match the local reproduction. The Ekin summary also confirms
 the copy-time control and the four-region command-time prediction, whose
-largest residual is 0.002 µs. The supplied fourth-tier evidence is the
-summary CSV. Its raw logs and input hashes remain in the Ekin capture.
+largest residual is 0.002 µs. The pre-commit review checked the 12 raw
+logs, exit statuses and input hashes against the recorded results and build.
 
 The two Ekin captures together cover the full initial 48-case matrix.
 The [combined CSV](../results/size-bank-matrix-2026-11-05.csv) records the
@@ -183,3 +183,8 @@ and command times in all twelve. The configured transfer bandwidth,
 GDL width, timing parameters and assumed logic energy affect those
 rankings. The matrix uses two output lengths, fixed inner dimensions
 for GEMV/GEMM and the four selected profiles.
+
+The [November 6 Ekin shape sweep](../results/20261106T040600853459Z-shape-sweep)
+extends this comparison to additional GEMV and GEMM inner dimensions and
+GEMM output widths. The [results draft](../report/HiPEAC_Results_Draft.md#workload-shape-sensitivity)
+records the scaling and rankings for those cases.

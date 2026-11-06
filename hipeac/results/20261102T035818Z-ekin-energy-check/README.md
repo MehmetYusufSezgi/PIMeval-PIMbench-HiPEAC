@@ -1,6 +1,6 @@
 # Corrected activation-energy parameter check — Ekin PC
 
-Run timestamp: 20261102T035818Z (UTC), 2 November 2026. This note summarizes terminal output supplied by the user; the original directly captured logs are on the PC in this same directory. Their raw files have not been independently downloaded for review.
+The Ekin run was captured on 2 November 2026 at 03:58:18 UTC. This directory contains the build and diagnostic logs and their exit statuses.
 
 The two header changes replaced IDD0 * tRP with IDD0 * tRAS in the LPDDR/GDDR activation getters. The user clean rebuilt the library, rebuilt the three selected benchmarks, compiled the C++ diagnostic and ran it against the four original profiles. The final success message was reached with set -euo pipefail, and every row reported nonnegative=1 and consistent=1.
 
@@ -11,6 +11,6 @@ The two header changes replaced IDD0 * tRP with IDD0 * tRAS in the LPDDR/GDDR ac
 | GDDR5 | 840 | 396 | 1236 | 1236 | 1 | 1 |
 | HBM2 | 396.000030518 | 420.000030518 | 816.000061035 | 816.000061035 | 1 | 1 |
 
-Values use the getters' existing model convention; this does not resolve the separate pJ/time-unit audit. Bandwidth and row-read/tCCD values matched the earlier diagnostic. The diagnostic does not execute AXPY/GEMV/GEMM: the new workload regression remains pending.
+Values use the first-fix getter convention. Bandwidth and row-read/tCCD values matched the earlier diagnostic. The subsequent [first-fix workload regression](../20261102T040725003575Z-energy-regression) passed 12/12, and the [clock-period audit](../20261105T035501161266Z-parameter-audit/REVIEW.md) validated the separate timing-unit correction.
 
-The terminal commands saved parent-commit.txt, working-tree.txt, source-changes.patch, build/clean logs and exit statuses, and energy-check.log with its exit status. The parent commit value was not included in the supplied transcript; read the file for the exact revision. The correction was uncommitted during the check, so the diff is part of its provenance. Preserve these files when committing this note.
+The [parent revision](parent-commit.txt), [working-tree record](working-tree.txt) and [source patch](source-changes.patch) identify the source used for this check.

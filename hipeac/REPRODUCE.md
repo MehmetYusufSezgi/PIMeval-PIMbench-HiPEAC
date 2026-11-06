@@ -1,10 +1,13 @@
-# Reproducing the first checks
+# Reproducing the HiPEAC study
 
-Run these commands in Bash from the repository root.
+Run these commands in Bash from the repository root with a C++17 compiler and Python 3.8 or later.
 
-## Build
+## Current PC checkpoint
+
+Build with both energy fixes applied. Clean the library before compiling so the build includes the parameter-header changes.
 
 ```bash
+make -C libpimeval clean
 make -C libpimeval -j4
 make -C PIMbench/axpy/PIM -j4
 make -C PIMbench/gemv/PIM -j4
@@ -13,7 +16,18 @@ make -C PIMbench/gemm/PIM -j4
 
 Stop and save the output if any build fails. For the archived original runs, libpimeval used PIM_SIM_TARGET=PIM_DEVICE_NONE; app_launcher.py selects bank-level PIM at runtime with target 3.
 
-## DDR4 baseline
+Run the clock regression against the archived first-fix results, then reproduce the two PC experiments.
+
+```bash
+python3 -B hipeac/scripts/run_energy_regression.py --clock-fix
+python3 -B hipeac/scripts/run_size_pilot.py
+python3 -B hipeac/scripts/run_size_pilot.py --tier large-64
+python3 -B hipeac/scripts/run_size_pilot.py --tier shape-128
+```
+
+The expected pass counts are 12, 36, 12 and 32. Compare the modeled results and verification against the Ekin captures linked below. Host wall time depends on the machine.
+
+## Original DDR4 baseline
 
 ```bash
 set -o pipefail
@@ -43,7 +57,7 @@ python3 app_launcher.py 3 PIMbench/gemm/PIM/gemm.out \
 
 Use the same environment/toolchain record as the archived environment.txt, or collect a new one when changing platforms.
 
-## Next: LPDDR4, GDDR5 and HBM2
+## Original LPDDR4, GDDR5 and HBM2 smoke checks
 
 The first nine runs are recorded under results/20261030T043406Z-ekin-memory-smoke. Their functional checks passed; LPDDR/GDDR energy results require the correction described below. Repeat into a new directory after rebuilding the corrected model.
 
@@ -112,9 +126,9 @@ g++ -std=c++17 -O2 -Ilibpimeval/src \
 
 Expected after correction: nonnegative=1 and consistent=1 for all four profiles, exit status zero. The original model fails these checks for LPDDR4 and GDDR5. Repeat both workload sections above; check numerical outputs, timing/traffic stability and corrected energy separately. The parameter diagnostic alone does not replace those end-to-end checks.
 
-## Automated corrected-workload regression
+## Historical first-fix workload regression
 
-The clean rebuild and parameter check passed on the Ekin PC on 2 November 2026. After that rebuild, use the fixed smoke runner in place of manually repeating the earlier workload loops. It requires Python 3.8 or later and only the standard library; the Ekin PC has Python 3.10.
+The clean rebuild and parameter check passed on the Ekin PC on 2 November 2026. This command reproduces the historical stage with only the LPDDR/GDDR activation cycle-count fix. Use the `--clock-fix` command in the current checkpoint above for the build with both corrections.
 
 ```bash
 python3 hipeac/scripts/run_energy_regression.py
@@ -142,7 +156,7 @@ This compiles the new C++ inspector against the current library and saves a fres
 
 ## Separate activation/precharge clock-unit correction
 
-The Ekin audit recorded at results/20261102T044229042932Z-parameter-audit reproduced the missing clock dependence in all four activation/precharge parameter classes. A separate candidate multiplies the three affected energy getters by tCK. After applying that candidate:
+The Ekin audit recorded at results/20261102T044229042932Z-parameter-audit reproduced the missing clock dependence in all four activation/precharge parameter classes. The clock-period correction multiplies the three affected energy getters by tCK. Run the clean rebuild and comparison with the correction applied.
 
 ```bash
 bash hipeac/scripts/check_clock_energy_fix.sh \
@@ -168,4 +182,37 @@ python3 -B hipeac/scripts/run_size_pilot.py
 python3 -B hipeac/scripts/run_size_pilot.py --tier large-64
 ```
 
-Each invocation writes a fresh capture. The completed Ekin pilot is under [results/20261105T042535409674Z-size-pilot](results/20261105T042535409674Z-size-pilot). See the [pilot findings and copy audit](findings/clock-regression-copy-audit-and-size-pilot-2026-11-05.md) for workload shapes, the transfer-energy limitation and the expected command-time scaling.
+Each invocation writes a fresh capture. The Ekin [36-case run](results/20261105T042535409674Z-size-pilot) and [12-case run](results/20261105T044149580207Z-size-pilot) form the [combined 48-case matrix](results/size-bank-matrix-2026-11-05.csv). The [pilot findings and copy audit](findings/clock-regression-copy-audit-and-size-pilot-2026-11-05.md) describe the workload shapes, transfer-energy limitation and expected command-time scaling.
+
+## GEMV and GEMM shape sweep
+
+Use the validated build with both energy fixes. The sweep holds the output
+row count at 32,768 and the bank count at 128. It uses one rank and all four
+original memory profiles. Vary one workload dimension at a time.
+
+| Workload | Inner dimension | Output columns |
+| --- | --- | --- |
+| GEMV | 16, 64, 256 | 1 |
+| GEMM, inner dimension sweep | 8, 32, 128 | 8 |
+| GEMM, output width sweep | 32 | 2, 8, 32 |
+
+```bash
+python3 -B hipeac/scripts/run_size_pilot.py --tier shape-128
+```
+
+Expected result is 32 passing cases. The four profiles each run eight unique
+shapes, including the original GEMV and GEMM shapes as controls. The shared
+GEMM control runs once per profile. The largest inner dimension is 256, so
+with the benchmark's generated operands bounded by 1,023, the maximum dot
+product is 267,911,424 and fits in INT32.
+
+The runner checks numerical verification output, traffic, and command
+count. It records the inner dimension and output columns in `summary.csv`
+and writes a new timestamped `*-shape-sweep` directory. Compare the control
+rows with `mid-128` in the initial matrix. For GEMM, the current benchmark
+streams the left matrix again for each output column, so the output-width
+sweep measures that implementation's transfer and command scaling.
+
+The [Ekin shape capture](results/20261106T040600853459Z-shape-sweep)
+passed 32/32. Its modeled results match the local sweep, and all eight
+repeated cases agree with the initial `mid-128` values at printed precision.

@@ -4,7 +4,7 @@ We evaluated PIMeval’s LPDDR4 and GDDR5 profiles against DDR4 and HBM2 for ban
 
 ## Experimental setup
 
-The two problem sizes use 32,768 or 65,536 elements for AXPY and the same row counts for GEMV and GEMM. GEMV uses a fixed inner dimension of 64. GEMM uses a fixed inner dimension of 32 and produces eight columns. Each workload runs with 64 and 128 banks per rank. All runs use one rank, 32 subarrays per bank, 1,024 rows per subarray, 8,192 bit columns per subarray, and four simulator threads. All 48 cases passed the verification, traffic, and command-count checks.
+The initial matrix uses 32,768 or 65,536 elements for AXPY and the same row counts for GEMV and GEMM. GEMV uses a fixed inner dimension of 64. GEMM uses a fixed inner dimension of 32 and produces eight columns. Each workload runs with 64 and 128 banks per rank. All runs use one rank, 32 subarrays per bank, 1,024 rows per subarray, 8,192 bit columns per subarray, and four simulator threads. The bank-count change also changes logical modeled capacity from 4 GiB at 128 banks to 2 GiB at 64 banks. All 48 cases passed the verification, traffic, and command-count checks.
 
 ## Energy corrections and verification
 
@@ -29,10 +29,18 @@ For this GEMV case, GDDR5 has the lower modeled command time, while HBM2’s sho
 
 Halving the bank count from 128 to 64 increased modeled command time by 1.90–1.98× at the smaller size and 1.95–1.99× at the larger size (Figure 2). At each fixed size, the copy times matched at printed precision because the payload and rank count agreed. The smaller workload at 64 banks and the larger workload at 128 banks both use two regions per core. Their command times matched at printed precision for every workload and profile. The larger workload at 64 banks uses four regions per core, and its command times agree with the extrapolation from one and two regions within 0.002 µs.
 
+## Workload-shape sensitivity
+
+We extended the PC comparison at 32,768 rows and 128 banks. For GEMV, we tested inner dimensions of 16, 64, and 256. For GEMM, we tested inner dimensions of 8, 32, and 128 at eight output columns, then tested output widths of two, eight, and 32 at inner dimension 32. The two GEMM sweeps share the same control shape. All 32 cases passed across the four profiles, and the eight repeated controls matched the initial Ekin matrix at printed precision.
+
+The profile rankings held for all eight shapes. GDDR5 had the lowest modeled command time and command energy, while HBM2 had the lowest sum of modeled copy and command times under the configured bandwidths. LPDDR4 command times were 46.5–46.8% lower than DDR4’s, and GDDR5 command times were 70.3–71.0% lower.
+
+A 16× increase in the inner dimension raised modeled command time by 15.70–15.72× for GEMV and 15.64–15.67× for GEMM. The output payload stayed fixed, so modeled copy time rose by approximately 15.12× and 14.33×, respectively. Increasing GEMM output width from two to 32 columns at inner dimension 32 multiplied both transfer directions and the command count by 16, and the modeled times increased by approximately the same factor. This follows the benchmark’s column-by-column implementation, which streams the left matrix for every output column.
+
 ## Scope of the results
 
 The rankings apply to the selected simulator profiles, workload shapes, and bank-level configuration. The copy-plus-command sum represents the two modeled components. Simulator wall time includes host execution and verification and is recorded separately. The host-copy dynamic energy term multiplies event energy by elapsed time, giving it units of mJ·ms. We retain the reported copy energy as a diagnostic. Claims about absolute hardware energy require physical provenance for the profile parameters and a resolved dynamic transfer-energy model.
 
 ## Data and figure sources
 
-Figures 1 and 2 use `hipeac/results/size-bank-matrix-2026-11-05.csv`, which records the two Ekin captures for all 48 rows. Figure 3 uses the original and first-fix columns from `hipeac/results/20261102T040725003575Z-energy-regression/summary.csv` and the final column from `hipeac/results/20261105T041851710339Z-clock-energy-regression/summary.csv`. The project records and the profile audit are indexed in `hipeac/PROGRESS.md`.
+[Figures 1 and 2](HiPEAC_Initial_Matrix_Figures.pdf) use the [combined matrix](../results/size-bank-matrix-2026-11-05.csv), which identifies the two Ekin captures for all 48 rows. Figure 3 uses the original and first-fix columns from the [first-fix summary](../results/20261102T040725003575Z-energy-regression/summary.csv) and the final column from the [clock regression](../results/20261105T041851710339Z-clock-energy-regression/summary.csv). The shape comparison uses the [Ekin shape summary](../results/20261106T040600853459Z-shape-sweep/summary.csv). The [progress log](../PROGRESS.md) indexes the project records and profile audit.

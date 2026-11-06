@@ -85,13 +85,13 @@ Based on the supplied Ekin PC terminal output:
 - LPDDR4 activation changed from -364.8 to 1267.2; GDDR5 changed from -2568 to 840, in the getters' existing model units. Activation + precharge now equals the combined getter.
 - DDR4/HBM2 values and all four reported bandwidth/row-read/tCCD values match the earlier diagnostic.
 
-Direct captures were saved on the PC under [results/20261102T035818Z-ekin-energy-check](results/20261102T035818Z-ekin-energy-check). The source parent revision is in that directory's parent-commit.txt; the correction was still a working-tree change during the check. The raw captures have not been independently downloaded for review; the terminal transcript establishes this entry.
+Direct captures are in the [Ekin parameter check](results/20261102T035818Z-ekin-energy-check). The directory records the parent revision, working-tree correction, and build and diagnostic exit statuses.
 
-The 12 corrected workload reruns remain pending. A new [runner](scripts/run_energy_regression.py) compares their numerical-verification evidence, traffic, command counts, rounded modeled times and energy against the original raw logs. The runner also records simulator wall time separately. Neither the parameter check nor this bounded regression establishes physical energy accuracy.
+The [runner](scripts/run_energy_regression.py) compares numerical verification, traffic, command counts, modeled timing and energy with the original raw logs. It records simulator wall time separately. The parameter check establishes internal consistency for the four profiles.
 
 ## 2026-11-02 — Corrected workload regression passed: 12/12
 
-The supplied Ekin PC terminal output from scripts/run_energy_regression.py reports 12/12 cases passed. Actual run directory: [results/20261102T040725003575Z-energy-regression](results/20261102T040725003575Z-energy-regression). This entry reviews the runner's console summary; the raw captures/validation JSON remain on the PC and have not been independently downloaded.
+The [Ekin first-fix workload regression](results/20261102T040725003575Z-energy-regression) passed 12/12. The pre-commit review confirmed the summary and validation JSON against the raw logs.
 
 - All three fixed-size kernels passed the runner's existing-verifier output checks for all four profiles, with zero launcher status and completed statistics.
 - Expected copied bytes and command counts matched. Modeled copy/command times and copy energy matched their original values at printed precision.
@@ -100,11 +100,11 @@ The supplied Ekin PC terminal output from scripts/run_energy_regression.py repor
 - GDDR5 PIM-command energies changed from negative values to 0.000706 mJ (AXPY), 0.022700 mJ (GEMV), and 0.140371 mJ (GEMM).
 - The runner checked the INIs against the original baseline before execution and captured revision/working changes, hashes, configurations, commands, logs, exit statuses, summary.csv and validation.json in the new directory.
 
-Detailed energy comparison: [findings/activation-energy-regression-2026-11-02.md](findings/activation-energy-regression-2026-11-02.md). The correction and bounded regression are ready to commit with their evidence. This is a validated internal consistency correction for these cases, not a performance optimization or physical calibration. The dimensional/provenance audit and main size/resource experiments remain pending.
+The correction and bounded regression establish internal consistency for these cases. The [detailed comparison](findings/activation-energy-regression-2026-11-02.md) records the first-fix values.
 
 ## 2026-11-02 — Push confirmed; parameter audit started
 
-The user confirmed pushing the preceding correction and validation work. The exact new private commit SHA was not provided; the next collector records it directly from the local checkout.
+The activation cycle-count correction and its regression were pushed in commit `ef0387262582793240e6a98b40c0c8f3114c2354`.
 
 The [parameter audit](findings/memory-parameter-audit-2026-11-02.md) records the four profiles, their actual GDL/SIMD widths, default bandwidths, timing conversions and synthetic geometry. Source tracing and compiled parameter probing were completed in the assistant environment against pinned code plus the two activation corrections. A read-only collector is prepared for the current Ekin checkout.
 
@@ -112,7 +112,7 @@ Open audit items include clock-cycle-to-time conversion in activation/precharge 
 
 ## 2026-11-02 — Ekin audit collected; clock-conversion discrepancy reproduced
 
-The supplied console output from [results/20261102T044229042932Z-parameter-audit](results/20261102T044229042932Z-parameter-audit) shows that doubling tCK doubles row-read time but leaves combined activation/precharge energy unchanged for all four profiles. The reported GDL widths and bandwidth defaults agree with the source audit. Raw audit CSV/JSON and the actual private revision are captured on the PC; they have not been independently downloaded.
+The [pre-correction audit](results/20261102T044229042932Z-parameter-audit) shows that doubling tCK doubles row-read time while combined activation/precharge energy stays constant for all four profiles. The reported GDL widths and bandwidth defaults agree with the source audit. The pre-commit review confirmed the parameter CSV against the probe output.
 
 Downstream tracing shows these cycle-valued activation/precharge terms are converted directly as pJ, without a later clock factor in the bank-level energy contribution. A [separate candidate correction](findings/clock-energy-units-2026-11-02.md) adds tCK to the activate, precharge and combined getters in all four parameter classes. This retains the earlier LPDDR/GDDR timing-term correction.
 
@@ -141,7 +141,29 @@ The Ekin summary from [results/20261105T044149580207Z-size-pilot](results/202611
 - The four-region command times agree with the model prediction to within 0.002 µs, inside the 0.003 µs rounding allowance.
 - [Combined 48-case CSV](results/size-bank-matrix-2026-11-05.csv) preserves the original values and identifies the source capture for each row.
 
-The final-tier evidence supplied for this review is its summary CSV. The preceding archive provided the raw logs and metadata for the original 36 pilot cases. Keep the final-tier raw capture on Ekin with the earlier records.
+The pre-commit review confirmed all 48 raw logs against the two source summaries and the combined CSV.
+
+## 2026-11-06 — Initial results draft and shape sweep
+
+Prepared `HiPEAC_Results_Draft.md` and `HiPEAC_Initial_Matrix_Figures.pdf` from the initial matrix and energy regression summaries. The draft and figures cover the modeled copy and command times, bank-count scaling and the two energy corrections. Their project location is `hipeac/report/`.
+
+Added the [GEMV and GEMM shape sweep](REPRODUCE.md#gemv-and-gemm-shape-sweep) to the pilot runner. It fixes the row count at 32,768 and bank count at 128 while varying the GEMV and GEMM inner dimensions and the GEMM output width. The local build with both energy fixes passed all 32 cases. The eight repeated shapes matched the earlier Ekin `mid-128` values for traffic, commands, modeled timing and modeled energy at printed precision. The existing `mid-128` tier also passed all 12 cases after the runner update.
+
+## 2026-11-06 — Ekin shape sweep completed
+
+The [Ekin shape-sweep capture](results/20261106T040600853459Z-shape-sweep) passed 32/32 cases with zero launcher exit statuses. The supplied `summary.csv` covers all eight shapes for each of the four profiles. Traffic, command counts and modeled timing and energy agree with the local sweep at printed precision. The eight repeated controls also agree with the original Ekin `mid-128` values. Host wall times were recorded separately.
+
+- GDDR5 had the lowest modeled command time and command energy in every shape. HBM2 had the lowest sum of modeled copy and command times under the configured bandwidths.
+- With 16 times more inner terms, command time rose 15.70–15.72× in GEMV and 15.64–15.67× in GEMM. The fixed output payload accounts for the smaller increase in modeled copy time.
+- Increasing GEMM output width from two to 32 columns at inner dimension 32 increased both transfer directions and command count by exactly 16×. Modeled copy and command times also increased by approximately 16×. The benchmark streams the left matrix for each output column.
+
+The [results draft](report/HiPEAC_Results_Draft.md) includes these findings. The captured summary CSV has SHA-256 `5269d9a82e1341b6f7d8b9d21a2300532e71274edd65844c9d643c0fa56fcef3`.
+
+## 2026-11-06 — PC pre-commit review
+
+The review snapshot used parent revision `7f621ef562fd0d19ad633832cc3d6d57b22947c8` with the shape runner, study documents and new run capture in the working tree. The review checked 116 workload logs from the original smoke runs, both energy regressions, the initial matrix and the shape sweep against their summaries. It also checked eight probe rows in each clock audit and matched all four current binary hashes with the four runs using both energy fixes.
+
+A clean rebuild from the snapshot reproduced the 12-case clock regression, 48-case initial matrix and 32-case shape sweep at printed precision. The review also checked the combined CSV against its two source summaries and verified the draft's reported timings and rankings. The [comparison figures](report/HiPEAC_Initial_Matrix_Figures.pdf) render identically to the reviewed figure set.
 
 ## Current status
 
@@ -155,7 +177,12 @@ The final-tier evidence supplied for this review is its summary CSV. The precedi
 - [x] Rerun the 12 workloads with both energy corrections and compare them with the first-fix captures.
 - [x] Reproduce the 36-case size and bank-count pilot on Ekin.
 - [x] Capture the 12 additional Ekin cases at 65,536 outputs and 64 banks to complete the initial 48-case matrix.
-- [ ] Main experiments, report and late Jetson reproduction.
+- [x] Prepare the initial results draft and comparison figures.
+- [x] Prepare and validate the 32-case GEMV and GEMM shape sweep locally.
+- [x] Capture and compare the 32 shape-sweep cases on Ekin.
+- [x] Review the PC checkpoint, including raw evidence, source/build provenance and study documents.
+- [ ] Reproduce the PC reference on Xavier NX and Orin NX.
+- [ ] Complete the paper.
 
 ## Findings to carry forward
 
@@ -167,4 +194,4 @@ The final-tier evidence supplied for this review is its summary CSV. The precedi
 
 ## Next session
 
-Review the current Git status and commit the validated clock correction, runners, findings and result captures as a reproducible checkpoint. Then prepare the comparison figures and report section for the initial matrix, retaining separate modeled transfer/command timings and the documented energy limitations. Broader workload-shape coverage and physical profile provenance remain study tasks.
+Preserve the Ekin shape capture with the earlier PC results and use the completed matrix as the reference for Jetson reproduction. Physical profile provenance and the intended dynamic transfer-energy model remain open.

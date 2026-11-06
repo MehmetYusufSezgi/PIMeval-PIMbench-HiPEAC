@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the HiPEAC bank-level size and bank-count comparison."""
+"""Run the HiPEAC bank-level size, bank-count, and shape comparisons."""
 
 import argparse
 import csv
@@ -22,6 +22,7 @@ TIERS = {
     "large-128": (65536, 128),
     "mid-64": (32768, 64),
     "large-64": (65536, 64),
+    "shape-128": (32768, 128),
 }
 PILOT_TIERS = ("mid-128", "large-128", "mid-64")
 TIMEOUT_SECONDS = 180
@@ -38,11 +39,26 @@ def workloads(size):
     )
 
 
+def shape_workloads(rows):
+    for inner in (16, 64, 256):
+        yield ("gemv", ["-r", str(rows), "-d", str(inner)],
+               (4 * rows * inner, 4 * rows, inner + 1),
+               dict(inner_dimension=inner, output_columns=1))
+
+    for inner, columns in ((8, 8), (32, 8), (128, 8), (32, 2), (32, 32)):
+        # GEMM streams the left matrix again for each output column.
+        yield ("gemm", ["-r", str(rows), "-d", str(inner), "-z", str(columns)],
+               (4 * rows * inner * columns, 4 * rows * columns, columns * (2 * inner + 1)),
+               dict(inner_dimension=inner, output_columns=columns))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--tier", choices=TIERS, help="run a single 12-case tier")
+    parser.add_argument("--tier", choices=TIERS,
+                        help="run one tier; shape-128 varies GEMV and GEMM shapes")
     args = parser.parse_args()
     selected_tiers = (args.tier,) if args.tier else PILOT_TIERS
+    shape_sweep = args.tier == "shape-128"
     root = regression.ROOT
     scripts = Path(__file__).resolve().parent
     sources = ["libpimeval", "PIMbench/axpy/PIM", "PIMbench/gemv/PIM",
@@ -67,7 +83,8 @@ def main():
     environment["LC_ALL"] = "C"
 
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
-    run = root / "hipeac/results" / (stamp + "-size-pilot")
+    suffix = "-shape-sweep" if shape_sweep else "-size-pilot"
+    run = root / "hipeac/results" / (stamp + suffix)
     run.mkdir(parents=True, exist_ok=False)
     print("Saving results to " + str(run.relative_to(root)), flush=True)
     (run / "commit.txt").write_text(regression.git("rev-parse", "HEAD"))
@@ -87,18 +104,23 @@ def main():
     reports, rows = [], []
     for tier in selected_tiers:
         size, banks = TIERS[tier]
+        cases = tuple(shape_workloads(size)) if shape_sweep else tuple(
+            (kernel, workload_args, traffic, {})
+            for kernel, workload_args, traffic in workloads(size))
         common = regression.COMMON.copy()
         common[common.index("--ba") + 1] = str(banks)
         for memory, (_, config) in regression.PROFILES.items():
-            for kernel, args, traffic in workloads(size):
+            for kernel, workload_args, traffic, shape in cases:
                 label = f"{tier}-{memory}-{kernel}"
+                if shape:
+                    label += f"-k{shape['inner_dimension']}-n{shape['output_columns']}"
                 command = [sys.executable, "app_launcher.py", "3", binaries[kernel],
                            "--mem-config", config, *common, "--load-balance", "1",
-                           *args, "-v", "t"]
+                           *workload_args, "-v", "t"]
                 (run / (label + ".command.txt")).write_text(shlex.join(command) + "\n")
                 log = run / (label + ".log")
                 report = dict(case=label, tier=tier, memory=memory, workload=kernel,
-                              output_length=size, banks_per_rank=banks, passed=False)
+                              output_length=size, banks_per_rank=banks, passed=False, **shape)
                 started = time.perf_counter()
                 try:
                     with log.open("w") as stream:
