@@ -1,0 +1,302 @@
+[
+  {
+    "label": "original-build",
+    "command": [
+      "make",
+      "-C",
+      "libpimeval",
+      "-j4"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 7.383063731999755
+  },
+  {
+    "label": "probe-build",
+    "command": [
+      "g++",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/broadcast.cpp",
+      "-std=c++17",
+      "-O2",
+      "-Ilibpimeval/src",
+      "-Llibpimeval/lib",
+      "-lpimeval",
+      "-pthread",
+      "-o",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/broadcast.out"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.26478610199956165
+  },
+  {
+    "label": "0-ddr4-broadcast",
+    "command": [
+      "python3",
+      "app_launcher.py",
+      "0",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/broadcast.out",
+      "--mem-config",
+      "configs/taco/DDR4_8Gb_x16_3200.ini",
+      "--max-threads",
+      "4",
+      "--load-balance",
+      "1"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.032800732999930915
+  },
+  {
+    "label": "0-lpddr4-broadcast",
+    "command": [
+      "python3",
+      "app_launcher.py",
+      "0",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/broadcast.out",
+      "--mem-config",
+      "configs/lpddr/LPDDR4_8Gb_x16_2400.ini",
+      "--max-threads",
+      "4",
+      "--load-balance",
+      "1"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.03250424300040322
+  },
+  {
+    "label": "0-gddr5-broadcast",
+    "command": [
+      "python3",
+      "app_launcher.py",
+      "0",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/broadcast.out",
+      "--mem-config",
+      "configs/gddr/GDDR5_8Gb_x32.ini",
+      "--max-threads",
+      "4",
+      "--load-balance",
+      "1"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.03228325600048265
+  },
+  {
+    "label": "0-hbm2-broadcast",
+    "command": [
+      "python3",
+      "app_launcher.py",
+      "0",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/broadcast.out",
+      "--mem-config",
+      "configs/hbm/HBM2_8Gb_x128.ini",
+      "--max-threads",
+      "4",
+      "--load-balance",
+      "1"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.03193908400044165
+  },
+  {
+    "label": "1-ddr4-broadcast",
+    "command": [
+      "python3",
+      "app_launcher.py",
+      "1",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/broadcast.out",
+      "--mem-config",
+      "configs/taco/DDR4_8Gb_x16_3200.ini",
+      "--max-threads",
+      "4",
+      "--load-balance",
+      "1"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.03241369599982136
+  },
+  {
+    "label": "1-lpddr4-broadcast",
+    "command": [
+      "python3",
+      "app_launcher.py",
+      "1",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/broadcast.out",
+      "--mem-config",
+      "configs/lpddr/LPDDR4_8Gb_x16_2400.ini",
+      "--max-threads",
+      "4",
+      "--load-balance",
+      "1"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.01594000600016443
+  },
+  {
+    "label": "1-gddr5-broadcast",
+    "command": [
+      "python3",
+      "app_launcher.py",
+      "1",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/broadcast.out",
+      "--mem-config",
+      "configs/gddr/GDDR5_8Gb_x32.ini",
+      "--max-threads",
+      "4",
+      "--load-balance",
+      "1"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.03245651900033408
+  },
+  {
+    "label": "1-hbm2-broadcast",
+    "command": [
+      "python3",
+      "app_launcher.py",
+      "1",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/broadcast.out",
+      "--mem-config",
+      "configs/hbm/HBM2_8Gb_x128.ini",
+      "--max-threads",
+      "4",
+      "--load-balance",
+      "1"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.03207826200014097
+  },
+  {
+    "label": "2-ddr4-broadcast",
+    "command": [
+      "python3",
+      "app_launcher.py",
+      "2",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/broadcast.out",
+      "--mem-config",
+      "configs/taco/DDR4_8Gb_x16_3200.ini",
+      "--max-threads",
+      "4",
+      "--load-balance",
+      "1"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.0321600130000661
+  },
+  {
+    "label": "2-lpddr4-broadcast",
+    "command": [
+      "python3",
+      "app_launcher.py",
+      "2",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/broadcast.out",
+      "--mem-config",
+      "configs/lpddr/LPDDR4_8Gb_x16_2400.ini",
+      "--max-threads",
+      "4",
+      "--load-balance",
+      "1"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.03250077800021245
+  },
+  {
+    "label": "2-gddr5-broadcast",
+    "command": [
+      "python3",
+      "app_launcher.py",
+      "2",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/broadcast.out",
+      "--mem-config",
+      "configs/gddr/GDDR5_8Gb_x32.ini",
+      "--max-threads",
+      "4",
+      "--load-balance",
+      "1"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.032441710000057356
+  },
+  {
+    "label": "2-hbm2-broadcast",
+    "command": [
+      "python3",
+      "app_launcher.py",
+      "2",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/broadcast.out",
+      "--mem-config",
+      "configs/hbm/HBM2_8Gb_x128.ini",
+      "--max-threads",
+      "4",
+      "--load-balance",
+      "1"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.03226553199965565
+  },
+  {
+    "label": "3-ddr4-broadcast",
+    "command": [
+      "python3",
+      "app_launcher.py",
+      "3",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/broadcast.out",
+      "--mem-config",
+      "configs/taco/DDR4_8Gb_x16_3200.ini",
+      "--max-threads",
+      "4",
+      "--load-balance",
+      "1"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.03194226300001901
+  },
+  {
+    "label": "3-lpddr4-broadcast",
+    "command": [
+      "python3",
+      "app_launcher.py",
+      "3",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/broadcast.out",
+      "--mem-config",
+      "configs/lpddr/LPDDR4_8Gb_x16_2400.ini",
+      "--max-threads",
+      "4",
+      "--load-balance",
+      "1"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.03227641700050299
+  },
+  {
+    "label": "3-gddr5-broadcast",
+    "command": [
+      "python3",
+      "app_launcher.py",
+      "3",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/broadcast.out",
+      "--mem-config",
+      "configs/gddr/GDDR5_8Gb_x32.ini",
+      "--max-threads",
+      "4",
+      "--load-balance",
+      "1"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.03231027299989364
+  },
+  {
+    "label": "3-hbm2-broadcast",
+    "command": [
+      "python3",
+      "app_launcher.py",
+      "3",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/broadcast.out",
+      "--mem-config",
+      "configs/hbm/HBM2_8Gb_x128.ini",
+      "--max-threads",
+      "4",
+      "--load-balance",
+      "1"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.032303124999998545
+  }
+]

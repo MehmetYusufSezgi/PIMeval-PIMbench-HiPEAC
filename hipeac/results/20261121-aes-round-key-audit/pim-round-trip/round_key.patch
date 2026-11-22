@@ -1,0 +1,24 @@
+--- aes.cpp
++++ aes_pim_encrypt_decrypt_diagnostic.cpp
+@@ -2106,7 +2106,8 @@
+         aesMixColumns(bufT0ObjBuf);
+ 
+         if( l & 1 ){
+-            aesAddRoundKey(bufT0ObjBuf, cpkObjBuf, bufTObjBuf);
++            std::vector<PIMAuxilary*> oddRoundKey(cpkObjBuf->begin() + 16, cpkObjBuf->end());
++            aesAddRoundKey(bufT0ObjBuf, &oddRoundKey, bufTObjBuf);
+         }
+         else{
+             aesExpandEncKey(ctx_key_local, &rcon, sbox);
+@@ -2197,9 +2198,8 @@
+             for (unsigned j = 0; j < 32; ++j) {
+                 pimBroadcastUInt((*cpkObjBuf)[j]->pimObjId, ctx_key_local[j]);
+             }
+-            // aesAddRoundKey(bufT, ctx_key_local);
+-            aesAddRoundKey(bufT0ObjBuf, cpkObjBuf, bufT0ObjBuf);
+-
++            std::vector<PIMAuxilary*> oddRoundKey(cpkObjBuf->begin() + 16, cpkObjBuf->end());
++            aesAddRoundKey(bufT0ObjBuf, &oddRoundKey, bufT0ObjBuf);
+         }
+         else{
+             // aesAddRoundKey(bufT, ctx_key_local);

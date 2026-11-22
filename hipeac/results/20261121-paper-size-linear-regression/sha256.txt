@@ -1,0 +1,8 @@
+80e702878221f7a8d95961538e2842b0070d9976bf0e47304da7d9c3239488ab  hipeac/results/20261121-paper-size-linear-regression/run.sh
+486f5183749d7d0d154fc19db17dc26fbbc0a888c72289cc342af345070c5efe  hipeac/results/20261121-paper-size-linear-regression/build.sh
+4d34aa951cf203dcd4543ef5db9f1f7cd95455b703efe48b479d6b4dac2bf760  hipeac/results/20261121-paper-size-linear-regression/lr_wide_reference.cpp
+a25a6915e17646224dd46e7e74b1c5841bb334137ec1f4a0ac526a747b3ffccd  .hipeac-paper-scale/PIMbench/linear-regression/PIM/lr_wide_reference.out
+6d1f83a8deaacdb18836247445587c2232e454fbf99bb205716fb8a87e938b73  .hipeac-paper-scale/configs/taco/DDR4_8Gb_x16_3200.ini
+a097880935b6c2198562e2ff0b8037fe375bc2b3996a8d02c5bd6e88a1802595  .hipeac-paper-scale/configs/taco/HBM2_8Gb_x128.ini
+15b84d767098f8e447f0da45fede7846929dca143452deaddc8eb8aa50c5ec16  .hipeac-paper-scale/configs/lpddr/LPDDR4_8Gb_x16_2400.ini
+498992f6b4c3517ce056f5a234c4117f19cb6bcda8c1375ab24eacbddde55ea7  .hipeac-paper-scale/configs/gddr/GDDR5_8Gb_x32.ini

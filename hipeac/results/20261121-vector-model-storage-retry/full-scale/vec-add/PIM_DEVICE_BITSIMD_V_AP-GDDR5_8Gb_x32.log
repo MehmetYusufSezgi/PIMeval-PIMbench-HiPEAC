@@ -1,0 +1,38 @@
+PIM-Warning: Running analysis only mode. Ignoring computation for fast performance and energy analysis.
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: .hipeac-paper-scale/configs/gddr/GDDR5_8Gb_x32.ini
+PIM-Config: Memory Protocol: GDDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BITSIMD_V_AP
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for bit-serial PIM
+PIM-Info: Created PIM device with 10240 cores of 8192 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+Modeling stock vec-add commands at length 2147483648
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 10240
+        Number of Rows per Core : 8192
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 53.360000
+                 Row Write (ns) : 53.360000
+                      tCCD (ns) : 1.334000
+Data Copy Stats:
+                                Host to Device : 17179869184 bytes
+                                Device to Host : 8589934592 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 25769803776 bytes      93.750000 ms Estimated Runtime     343.125297 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  add.int32.v :          1       0.136551      23.546509      91.201783   65.02   32.51    2.46
+                              TOTAL --------- :          1       0.136551      23.546509      91.201783   65.02   32.51    2.46
+----------------------------------------

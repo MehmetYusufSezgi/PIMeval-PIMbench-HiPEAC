@@ -1,0 +1,47 @@
+PIM-Warning: Running analysis only mode. Ignoring computation for fast performance and energy analysis.
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: .hipeac-paper-scale/configs/lpddr/LPDDR4_8Gb_x16_2400.ini
+PIM-Config: Memory Protocol: LPDDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BANK_LEVEL
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate all subarrays within a bank as a single core
+PIM-Info: Created performance energy model for bank-level PIM
+PIM-Info: Created PIM device with 1280 cores of 65536 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+AES-256-ECB encrypt blocks=67108865
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BANK_LEVEL
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 1280
+        Number of Rows per Core : 65536
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 39.010000
+                 Row Write (ns) : 39.010000
+                      tCCD (ns) : 3.320000
+Data Copy Stats:
+                                Host to Device : 1073741840 bytes
+                                Device to Host : 1073741840 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 2147483680 bytes       7.812500 ms Estimated Runtime      17.625053 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                             aes_sbox.uint8.h :        224      60.894006     603.911737      24.891693    0.48    3.48   96.04
+                           and_scalar.uint8.h :        208       3.942655     426.806362      32.704864    7.06   49.89   43.05
+                    bit_slice_extract.uint8.h :        208       3.933505     427.435711      32.656710    6.85   50.01   43.15
+                            broadcast.uint8.h :        288       2.723622      63.987835       0.000000    0.00  100.00    0.00
+                       cond_broadcast.uint8.h :        208       5.900565     646.387495      21.594855   37.90   33.34   28.76
+                             copy_o2o.uint8.h :       1344      25.420470    2750.644218       0.000000   50.00   50.00    0.00
+                         shift_bits_l.uint8.h :        208       3.933505     426.205782      32.750949    6.85   50.01   43.15
+                         shift_bits_r.uint8.h :        208       3.933505     426.205782      32.750949    6.85   50.01   43.15
+                                  xor.uint8.h :       1228      34.836031    3816.172328      21.594855   37.90   33.34   28.76
+                              TOTAL --------- :       4124     145.517864    9587.757251      17.442587   30.91   45.16   23.93
+----------------------------------------
+Completed AES model

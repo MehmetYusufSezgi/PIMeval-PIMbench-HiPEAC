@@ -1,0 +1,107 @@
+[
+  {
+    "label": "build-library-clean",
+    "command": [
+      "make",
+      "-C",
+      "libpimeval",
+      "clean"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.0038109529996290803
+  },
+  {
+    "label": "build-library",
+    "command": [
+      "make",
+      "-C",
+      "libpimeval",
+      "-j4"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 7.981966208999438
+  },
+  {
+    "label": "build-aes",
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/aes/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 1.9188707169996633
+  },
+  {
+    "label": "build-filter-by-key",
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/filter-by-key/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.7161756890000106
+  },
+  {
+    "label": "build-aes-harness",
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-Wall",
+      "-Wno-unknown-pragmas",
+      "-DAUDIT_AES",
+      "-Ilibpimeval/include",
+      "-Iutil",
+      "hipeac/diagnostics/verify_remaining_kernels.cpp",
+      "PIMbench/aes/PIM/PIMAuxilary.cpp",
+      "-Llibpimeval/lib",
+      "-lpimeval",
+      "-pthread",
+      "-o",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/aes-verified.out"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 1.9693089860002146
+  },
+  {
+    "label": "build-filter-bounded",
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-Wno-unknown-pragmas",
+      "-Ilibpimeval/include",
+      "-Iutil",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/filter-bounded.cpp",
+      "-Llibpimeval/lib",
+      "-lpimeval",
+      "-pthread",
+      "-o",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/filter-bounded.out"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.7158548689994859
+  },
+  {
+    "label": "fixture-openssl",
+    "command": [
+      "openssl",
+      "enc",
+      "-aes-256-ecb",
+      "-K",
+      "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "-nosalt",
+      "-nopad",
+      "-in",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/fixtures/aes-plain.bin",
+      "-out",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/fixtures/aes-expected.bin"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.007857259999582311
+  }
+]

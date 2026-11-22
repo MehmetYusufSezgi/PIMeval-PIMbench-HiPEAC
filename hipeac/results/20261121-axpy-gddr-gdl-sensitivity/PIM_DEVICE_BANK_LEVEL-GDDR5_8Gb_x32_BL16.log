@@ -1,0 +1,37 @@
+Running PIM AXPY for vector length: 263435456
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: hipeac/results/20261121-axpy-gddr-gdl-sensitivity/GDDR5_8Gb_x32_BL16.ini
+PIM-Config: Memory Protocol: GDDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BANK_LEVEL
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate all subarrays within a bank as a single core
+PIM-Info: Created performance energy model for bank-level PIM
+PIM-Info: Created PIM device with 1280 cores of 65536 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BANK_LEVEL
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 1280
+        Number of Rows per Core : 65536
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 53.360000
+                 Row Write (ns) : 53.360000
+                      tCCD (ns) : 1.334000
+Data Copy Stats:
+                                Host to Device : 2107483648 bytes
+                                Device to Host : 1053741824 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 3161225472 bytes      11.500471 ms Estimated Runtime      42.091761 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                           scaled_add.int32.h :          1       0.154507      13.457292      39.151333   33.35   33.33   33.32
+                              TOTAL --------- :          1       0.154507      13.457292      39.151333   33.35   33.33   33.32
+----------------------------------------

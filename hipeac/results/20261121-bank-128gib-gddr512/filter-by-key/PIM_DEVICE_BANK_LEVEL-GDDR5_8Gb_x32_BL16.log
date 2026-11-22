@@ -1,0 +1,38 @@
+PIM-Warning: Running analysis only mode. Ignoring computation for fast performance and energy analysis.
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: hipeac/results/20261121-axpy-gddr-gdl-sensitivity/GDDR5_8Gb_x32_BL16.ini
+PIM-Config: Memory Protocol: GDDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BANK_LEVEL
+PIM-Config: #ranks = 16, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate all subarrays within a bank as a single core
+PIM-Info: Created performance energy model for bank-level PIM
+PIM-Info: Created PIM device with 2048 cores of 65536 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+Filter PIM phase, keys=2147483648, predicate: key < 10
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BANK_LEVEL
+ Rank, Bank, Subarray, Row, Col : 16, 128, 16, 4096, 8192
+            Number of PIM Cores : 2048
+        Number of Rows per Core : 65536
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 53.360000
+                 Row Write (ns) : 53.360000
+                      tCCD (ns) : 1.334000
+Data Copy Stats:
+                                Host to Device : 17179869184 bytes
+                                Device to Host : 268435456 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 17448304640 bytes      39.672852 ms Estimated Runtime     232.324413 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                           lt_scalar.uint64.h :          1       1.049198     207.022468      10.373191   25.00   50.00   25.00
+                              TOTAL --------- :          1       1.049198     207.022468      10.373191   25.00   50.00   25.00
+----------------------------------------

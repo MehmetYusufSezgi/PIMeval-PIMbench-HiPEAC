@@ -1,0 +1,1 @@
+/usr/bin/python3 app_launcher.py 1 PIMbench/gemv/PIM/gemv.out --mem-config configs/taco/DDR4_8Gb_x16_3200.ini --ra 1 --ba 128 --sa 32 --ro 1024 --co 8192 --max-threads 4 --load-balance 1 -r 64 -d 32 -v t

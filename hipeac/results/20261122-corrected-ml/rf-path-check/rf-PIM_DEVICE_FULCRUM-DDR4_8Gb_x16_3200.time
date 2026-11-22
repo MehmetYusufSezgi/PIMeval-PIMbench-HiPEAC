@@ -1,0 +1,23 @@
+	Command being timed: "timeout 300s env -i PATH=/usr/bin:/bin LC_ALL=C PIMEVAL_SIM_TARGET=PIM_DEVICE_FULCRUM PIMEVAL_NUM_RANKS=10 PIMEVAL_MAX_NUM_THREADS=4 PIMEVAL_NUM_BANK_PER_RANK=128 PIMEVAL_NUM_SUBARRAY_PER_BANK=16 PIMEVAL_NUM_ROW_PER_SUBARRAY=4096 PIMEVAL_NUM_COL_PER_SUBARRAY=8192 PIMEVAL_MEM_CONFIG=.hipeac-paper-scale/configs/taco/DDR4_8Gb_x16_3200.ini hipeac/results/20261122-corrected-ml/rf-path-check/rf.out 2000"
+	User time (seconds): 0.28
+	System time (seconds): 0.05
+	Percent of CPU this job got: 188%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 36456
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 8527
+	Voluntary context switches: 5050
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

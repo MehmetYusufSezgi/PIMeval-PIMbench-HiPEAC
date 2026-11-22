@@ -1,0 +1,5 @@
+architecture,profile,exit_code,model_completion,wall_time,peak_rss_kib,bytes_transferred,modeled_copy_ms,command_count,modeled_command_ms,modeled_command_mj,reported_host_ms,reported_host_prefix_ms
+PIM_DEVICE_BITSIMD_V_AP,.hipeac-paper-scale/configs/taco/DDR4_8Gb_x16_3200.ini,0,pass,9:49.04,537548,0,3.906250,6308,54.038129,29462.444578,,
+PIM_DEVICE_BITSIMD_V_AP,.hipeac-paper-scale/configs/lpddr/LPDDR4_8Gb_x16_2400.ini,0,pass,9:01.53,537456,0,3.906250,6308,46.278459,21318.639163,,
+PIM_DEVICE_BITSIMD_V_AP,.hipeac-paper-scale/configs/gddr/GDDR5_8Gb_x32.ini,0,pass,8:29.79,537444,0,3.906250,6308,60.492402,10155.303959,,
+PIM_DEVICE_BITSIMD_V_AP,.hipeac-paper-scale/configs/taco/HBM2_8Gb_x128.ini,0,pass,8:07.26,537300,0,0.350877,6308,54.005044,10252.519931,,

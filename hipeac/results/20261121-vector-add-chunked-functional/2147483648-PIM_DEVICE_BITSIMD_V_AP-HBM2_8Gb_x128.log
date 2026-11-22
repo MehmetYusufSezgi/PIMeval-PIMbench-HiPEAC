@@ -1,0 +1,53 @@
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: .hipeac-paper-scale/configs/taco/HBM2_8Gb_x128.ini
+PIM-Config: Memory Protocol: HBM
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BITSIMD_V_AP
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 12
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for bit-serial PIM
+PIM-Info: Created PIM device with 10240 cores of 8192 rows and 8192 columns.
+PIM-Info: Created thread pool with 11 threads.
+Verified through element count: 134217728
+Verified through element count: 268435456
+Verified through element count: 402653184
+Verified through element count: 536870912
+Verified through element count: 671088640
+Verified through element count: 805306368
+Verified through element count: 939524096
+Verified through element count: 1073741824
+Verified through element count: 1207959552
+Verified through element count: 1342177280
+Verified through element count: 1476395008
+Verified through element count: 1610612736
+Verified through element count: 1744830464
+Verified through element count: 1879048192
+Verified through element count: 2013265920
+Verified through element count: 2147483648
+Verified every sum: 2147483648
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 10240
+        Number of Rows per Core : 8192
+        Number of Cols per Core : 8192
+                Typical Rank BW : 285.000000 GB/s
+                  Row Read (ns) : 47.000000
+                 Row Write (ns) : 47.000000
+                      tCCD (ns) : 2.000000
+Data Copy Stats:
+                                Host to Device : 17179869184 bytes
+                                Device to Host : 8589934592 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 25769803776 bytes       8.421053 ms Estimated Runtime      11.115839 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  add.int32.v :         16       0.150592      29.513277      72.763307   63.92   31.96    4.12
+                              TOTAL --------- :         16       0.150592      29.513277      72.763307   63.92   31.96    4.12
+----------------------------------------

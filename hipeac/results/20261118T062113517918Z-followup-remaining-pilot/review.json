@@ -1,0 +1,70 @@
+{
+  "raw_log_checks_passed": true,
+  "completed_cases": 64,
+  "functional_passed": 48,
+  "functional_failed": 16,
+  "fixture_hashes_match": true,
+  "cross_profile_checks": [
+    {
+      "architecture": "PIM_DEVICE_BANK_LEVEL",
+      "case": "filter-key-0",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BANK_LEVEL",
+      "case": "filter-key-1000",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BANK_LEVEL",
+      "case": "filter-key-500",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V",
+      "case": "filter-key-0",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V",
+      "case": "filter-key-1000",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V",
+      "case": "filter-key-500",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+      "case": "filter-key-0",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+      "case": "filter-key-1000",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+      "case": "filter-key-500",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_FULCRUM",
+      "case": "filter-key-0",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_FULCRUM",
+      "case": "filter-key-1000",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_FULCRUM",
+      "case": "filter-key-500",
+      "cross_profile_traffic_and_commands_agree": true
+    }
+  ],
+  "note": "Failed benchmark cases are preserved, not reclassified as passes."
+}

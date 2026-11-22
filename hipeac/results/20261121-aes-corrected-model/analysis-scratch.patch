@@ -1,0 +1,49 @@
+--- aes_pim_encrypt_decrypt_diagnostic.cpp
++++ aes_model_core.cpp
+@@ -1598,7 +1598,7 @@
+     for (unsigned j = 0; j < AES_BLOCK_SIZE; ++j)
+     {
+        #pragma omp parallel for 
+-       for (unsigned i = 0; i < (*inputObjBuf)[0]->numElements; ++i) {
++       for (unsigned i = 0; i < (*inputObjBuf)[0]->array.size(); ++i) {
+            b = (*inputObjBuf)[j]->array[i];
+            (*inputObjBuf)[j]->array[i] = sbox[b];
+        }
+@@ -1638,7 +1638,7 @@
+     for (unsigned j = 0; j < AES_BLOCK_SIZE; ++j)
+     {
+        #pragma omp parallel for 
+-       for (unsigned i = 0; i < (*inputObjBuf)[0]->numElements; ++i) {
++       for (unsigned i = 0; i < (*inputObjBuf)[0]->array.size(); ++i) {
+            b = (*inputObjBuf)[j]->array[i];
+            (*inputObjBuf)[j]->array[i] = sboxinv[b];
+        }
+--- PIMAuxilary.cpp
++++ aes_model_aux.cpp
+@@ -13,7 +13,7 @@
+         std::cout << "Abort" << std::endl;
+         abort();
+     }
+-    this->array = *(new std::vector<uint8_t>(src->numElements));
++    this->array.resize(pimIsAnalysisMode() ? 1 : src->numElements);
+     this->array.assign(src->array.begin(), src->array.end());  // Copy all elements from src to dest
+     this->allocType = src->allocType;
+     this->numElements = src->numElements;
+@@ -26,7 +26,7 @@
+         std::cout << "Abort" << std::endl;
+         abort();
+     }
+-    this->array = *(new std::vector<uint8_t>(numElements));
++    this->array.resize(pimIsAnalysisMode() ? 1 : numElements);
+     this->allocType = allocType;
+     this->numElements = numElements;
+     this->dataType = dataType;
+@@ -38,7 +38,7 @@
+         std::cout << "Abort" << std::endl;
+         abort();
+     }
+-    this->array = std::vector<uint8_t>(numElements);
++    this->array.resize(pimIsAnalysisMode() ? 1 : numElements);
+     this->allocType = allocType;
+     this->numElements = numElements;
+     this->dataType = dataType;

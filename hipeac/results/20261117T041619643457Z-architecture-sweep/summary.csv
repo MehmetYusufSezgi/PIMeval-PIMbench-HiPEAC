@@ -1,0 +1,97 @@
+case,architecture,memory,workload,exit_status,simulator_wall_seconds,functional_passed,verification_evidence,model_warnings,errors,total_copy_bytes,copy_runtime_ms,reported_copy_energy_mj_diagnostic,pim_command_count,pim_command_runtime_ms,pim_command_energy_mj,modeled_metrics_usable
+0-ddr4-axpy,PIM_DEVICE_BITSIMD_V,ddr4,axpy,0,0.03236363899998196,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000120,1,0.060523,6.009443,True
+0-ddr4-gemv,PIM_DEVICE_BITSIMD_V,ddr4,gemv,0,0.0320926370000052,True,explicit success marker,,,8448,0.000307,0.000083,33,1.938303,189.300552,True
+0-ddr4-gemm,PIM_DEVICE_BITSIMD_V,ddr4,gemm,0,0.03209315899994181,True,verification enabled; absence of mismatch (upstream verifier limitation),,,17408,0.000633,0.000170,264,7.759503,756.803637,True
+0-ddr4-vec-add,PIM_DEVICE_BITSIMD_V,ddr4,vec-add,0,0.03234180999993441,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000120,1,0.004720,0.495949,True
+0-ddr4-prefix-sum,PIM_DEVICE_BITSIMD_V,ddr4,prefix-sum,0,0.03265478200000871,True,verification enabled; absence of mismatch (upstream verifier limitation),,,86016,0.003129,0.000841,10,0.047200,4.959493,True
+0-ddr4-radix-sort,PIM_DEVICE_BITSIMD_V,ddr4,radix-sort,0,0.06438937799998712,True,explicit success marker,,,155648,0.005662,0.001522,2080,2.273478,209.989918,True
+0-lpddr4-axpy,PIM_DEVICE_BITSIMD_V,lpddr4,axpy,0,0.03173215100002835,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000101,1,0.053920,4.246854,True
+0-lpddr4-gemv,PIM_DEVICE_BITSIMD_V,lpddr4,gemv,0,0.032166936999942664,True,explicit success marker,,,8448,0.000307,0.000069,33,1.726798,131.944551,True
+0-lpddr4-gemm,PIM_DEVICE_BITSIMD_V,lpddr4,gemm,0,0.032350387000064984,True,verification enabled; absence of mismatch (upstream verifier limitation),,,17408,0.000633,0.000143,264,6.912612,527.252089,True
+0-lpddr4-vec-add,PIM_DEVICE_BITSIMD_V,lpddr4,vec-add,0,0.03216931499991915,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000101,1,0.004067,0.347550,True
+0-lpddr4-prefix-sum,PIM_DEVICE_BITSIMD_V,lpddr4,prefix-sum,0,0.032373226999993676,True,verification enabled; absence of mismatch (upstream verifier limitation),,,86016,0.003129,0.000706,10,0.040670,3.475495,True
+0-lpddr4-radix-sort,PIM_DEVICE_BITSIMD_V,lpddr4,radix-sort,0,0.06401039200000014,True,explicit success marker,,,155648,0.005662,0.001277,2080,2.073209,149.365154,True
+0-gddr5-axpy,PIM_DEVICE_BITSIMD_V,gddr5,axpy,0,0.03170157099998505,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000164,1,0.065079,2.021823,True
+0-gddr5-gemv,PIM_DEVICE_BITSIMD_V,gddr5,gemv,0,0.032124601999953484,True,explicit success marker,,,8448,0.000307,0.000112,33,2.084284,63.109816,True
+0-gddr5-gemm,PIM_DEVICE_BITSIMD_V,gddr5,gemm,0,0.03211053300003641,True,verification enabled; absence of mismatch (upstream verifier limitation),,,17408,0.000633,0.000232,264,8.344138,252.229939,True
+0-gddr5-vec-add,PIM_DEVICE_BITSIMD_V,gddr5,vec-add,0,0.031779131999996935,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000164,1,0.005252,0.165908,True
+0-gddr5-prefix-sum,PIM_DEVICE_BITSIMD_V,gddr5,prefix-sum,0,0.0320330010000589,True,verification enabled; absence of mismatch (upstream verifier limitation),,,86016,0.003129,0.001145,10,0.052520,1.659078,True
+0-gddr5-radix-sort,PIM_DEVICE_BITSIMD_V,gddr5,radix-sort,0,0.06424523700002283,True,explicit success marker,,,155648,0.005662,0.002072,2080,2.384344,71.038614,True
+0-hbm2-axpy,PIM_DEVICE_BITSIMD_V,hbm2,axpy,0,0.03193406800005505,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000040,0.000005,1,0.059554,2.012466,True
+0-hbm2-gemv,PIM_DEVICE_BITSIMD_V,hbm2,gemv,0,0.03174013499994999,True,explicit success marker,,,8448,0.000028,0.000004,33,1.907296,62.016544,True
+0-hbm2-gemm,PIM_DEVICE_BITSIMD_V,hbm2,gemm,0,0.03205097800002932,True,verification enabled; absence of mismatch (upstream verifier limitation),,,17408,0.000057,0.000008,264,7.635456,247.749330,True
+0-hbm2-vec-add,PIM_DEVICE_BITSIMD_V,hbm2,vec-add,0,0.03187060899995231,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000040,0.000005,1,0.004706,0.163901,True
+0-hbm2-prefix-sum,PIM_DEVICE_BITSIMD_V,hbm2,prefix-sum,0,0.03219762799994896,True,verification enabled; absence of mismatch (upstream verifier limitation),,,86016,0.000281,0.000037,10,0.047060,1.639013,True
+0-hbm2-radix-sort,PIM_DEVICE_BITSIMD_V,hbm2,radix-sort,0,0.0640443199999936,True,explicit success marker,,,155648,0.000509,0.000067,2080,2.216609,71.087124,True
+1-ddr4-axpy,PIM_DEVICE_BITSIMD_V_AP,ddr4,axpy,0,0.015775656999949206,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000120,1,0.060523,6.009443,True
+1-ddr4-gemv,PIM_DEVICE_BITSIMD_V_AP,ddr4,gemv,0,0.03175361099999918,True,explicit success marker,,,8448,0.000307,0.000083,33,1.938303,189.300552,True
+1-ddr4-gemm,PIM_DEVICE_BITSIMD_V_AP,ddr4,gemm,0,0.032185523999942234,True,verification enabled; absence of mismatch (upstream verifier limitation),,,17408,0.000633,0.000170,264,7.759503,756.803637,True
+1-ddr4-vec-add,PIM_DEVICE_BITSIMD_V_AP,ddr4,vec-add,0,0.031868676000044616,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000120,1,0.004720,0.495949,True
+1-ddr4-prefix-sum,PIM_DEVICE_BITSIMD_V_AP,ddr4,prefix-sum,0,0.01585845399995378,True,verification enabled; absence of mismatch (upstream verifier limitation),,,86016,0.003129,0.000841,10,0.047200,4.959493,True
+1-ddr4-radix-sort,PIM_DEVICE_BITSIMD_V_AP,ddr4,radix-sort,0,0.06411557199999152,True,explicit success marker,,,155648,0.005662,0.001522,2080,2.273478,209.989918,True
+1-lpddr4-axpy,PIM_DEVICE_BITSIMD_V_AP,lpddr4,axpy,0,0.03190761600001224,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000101,1,0.053920,4.246854,True
+1-lpddr4-gemv,PIM_DEVICE_BITSIMD_V_AP,lpddr4,gemv,0,0.03218958399997973,True,explicit success marker,,,8448,0.000307,0.000069,33,1.726798,131.944551,True
+1-lpddr4-gemm,PIM_DEVICE_BITSIMD_V_AP,lpddr4,gemm,0,0.03192452799999046,True,verification enabled; absence of mismatch (upstream verifier limitation),,,17408,0.000633,0.000143,264,6.912612,527.252089,True
+1-lpddr4-vec-add,PIM_DEVICE_BITSIMD_V_AP,lpddr4,vec-add,0,0.03197876100000485,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000101,1,0.004067,0.347550,True
+1-lpddr4-prefix-sum,PIM_DEVICE_BITSIMD_V_AP,lpddr4,prefix-sum,0,0.03191023099998347,True,verification enabled; absence of mismatch (upstream verifier limitation),,,86016,0.003129,0.000706,10,0.040670,3.475495,True
+1-lpddr4-radix-sort,PIM_DEVICE_BITSIMD_V_AP,lpddr4,radix-sort,0,0.06453717299996242,True,explicit success marker,,,155648,0.005662,0.001277,2080,2.073209,149.365154,True
+1-gddr5-axpy,PIM_DEVICE_BITSIMD_V_AP,gddr5,axpy,0,0.03206425400003354,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000164,1,0.065079,2.021823,True
+1-gddr5-gemv,PIM_DEVICE_BITSIMD_V_AP,gddr5,gemv,0,0.01603092100003778,True,explicit success marker,,,8448,0.000307,0.000112,33,2.084284,63.109816,True
+1-gddr5-gemm,PIM_DEVICE_BITSIMD_V_AP,gddr5,gemm,0,0.03217691700001524,True,verification enabled; absence of mismatch (upstream verifier limitation),,,17408,0.000633,0.000232,264,8.344138,252.229939,True
+1-gddr5-vec-add,PIM_DEVICE_BITSIMD_V_AP,gddr5,vec-add,0,0.015791737999961697,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000164,1,0.005252,0.165908,True
+1-gddr5-prefix-sum,PIM_DEVICE_BITSIMD_V_AP,gddr5,prefix-sum,0,0.03212532199995621,True,verification enabled; absence of mismatch (upstream verifier limitation),,,86016,0.003129,0.001145,10,0.052520,1.659078,True
+1-gddr5-radix-sort,PIM_DEVICE_BITSIMD_V_AP,gddr5,radix-sort,0,0.11443806600004791,True,explicit success marker,,,155648,0.005662,0.002072,2080,2.384344,71.038614,True
+1-hbm2-axpy,PIM_DEVICE_BITSIMD_V_AP,hbm2,axpy,0,0.032162827000092875,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000040,0.000005,1,0.059554,2.012466,True
+1-hbm2-gemv,PIM_DEVICE_BITSIMD_V_AP,hbm2,gemv,0,0.0322343309999269,True,explicit success marker,,,8448,0.000028,0.000004,33,1.907296,62.016544,True
+1-hbm2-gemm,PIM_DEVICE_BITSIMD_V_AP,hbm2,gemm,0,0.03222754099999747,True,verification enabled; absence of mismatch (upstream verifier limitation),,,17408,0.000057,0.000008,264,7.635456,247.749330,True
+1-hbm2-vec-add,PIM_DEVICE_BITSIMD_V_AP,hbm2,vec-add,0,0.03205881900009899,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000040,0.000005,1,0.004706,0.163901,True
+1-hbm2-prefix-sum,PIM_DEVICE_BITSIMD_V_AP,hbm2,prefix-sum,0,0.03203061500005333,True,verification enabled; absence of mismatch (upstream verifier limitation),,,86016,0.000281,0.000037,10,0.047060,1.639013,True
+1-hbm2-radix-sort,PIM_DEVICE_BITSIMD_V_AP,hbm2,radix-sort,0,0.06429124200008118,True,explicit success marker,,,155648,0.000509,0.000067,2080,2.216609,71.087124,True
+2-ddr4-axpy,PIM_DEVICE_FULCRUM,ddr4,axpy,0,0.03192817000001469,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000120,1,0.000101,0.010259,True
+2-ddr4-gemv,PIM_DEVICE_FULCRUM,ddr4,gemv,0,0.015987848000008853,True,explicit success marker,,,8448,0.000307,0.000083,33,0.003265,0.333431,True
+2-ddr4-gemm,PIM_DEVICE_FULCRUM,ddr4,gemm,0,0.032050641000068936,True,verification enabled; absence of mismatch (upstream verifier limitation),,,17408,0.000633,0.000170,264,0.031152,3.323418,True
+2-ddr4-vec-add,PIM_DEVICE_FULCRUM,ddr4,vec-add,0,0.016271580999955404,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000120,1,0.000141,0.015385,True
+2-ddr4-prefix-sum,PIM_DEVICE_FULCRUM,ddr4,prefix-sum,0,0.015838520000102108,True,verification enabled; absence of mismatch (upstream verifier limitation),,,8192,0.000298,0.000080,1,0.000294,0.010707,True
+2-ddr4-radix-sort,PIM_DEVICE_FULCRUM,ddr4,radix-sort,0,0.1143437980000499,True,explicit success marker,,,32768,0.001192,0.000320,2052,0.147240,16.197264,True
+2-lpddr4-axpy,PIM_DEVICE_FULCRUM,lpddr4,axpy,0,0.03240386400000261,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000101,1,0.000085,0.007144,True
+2-lpddr4-gemv,PIM_DEVICE_FULCRUM,lpddr4,gemv,0,0.03189015999998901,True,explicit success marker,,,8448,0.000307,0.000069,33,0.002770,0.232165,True
+2-lpddr4-gemm,PIM_DEVICE_FULCRUM,lpddr4,gemm,0,0.03221683300000677,True,verification enabled; absence of mismatch (upstream verifier limitation),,,17408,0.000633,0.000143,264,0.026221,2.313942,True
+2-lpddr4-vec-add,PIM_DEVICE_FULCRUM,lpddr4,vec-add,0,0.03221714099993278,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000101,1,0.000118,0.010711,True
+2-lpddr4-prefix-sum,PIM_DEVICE_FULCRUM,lpddr4,prefix-sum,0,0.031937954999989415,True,verification enabled; absence of mismatch (upstream verifier limitation),,,8192,0.000298,0.000067,1,0.000248,0.007575,True
+2-lpddr4-radix-sort,PIM_DEVICE_FULCRUM,lpddr4,radix-sort,0,0.11456714500002363,True,explicit success marker,,,32768,0.001192,0.000269,2052,0.123710,11.399152,True
+2-gddr5-axpy,PIM_DEVICE_FULCRUM,gddr5,axpy,0,0.03239723100000447,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000164,1,0.000114,0.003420,True
+2-gddr5-gemv,PIM_DEVICE_FULCRUM,gddr5,gemv,0,0.03220000700002856,True,explicit success marker,,,8448,0.000307,0.000112,33,0.003703,0.111144,True
+2-gddr5-gemm,PIM_DEVICE_FULCRUM,gddr5,gemm,0,0.0324294719999898,True,verification enabled; absence of mismatch (upstream verifier limitation),,,17408,0.000633,0.000232,264,0.035520,1.107253,True
+2-gddr5-vec-add,PIM_DEVICE_FULCRUM,gddr5,vec-add,0,0.032106081000051745,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000164,1,0.000161,0.005125,True
+2-gddr5-prefix-sum,PIM_DEVICE_FULCRUM,gddr5,prefix-sum,0,0.03192827599991688,True,verification enabled; absence of mismatch (upstream verifier limitation),,,8192,0.000298,0.000109,1,0.000328,0.003891,True
+2-gddr5-radix-sort,PIM_DEVICE_FULCRUM,gddr5,radix-sort,0,0.11442248399998789,True,explicit success marker,,,32768,0.001192,0.000436,2052,0.168068,5.663576,True
+2-hbm2-axpy,PIM_DEVICE_FULCRUM,hbm2,axpy,0,0.03217968100000235,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000040,0.000005,1,0.000101,0.003357,True
+2-hbm2-gemv,PIM_DEVICE_FULCRUM,hbm2,gemv,0,0.0317795109999679,True,explicit success marker,,,8448,0.000028,0.000004,33,0.003289,0.109103,True
+2-hbm2-gemm,PIM_DEVICE_FULCRUM,hbm2,gemm,0,0.03188437200003591,True,verification enabled; absence of mismatch (upstream verifier limitation),,,17408,0.000057,0.000008,264,0.031399,1.087233,True
+2-hbm2-vec-add,PIM_DEVICE_FULCRUM,hbm2,vec-add,0,0.0319686800000909,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000040,0.000005,1,0.000142,0.005033,True
+2-hbm2-prefix-sum,PIM_DEVICE_FULCRUM,hbm2,prefix-sum,0,0.031898670000032325,True,verification enabled; absence of mismatch (upstream verifier limitation),,,8192,0.000027,0.000004,1,0.000396,0.003791,True
+2-hbm2-radix-sort,PIM_DEVICE_FULCRUM,hbm2,radix-sort,0,0.11438491599994904,True,explicit success marker,,,32768,0.000107,0.000014,2052,0.148615,5.568624,True
+3-ddr4-axpy,PIM_DEVICE_BANK_LEVEL,ddr4,axpy,0,0.03198037800007114,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000120,1,0.000175,0.001376,True
+3-ddr4-gemv,PIM_DEVICE_BANK_LEVEL,ddr4,gemv,0,0.0323819940000476,True,explicit success marker,,,8448,0.000307,0.000083,33,0.004930,0.043472,True
+3-ddr4-gemm,PIM_DEVICE_BANK_LEVEL,ddr4,gemm,0,0.031894504999968376,True,verification enabled; absence of mismatch (upstream verifier limitation),,,17408,0.000633,0.000170,264,0.039120,0.263994,True
+3-ddr4-vec-add,PIM_DEVICE_BANK_LEVEL,ddr4,vec-add,0,0.03182881499992618,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000120,1,0.000170,0.001047,True
+3-ddr4-prefix-sum,PIM_DEVICE_BANK_LEVEL,ddr4,prefix-sum,0,0.03217423700004929,True,verification enabled; absence of mismatch (upstream verifier limitation),,,8192,0.000298,0.000080,1,0.000357,0.001188,True
+3-ddr4-radix-sort,PIM_DEVICE_BANK_LEVEL,ddr4,radix-sort,0,0.11411073099998248,True,explicit success marker,,,32768,0.001192,0.000320,2052,0.220062,1.815510,True
+3-lpddr4-axpy,PIM_DEVICE_BANK_LEVEL,lpddr4,axpy,0,0.0321822160000238,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000101,1,0.000137,0.000944,True
+3-lpddr4-gemv,PIM_DEVICE_BANK_LEVEL,lpddr4,gemv,0,0.03180655200003457,True,explicit success marker,,,8448,0.000307,0.000069,33,0.004148,0.030365,True
+3-lpddr4-gemm,PIM_DEVICE_BANK_LEVEL,lpddr4,gemm,0,0.032065133999935824,True,verification enabled; absence of mismatch (upstream verifier limitation),,,17408,0.000633,0.000143,264,0.033021,0.184448,True
+3-lpddr4-vec-add,PIM_DEVICE_BANK_LEVEL,lpddr4,vec-add,0,0.031971763000001374,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000101,1,0.000132,0.000715,True
+3-lpddr4-prefix-sum,PIM_DEVICE_BANK_LEVEL,lpddr4,prefix-sum,0,0.03196425199996611,True,verification enabled; absence of mismatch (upstream verifier limitation),,,8192,0.000298,0.000067,1,0.000301,0.000931,True
+3-lpddr4-radix-sort,PIM_DEVICE_BANK_LEVEL,lpddr4,radix-sort,0,0.06414080900003682,True,explicit success marker,,,32768,0.001192,0.000269,2052,0.178037,1.378024,True
+3-gddr5-axpy,PIM_DEVICE_BANK_LEVEL,gddr5,axpy,0,0.032075534000000516,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000164,1,0.000168,0.000495,True
+3-gddr5-gemv,PIM_DEVICE_BANK_LEVEL,gddr5,gemv,0,0.0321891340000775,True,explicit success marker,,,8448,0.000307,0.000112,33,0.005322,0.015904,True
+3-gddr5-gemm,PIM_DEVICE_BANK_LEVEL,gddr5,gemm,0,0.03236016100004235,True,verification enabled; absence of mismatch (upstream verifier limitation),,,17408,0.000633,0.000232,264,0.042512,0.099489,True
+3-gddr5-vec-add,PIM_DEVICE_BANK_LEVEL,gddr5,vec-add,0,0.015802781000047617,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000447,0.000164,1,0.000166,0.000386,True
+3-gddr5-prefix-sum,PIM_DEVICE_BANK_LEVEL,gddr5,prefix-sum,0,0.016027302999987114,True,verification enabled; absence of mismatch (upstream verifier limitation),,,8192,0.000298,0.000109,1,0.000392,0.000759,True
+3-gddr5-radix-sort,PIM_DEVICE_BANK_LEVEL,gddr5,radix-sort,0,0.1145148440000412,True,explicit success marker,,,32768,0.001192,0.000436,2052,0.227893,0.928962,True
+3-hbm2-axpy,PIM_DEVICE_BANK_LEVEL,hbm2,axpy,0,0.02447937700003422,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000040,0.000005,1,0.000157,0.000506,True
+3-hbm2-gemv,PIM_DEVICE_BANK_LEVEL,hbm2,gemv,0,0.031903221000106896,True,explicit success marker,,,8448,0.000028,0.000004,33,0.004851,0.016277,True
+3-hbm2-gemm,PIM_DEVICE_BANK_LEVEL,hbm2,gemm,0,0.03213246399991476,True,verification enabled; absence of mismatch (upstream verifier limitation),,,17408,0.000057,0.000008,264,0.038680,0.099491,True
+3-hbm2-vec-add,PIM_DEVICE_BANK_LEVEL,hbm2,vec-add,0,0.01585074000001896,True,verification enabled; absence of mismatch (upstream verifier limitation),,,12288,0.000040,0.000005,1,0.000153,0.000385,True
+3-hbm2-prefix-sum,PIM_DEVICE_BANK_LEVEL,hbm2,prefix-sum,0,0.03214395100008005,True,verification enabled; absence of mismatch (upstream verifier limitation),,,8192,0.000027,0.000004,1,0.000454,0.000737,True
+3-hbm2-radix-sort,PIM_DEVICE_BANK_LEVEL,hbm2,radix-sort,0,0.06408872499991958,True,explicit success marker,,,32768,0.000107,0.000014,2052,0.208104,0.926491,True

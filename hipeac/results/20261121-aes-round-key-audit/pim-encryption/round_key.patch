@@ -1,0 +1,12 @@
+--- aes.cpp
++++ aes_pim_odd_round_diagnostic.cpp
+@@ -2106,7 +2106,8 @@
+         aesMixColumns(bufT0ObjBuf);
+ 
+         if( l & 1 ){
+-            aesAddRoundKey(bufT0ObjBuf, cpkObjBuf, bufTObjBuf);
++            std::vector<PIMAuxilary*> oddRoundKey(cpkObjBuf->begin() + 16, cpkObjBuf->end());
++            aesAddRoundKey(bufT0ObjBuf, &oddRoundKey, bufTObjBuf);
+         }
+         else{
+             aesExpandEncKey(ctx_key_local, &rcon, sbox);

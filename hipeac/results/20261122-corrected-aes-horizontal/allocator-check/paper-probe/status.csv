@@ -1,0 +1,3 @@
+phase,architecture,profile,exit_code,model_completion
+encrypt,PIM_DEVICE_BANK_LEVEL,taco/DDR4_8Gb_x16_3200.ini,0,pass
+encrypt,PIM_DEVICE_FULCRUM,taco/DDR4_8Gb_x16_3200.ini,0,pass

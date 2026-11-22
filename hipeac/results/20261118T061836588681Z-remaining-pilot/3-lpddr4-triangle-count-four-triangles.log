@@ -1,0 +1,63 @@
+Running triangle count on input graph file: /home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/four-triangles.edges
+Edge list size: 28
+Number of nodes: 12
+-----------createDevice-----------
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: /home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/configs/lpddr/LPDDR4_8Gb_x16_2400.ini
+PIM-Config: Memory Protocol: LPDDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BANK_LEVEL
+PIM-Config: #ranks = 1, #banksPerRank = 128, #subarraysPerBank = 32, #rowsPerSubarray = 1024, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate all subarrays within a bank as a single core
+PIM-Info: Created performance energy model for bank-level PIM
+PIM-Info: Created PIM device with 128 cores of 32768 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+-----------convertToAdjList-----------
+-----------Start running on PIM-----------
+operandMaxNumberOfWords: 268435456
+Progress: 0% rows completed.
+Progress: 8% rows completed.
+Progress: 16% rows completed.
+Progress: 25% rows completed.
+Progress: 33% rows completed.
+Progress: 41% rows completed.
+Progress: 50% rows completed.
+Progress: 58% rows completed.
+Progress: 66% rows completed.
+Progress: 75% rows completed.
+Progress: 83% rows completed.
+-------------itr[0]-------------
+Number of words that are processed in this iteration: 28
+numElements: 28
+Progress: 91% rows completed.
+Host time (if): 0.000 ms.
+-----------Triangle Count Verification-----------
+PIM count (4) matches CPU count(4)
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BANK_LEVEL
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 128
+        Number of Rows per Core : 32768
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 39.010000
+                 Row Write (ns) : 39.010000
+                      tCCD (ns) : 3.320000
+Data Copy Stats:
+                                Host to Device : 224 bytes
+                                Device to Host : 0 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 224 bytes       0.000008 ms Estimated Runtime       0.000002 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  and.int32.h :          1       0.000128       0.000713       0.039269   65.04   34.47    0.49
+                             popcount.int32.h :          1       0.000084       0.000475       0.058956   46.65   52.61    0.74
+                               redsum.int32.h :          1       0.000040       0.000335       0.083546   97.36    0.00    2.64
+                              TOTAL --------- :          3       0.000251       0.001523       0.055151   69.68   29.03    1.29
+----------------------------------------

@@ -1,0 +1,9 @@
+53cff62e5cafb4b1f9192227582531cc66ceafe8d5b853ac3f0e96623cdc64b1  hipeac/results/20261121-paper-size-gemv-modeled/run.sh
+1e7951daee16ff5160d4426e707a6b509c13b13a289e419b3197f4c785b49d5f  hipeac/results/20261121-paper-size-gemv-modeled/build.sh
+5bd217e7307d306da814532f8f4ebcfaaee225b176fee2f4c53b1e821bed1095  hipeac/results/20261121-paper-size-gemv-modeled/gemv_repeated_model_driver.cpp
+10371c84d026b570bdab46c0663504425b850af1802a9736ae8201eac38fcb6a  hipeac/results/20261121-gemv-repeated-model-control/run.sh
+7841fca97478759604291bc547b8549f3947ea0668ca3284932ae3ffd2fee923  .hipeac-paper-scale/PIMbench/gemv/PIM/gemv_repeated_model_driver.out
+6d1f83a8deaacdb18836247445587c2232e454fbf99bb205716fb8a87e938b73  .hipeac-paper-scale/configs/taco/DDR4_8Gb_x16_3200.ini
+a097880935b6c2198562e2ff0b8037fe375bc2b3996a8d02c5bd6e88a1802595  .hipeac-paper-scale/configs/taco/HBM2_8Gb_x128.ini
+15b84d767098f8e447f0da45fede7846929dca143452deaddc8eb8aa50c5ec16  .hipeac-paper-scale/configs/lpddr/LPDDR4_8Gb_x16_2400.ini
+498992f6b4c3517ce056f5a234c4117f19cb6bcda8c1375ab24eacbddde55ea7  .hipeac-paper-scale/configs/gddr/GDDR5_8Gb_x32.ini

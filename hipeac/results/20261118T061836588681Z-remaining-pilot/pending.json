@@ -1,0 +1,5 @@
+{
+  "filter-by-key": "Not executed: fixed 4 GiB cache-flush vector, wall-clock seed, uninitialized false bitmap entries and no reference assertion. Needs separate bounded, verified harness.",
+  "vgg13/vgg16/vgg19": "Build audited only. Fixed full network dimensions; -v changes weight handling but does not run an end-to-end CPU reference. Needs defined model/input fixtures and resource/verification plan.",
+  "other_device_enums_and_misc_tests": "This capture uses the four launcher targets; other library device targets and misc-bench remain pending."
+}

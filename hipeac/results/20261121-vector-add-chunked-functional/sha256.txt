@@ -1,0 +1,2 @@
+7d51b0a413fc42bf5fbe7eab92106952d2af35cee18b29ad92c5d7eba74c127a  hipeac/results/20261121-vector-add-chunked-functional/check.cpp
+a2b76fa325f5e19beb3254cdaa8c28cbe9958bca28082fef1745e6e9eee461b7  hipeac/results/20261121-vector-add-chunked-functional/run.sh

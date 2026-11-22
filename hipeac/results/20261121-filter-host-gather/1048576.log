@@ -1,0 +1,6 @@
+Pairs: 1048576
+Selected: 10422 (expected 10422)
+Gather checksum: 46618 (expected 46618)
+Cache preparation ms: 18.443
+Bitmap preparation ms: 0.122
+Host gather ms: 0.719

@@ -1,0 +1,1 @@
+/usr/bin/python3 app_launcher.py 0 PIMbench/convolution/PIM/conv.out --mem-config configs/lpddr/LPDDR4_8Gb_x16_2400.ini --ra 1 --ba 128 --sa 32 --ro 1024 --co 8192 --max-threads 4 --load-balance 1 -r 8 -c 8 -d 2 -z 2 -l 3 -w 3 -v t

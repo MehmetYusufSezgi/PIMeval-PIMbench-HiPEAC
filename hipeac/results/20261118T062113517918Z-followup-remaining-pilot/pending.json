@@ -1,0 +1,5 @@
+{
+  "filter-by-key": "Bounded PIM pipeline only: deterministic seed and added bitmap oracle; exits before fixed 4 GiB host cache flush and uninitialized false bitmap postprocessing. Full application remains unverified.",
+  "vgg13/vgg16/vgg19": "Build audited only. Fixed full network dimensions; -v changes weight handling but does not run an end-to-end CPU reference. Needs defined model/input fixtures and resource/verification plan.",
+  "other_device_enums_and_misc_tests": "This capture uses the four launcher targets; other library device targets and misc-bench remain pending."
+}

@@ -1,0 +1,23 @@
+	Command being timed: "env -i PATH=/usr/bin:/bin LC_ALL=C PIMEVAL_ANALYSIS_MODE=1 PIMEVAL_SIM_TARGET=PIM_DEVICE_BANK_LEVEL PIMEVAL_NUM_RANKS=16 PIMEVAL_NUM_BANK_PER_RANK=128 PIMEVAL_NUM_SUBARRAY_PER_BANK=16 PIMEVAL_NUM_ROW_PER_SUBARRAY=4096 PIMEVAL_NUM_COL_PER_SUBARRAY=8192 PIMEVAL_MAX_NUM_THREADS=4 PIMEVAL_MEM_CONFIG=hipeac/results/20261121-axpy-ddr-gdl-sweep/DDR4_BL8.ini .hipeac-paper-scale/gemm_trace_driver.out 16384"
+	User time (seconds): 120.85
+	System time (seconds): 3.15
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:04.80
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4992
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 784040
+	Voluntary context switches: 4
+	Involuntary context switches: 4831
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

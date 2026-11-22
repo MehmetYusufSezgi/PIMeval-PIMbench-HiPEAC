@@ -1,0 +1,45 @@
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: /home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/configs/lpddr/LPDDR4_8Gb_x16_2400.ini
+PIM-Config: Memory Protocol: LPDDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BANK_LEVEL
+PIM-Config: #ranks = 1, #banksPerRank = 128, #subarraysPerBank = 32, #rowsPerSubarray = 1024, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate all subarrays within a bank as a single core
+PIM-Info: Created performance energy model for bank-level PIM
+PIM-Info: Created PIM device with 128 cores of 32768 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BANK_LEVEL
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 128
+        Number of Rows per Core : 32768
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 39.010000
+                 Row Write (ns) : 39.010000
+                      tCCD (ns) : 3.320000
+Data Copy Stats:
+                                Host to Device : 64 bytes
+                                Device to Host : 64 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 128 bytes       0.000005 ms Estimated Runtime       0.000001 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                             aes_sbox.uint8.h :        224       0.019708       0.106624       0.008403   44.34   50.00    5.66
+                           and_scalar.uint8.h :        208       0.026446       0.148285       0.005611   65.28   34.60    0.12
+                    bit_slice_extract.uint8.h :        208       0.017296       0.098754       0.008425   46.91   52.90    0.19
+                            broadcast.uint8.h :        288       0.012669       0.068461       0.000000    0.00  100.00    0.00
+                       cond_broadcast.uint8.h :        208       0.026446       0.148285       0.005611   65.28   34.60    0.12
+                             copy_o2o.uint8.h :       1344       0.118245       0.639543       0.000000   50.00   50.00    0.00
+                         shift_bits_l.uint8.h :        208       0.017296       0.098752       0.008425   46.91   52.90    0.19
+                         shift_bits_r.uint8.h :        208       0.017296       0.098752       0.008425   46.91   52.90    0.19
+                                  xor.uint8.h :       1228       0.156135       0.875450       0.005611   65.28   34.60    0.12
+                              TOTAL --------- :       4124       0.411538       2.282904       0.004366   51.82   47.79    0.38
+----------------------------------------
+AES_ENCRYPT_MISMATCH

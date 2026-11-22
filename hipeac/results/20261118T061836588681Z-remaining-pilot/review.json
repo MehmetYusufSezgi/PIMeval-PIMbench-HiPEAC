@@ -1,0 +1,170 @@
+{
+  "raw_log_checks_passed": true,
+  "completed_cases": 192,
+  "functional_passed": 144,
+  "functional_failed": 48,
+  "fixture_hashes_match": true,
+  "cross_profile_checks": [
+    {
+      "architecture": "PIM_DEVICE_BANK_LEVEL",
+      "case": "brightness-12x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BANK_LEVEL",
+      "case": "brightness-8x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BANK_LEVEL",
+      "case": "histogram-12x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BANK_LEVEL",
+      "case": "histogram-8x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BANK_LEVEL",
+      "case": "image-downsampling-12x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BANK_LEVEL",
+      "case": "image-downsampling-8x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BANK_LEVEL",
+      "case": "triangle-count-cycle",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BANK_LEVEL",
+      "case": "triangle-count-four-triangles",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V",
+      "case": "brightness-12x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V",
+      "case": "brightness-8x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V",
+      "case": "histogram-12x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V",
+      "case": "histogram-8x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V",
+      "case": "image-downsampling-12x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V",
+      "case": "image-downsampling-8x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V",
+      "case": "triangle-count-cycle",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V",
+      "case": "triangle-count-four-triangles",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+      "case": "brightness-12x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+      "case": "brightness-8x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+      "case": "histogram-12x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+      "case": "histogram-8x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+      "case": "image-downsampling-12x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+      "case": "image-downsampling-8x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+      "case": "triangle-count-cycle",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+      "case": "triangle-count-four-triangles",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_FULCRUM",
+      "case": "brightness-12x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_FULCRUM",
+      "case": "brightness-8x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_FULCRUM",
+      "case": "histogram-12x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_FULCRUM",
+      "case": "histogram-8x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_FULCRUM",
+      "case": "image-downsampling-12x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_FULCRUM",
+      "case": "image-downsampling-8x8",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_FULCRUM",
+      "case": "triangle-count-cycle",
+      "cross_profile_traffic_and_commands_agree": true
+    },
+    {
+      "architecture": "PIM_DEVICE_FULCRUM",
+      "case": "triangle-count-four-triangles",
+      "cross_profile_traffic_and_commands_agree": true
+    }
+  ],
+  "note": "Failed benchmark cases are preserved, not reclassified as passes."
+}

@@ -1,0 +1,46 @@
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: .hipeac-paper-scale/configs/lpddr/LPDDR4_8Gb_x16_2400.ini
+PIM-Config: Memory Protocol: LPDDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BANK_LEVEL
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate all subarrays within a bank as a single core
+PIM-Info: Created performance energy model for bank-level PIM
+PIM-Info: Created PIM device with 1280 cores of 65536 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BANK_LEVEL
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 1280
+        Number of Rows per Core : 65536
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 39.010000
+                 Row Write (ns) : 39.010000
+                      tCCD (ns) : 3.320000
+Data Copy Stats:
+                                Host to Device : 184549376 bytes
+                                Device to Host : 167772160 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 352321536 bytes       1.281738 ms Estimated Runtime       2.891610 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  abs.int32.h :         80       0.097807      10.598050       7.915237    8.15   50.10   41.75
+                                  add.int32.h :         40       0.073405       8.026806       5.225371   38.81   33.38   27.82
+                            broadcast.int32.h :         80       0.049003       1.250669       0.000000    0.00  100.00    0.00
+                   cond_select_scalar.int32.h :         80       0.146810      16.024018       5.235022   38.81   33.38   27.82
+                                   eq.int32.h :         40       0.073405       8.012009       5.235022   38.81   33.38   27.82
+                                  min.int32.h :         38       0.069735       7.611409       5.235022   38.81   33.38   27.82
+                                redsum.bool.h :         40       0.027447       5.436418       7.715198   16.57    0.00   83.43
+                               redsum.int32.h :         80       0.093326      11.445426       7.329223    8.54    0.00   91.46
+                                  sub.int32.h :         80       0.146810      16.053612       5.225371   38.81   33.38   27.82
+                              TOTAL --------- :        558       0.777750      84.458417       5.934510   22.91   38.15   38.94
+----------------------------------------
+Points: 1048576, clusters: 20
+Reference verified

@@ -1,0 +1,122 @@
+[
+  {
+    "architecture": "PIM_DEVICE_FULCRUM",
+    "workload": "pooling",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_FULCRUM",
+    "workload": "convolution",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_FULCRUM",
+    "workload": "linear-regression",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_FULCRUM",
+    "workload": "hdc",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_FULCRUM",
+    "workload": "relu",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_FULCRUM",
+    "workload": "knn",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BANK_LEVEL",
+    "workload": "pooling",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BANK_LEVEL",
+    "workload": "convolution",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BANK_LEVEL",
+    "workload": "linear-regression",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BANK_LEVEL",
+    "workload": "hdc",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BANK_LEVEL",
+    "workload": "relu",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BANK_LEVEL",
+    "workload": "knn",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+    "workload": "pooling",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+    "workload": "convolution",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+    "workload": "linear-regression",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+    "workload": "hdc",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+    "workload": "relu",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+    "workload": "knn",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V",
+    "workload": "pooling",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V",
+    "workload": "convolution",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V",
+    "workload": "linear-regression",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V",
+    "workload": "hdc",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V",
+    "workload": "relu",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V",
+    "workload": "knn",
+    "traffic_and_command_counts_match_across_profiles": true
+  }
+]

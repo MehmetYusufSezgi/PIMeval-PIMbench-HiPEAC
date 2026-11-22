@@ -1,0 +1,4 @@
+workload,size,architecture,profile,exit_code,verification,model_coverage
+km,16384,PIM_DEVICE_BANK_LEVEL,taco/DDR4_8Gb_x16_3200.ini,0,pass,available
+km,16384,PIM_DEVICE_FULCRUM,taco/DDR4_8Gb_x16_3200.ini,0,pass,incomplete
+km,16384,PIM_DEVICE_BITSIMD_V_AP,taco/DDR4_8Gb_x16_3200.ini,0,pass,incomplete

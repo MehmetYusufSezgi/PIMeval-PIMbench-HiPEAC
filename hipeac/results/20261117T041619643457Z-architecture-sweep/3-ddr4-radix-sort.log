@@ -1,0 +1,42 @@
+PIM test: Radix Sort
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: /home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/configs/taco/DDR4_8Gb_x16_3200.ini
+PIM-Config: Memory Protocol: DDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BANK_LEVEL
+PIM-Config: #ranks = 1, #banksPerRank = 128, #subarraysPerBank = 32, #rowsPerSubarray = 1024, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate all subarrays within a bank as a single core
+PIM-Info: Created performance energy model for bank-level PIM
+PIM-Info: Created PIM device with 128 cores of 32768 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BANK_LEVEL
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 128
+        Number of Rows per Core : 32768
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 46.620000
+                 Row Write (ns) : 46.620000
+                      tCCD (ns) : 2.520000
+Data Copy Stats:
+                                Host to Device : 24576 bytes
+                                Device to Host : 8192 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 32768 bytes       0.001192 ms Estimated Runtime       0.000320 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                            eq_scalar.int32.h :       1024       0.169021       1.062909       0.986516   59.54   34.35    6.11
+                           prefix_sum.int64.h :          4       0.001198       0.003784       0.541231   40.39   40.39   19.22
+                          redsum_range.bool.h :       1024       0.049842       0.748817       1.400310   95.78    0.00    4.22
+                              TOTAL --------- :       2052       0.220062       1.815510       1.156259   77.59   17.22    5.19
+----------------------------------------
+All correct!
+Host elapsed time: 0.004 ms.
+Host elapsed time for Prefix Sum: 0.000 ms.

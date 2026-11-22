@@ -1,0 +1,5 @@
+a130358bf73076bd00399a6a29fdd5b4564688a460acf18ac06d6d46575445fe  hipeac/results/20261121-radix-analysis-mode-control/run.sh
+842b60c158de459d460173e24d6e008436378b297789ffb530cbd97a9d10aad9  hipeac/results/20261121-radix-analysis-mode-control/build.sh
+2c833eaf5ec1613c8b3e269a707fbb5fc00b74b948179454af980a0d6e939b07  hipeac/results/20261121-radix-analysis-mode-control/radix_model_driver.cpp
+2fc69dbff3da724bfb672389977b5f8edac1e27ac1972f669fbb7e8d54ef8ef5  .hipeac-paper-scale/PIMbench/radix-sort/PIM/radix_model_driver.out
+6d1f83a8deaacdb18836247445587c2232e454fbf99bb205716fb8a87e938b73  .hipeac-paper-scale/configs/taco/DDR4_8Gb_x16_3200.ini

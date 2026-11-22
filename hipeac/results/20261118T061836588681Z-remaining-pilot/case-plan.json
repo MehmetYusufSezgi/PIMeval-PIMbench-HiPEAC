@@ -1,0 +1,168 @@
+[
+  {
+    "name": "brightness-8x8",
+    "workload": "brightness",
+    "binary": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/PIMbench/brightness/PIM/brightness.out",
+    "args": [
+      "-i",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/pattern-8x8.bmp",
+      "-v",
+      "t"
+    ],
+    "markers": [
+      "Correct!"
+    ],
+    "verification": "upstream CPU reference with deterministic BMP fixture"
+  },
+  {
+    "name": "histogram-8x8",
+    "workload": "histogram",
+    "binary": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/PIMbench/histogram/PIM/hist.out",
+    "args": [
+      "-i",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/pattern-8x8.bmp",
+      "-v",
+      "t"
+    ],
+    "markers": [
+      "Correct!"
+    ],
+    "verification": "upstream CPU reference with deterministic BMP fixture"
+  },
+  {
+    "name": "image-downsampling-8x8",
+    "workload": "image-downsampling",
+    "binary": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/PIMbench/image-downsampling/PIM/image-downsampling.out",
+    "args": [
+      "-i",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/pattern-8x8.bmp",
+      "-v",
+      "t"
+    ],
+    "markers": [
+      "PIM Result matches CPU result"
+    ],
+    "verification": "upstream CPU reference with deterministic BMP fixture"
+  },
+  {
+    "name": "brightness-12x8",
+    "workload": "brightness",
+    "binary": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/PIMbench/brightness/PIM/brightness.out",
+    "args": [
+      "-i",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/pattern-12x8.bmp",
+      "-v",
+      "t"
+    ],
+    "markers": [
+      "Correct!"
+    ],
+    "verification": "upstream CPU reference with deterministic BMP fixture"
+  },
+  {
+    "name": "histogram-12x8",
+    "workload": "histogram",
+    "binary": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/PIMbench/histogram/PIM/hist.out",
+    "args": [
+      "-i",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/pattern-12x8.bmp",
+      "-v",
+      "t"
+    ],
+    "markers": [
+      "Correct!"
+    ],
+    "verification": "upstream CPU reference with deterministic BMP fixture"
+  },
+  {
+    "name": "image-downsampling-12x8",
+    "workload": "image-downsampling",
+    "binary": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/PIMbench/image-downsampling/PIM/image-downsampling.out",
+    "args": [
+      "-i",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/pattern-12x8.bmp",
+      "-v",
+      "t"
+    ],
+    "markers": [
+      "PIM Result matches CPU result"
+    ],
+    "verification": "upstream CPU reference with deterministic BMP fixture"
+  },
+  {
+    "name": "triangle-count-cycle",
+    "workload": "triangle-count",
+    "binary": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/PIMbench/triangle-count/PIM/tc.out",
+    "args": [
+      "-i",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/cycle.edges",
+      "-v",
+      "t"
+    ],
+    "markers": [
+      "PIM count (0) matches CPU count(0)"
+    ],
+    "verification": "upstream CPU reference plus independent known graph count"
+  },
+  {
+    "name": "triangle-count-four-triangles",
+    "workload": "triangle-count",
+    "binary": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/PIMbench/triangle-count/PIM/tc.out",
+    "args": [
+      "-i",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/four-triangles.edges",
+      "-v",
+      "t"
+    ],
+    "markers": [
+      "PIM count (4) matches CPU count(4)"
+    ],
+    "verification": "upstream CPU reference plus independent known graph count"
+  },
+  {
+    "name": "aes-oracle",
+    "workload": "aes",
+    "binary": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/aes-verified.out",
+    "args": [
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/aes-plain.bin",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/aes-key.bin",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/aes-expected.bin"
+    ],
+    "markers": [
+      "AES_ENCRYPT_VERIFIED_OPENSSL",
+      "AES_DECRYPT_VERIFIED"
+    ],
+    "verification": "external harness calling unchanged upstream kernel; independent known expected outputs"
+  },
+  {
+    "name": "kmeans-oracle",
+    "workload": "kmeans",
+    "binary": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/kmeans-verified.out",
+    "args": [],
+    "markers": [
+      "KMEANS_VERIFIED"
+    ],
+    "verification": "external harness calling unchanged upstream kernel; independent known expected outputs"
+  },
+  {
+    "name": "random-forest-oracle",
+    "workload": "random-forest",
+    "binary": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/random-forest-verified.out",
+    "args": [],
+    "markers": [
+      "RF_VERIFIED"
+    ],
+    "verification": "external harness calling unchanged upstream kernel; independent known expected outputs"
+  },
+  {
+    "name": "test-functional",
+    "workload": "test-functional",
+    "binary": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/tests/test-functional/test-functional.out",
+    "args": [],
+    "markers": [
+      "Result: COMPLETED"
+    ],
+    "verification": "upstream integer/floating-point functional checks",
+    "functional_suite": true
+  }
+]

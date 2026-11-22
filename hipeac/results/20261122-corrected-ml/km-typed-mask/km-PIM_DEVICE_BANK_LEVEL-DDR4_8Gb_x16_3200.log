@@ -1,0 +1,47 @@
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: .hipeac-paper-scale/configs/taco/DDR4_8Gb_x16_3200.ini
+PIM-Config: Memory Protocol: DDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BANK_LEVEL
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate all subarrays within a bank as a single core
+PIM-Info: Created performance energy model for bank-level PIM
+PIM-Info: Created PIM device with 1280 cores of 65536 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BANK_LEVEL
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 1280
+        Number of Rows per Core : 65536
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 46.620000
+                 Row Write (ns) : 46.620000
+                      tCCD (ns) : 2.520000
+Data Copy Stats:
+                                Host to Device : 2883584 bytes
+                                Device to Host : 2621440 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 5505024 bytes       0.020027 ms Estimated Runtime       0.053833 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  abs.int32.h :         80       0.010382       0.974886       1.344485   35.92   51.46   12.62
+                                  add.int32.h :         40       0.007862       0.736775       0.889498   57.69   33.97    8.33
+                            broadcast.int32.h :         80       0.005342       0.290761       0.000000    0.00  100.00    0.00
+                          convert_type.bool.h :         40       0.005191       0.487443       1.344485   35.92   51.46   12.62
+                                   eq.int32.h :         40       0.007862       0.736541       0.889781   57.69   33.97    8.33
+                                  min.int32.h :         38       0.007469       0.699714       0.889781   57.69   33.97    8.33
+                                  mul.int32.h :         80       0.015725       1.473551       0.889498   57.69   33.97    8.33
+                                redsum.bool.h :         40       0.002998       0.389250       1.683649   62.19    0.00   37.81
+                               redsum.int32.h :         80       0.007266       0.799695       1.639024   51.33    0.00   48.67
+                                  sub.int32.h :         80       0.015725       1.473551       0.889498   57.69   33.97    8.33
+                              TOTAL --------- :        598       0.085824       8.062167       1.052684   45.06   39.50   15.45
+----------------------------------------
+Points: 16384, clusters: 20
+Reference verified

@@ -1,0 +1,40 @@
+PIM test: Image Downsampling
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: /home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/configs/lpddr/LPDDR4_8Gb_x16_2400.ini
+PIM-Config: Memory Protocol: LPDDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_FULCRUM
+PIM-Config: #ranks = 1, #banksPerRank = 128, #subarraysPerBank = 32, #rowsPerSubarray = 1024, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for Fulcrum
+PIM-Info: Created PIM device with 2048 cores of 2048 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+Input Image: 12x8
+PIM Result matches CPU result
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_FULCRUM
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 2048
+        Number of Rows per Core : 2048
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 39.010000
+                 Row Write (ns) : 39.010000
+                      tCCD (ns) : 3.320000
+Data Copy Stats:
+                                Host to Device : 320 bytes
+                                Device to Host : 80 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 400 bytes       0.000015 ms Estimated Runtime       0.000003 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  add.uint8.h :          3       0.000352       0.032133       0.007469   66.50   33.25    0.26
+                         shift_bits_r.uint8.h :          4       0.000313       0.028563       0.011203   49.81   49.81    0.38
+                              TOTAL --------- :          7       0.000665       0.060696       0.009226   56.96   42.71    0.33
+----------------------------------------

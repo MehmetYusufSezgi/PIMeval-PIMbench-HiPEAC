@@ -1,0 +1,15 @@
+benchmark,exit_code
+vec-add,0
+prefix-sum,0
+aes,0
+triangle-count,0
+filter-by-key,0
+histogram,0
+brightness,0
+image-downsampling,0
+linear-regression,0
+random-forest,0
+kmeans,0
+vgg13,0
+vgg16,0
+vgg19,0

@@ -1,0 +1,7 @@
+e63e72dfa4f6aafc8d888c76ca2dd3b87e4e2aa843afb5e67e67bb585d6babe8  hipeac/results/20261121-axpy-ddr-gdl-sweep/run.sh
+6017f176e617109f64893ff2f426c2e820770ba16557e778af64d4362f74e6b1  hipeac/results/20261121-axpy-ddr-gdl-sweep/DDR4_BL16.ini
+aeef416a54430187da842f7a5c4140a200dd8ad6c21c933ef917b5d6d6e994d3  hipeac/results/20261121-axpy-ddr-gdl-sweep/DDR4_BL32.ini
+8fca63c971e5c471d0a20f19872a9aa57a33e3573ac31c8ef9abdc2caec405e1  hipeac/results/20261121-axpy-ddr-gdl-sweep/DDR4_BL4.ini
+25de696b60199cdf2172dbce903bfaf2435bebef175d211a2d226f1bf5ce77c6  hipeac/results/20261121-axpy-ddr-gdl-sweep/DDR4_BL64.ini
+6d1f83a8deaacdb18836247445587c2232e454fbf99bb205716fb8a87e938b73  hipeac/results/20261121-axpy-ddr-gdl-sweep/DDR4_BL8.ini
+cf45364b450dbfc88b11acef8b774249a467e2093efeea243176c75948fba6a6  .hipeac-paper-scale/PIMbench/axpy/PIM/axpy.out

@@ -1,0 +1,80 @@
+[
+  {
+    "command": [
+      "make",
+      "-C",
+      "libpimeval",
+      "clean"
+    ],
+    "exit_status": 0
+  },
+  {
+    "command": [
+      "make",
+      "-C",
+      "libpimeval",
+      "-j4"
+    ],
+    "exit_status": 0
+  },
+  {
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/axpy/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0
+  },
+  {
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/gemv/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0
+  },
+  {
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/gemm/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0
+  },
+  {
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/vec-add/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0
+  },
+  {
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/prefix-sum/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0
+  },
+  {
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/radix-sort/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0
+  }
+]

@@ -1,0 +1,42 @@
+Running Image Brightness on PIM for input file : '/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/pattern-8x8.bmp'
+This file has 192 bytes of image data with a brightness coefficient of 20
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: /home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/configs/lpddr/LPDDR4_8Gb_x16_2400.ini
+PIM-Config: Memory Protocol: LPDDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_FULCRUM
+PIM-Config: #ranks = 1, #banksPerRank = 128, #subarraysPerBank = 32, #rowsPerSubarray = 1024, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for Fulcrum
+PIM-Info: Created PIM device with 2048 cores of 2048 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+Required iterations for image: 1
+Correct!
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_FULCRUM
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 2048
+        Number of Rows per Core : 2048
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 39.010000
+                 Row Write (ns) : 39.010000
+                      tCCD (ns) : 3.320000
+Data Copy Stats:
+                                Host to Device : 384 bytes
+                                Device to Host : 384 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 768 bytes       0.000028 ms Estimated Runtime       0.000006 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                           add_scalar.int16.h :          1       0.000079       0.007141       0.026887   49.62   49.62    0.76
+                           max_scalar.int16.h :          1       0.000079       0.007141       0.026887   49.62   49.62    0.76
+                           min_scalar.int16.h :          1       0.000079       0.007141       0.026887   49.62   49.62    0.76
+                              TOTAL --------- :          3       0.000236       0.021423       0.026887   49.62   49.62    0.76
+----------------------------------------

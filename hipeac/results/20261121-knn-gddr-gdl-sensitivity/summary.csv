@@ -1,0 +1,2 @@
+architecture,profile,exit_code,verification,wall_time,peak_rss_kib,bytes_transferred,modeled_copy_ms,command_count,modeled_command_ms,modeled_command_mj
+PIM_DEVICE_BANK_LEVEL,hipeac/results/20261121-knn-gddr-gdl-sensitivity/GDDR5_8Gb_x32_BL16.ini,0,pass,0:15.95,743016,590557968,2.148437,100,0.299154,24.995784

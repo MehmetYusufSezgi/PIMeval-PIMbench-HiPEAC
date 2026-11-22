@@ -1,0 +1,42 @@
+PIM test: Radix Sort
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: /home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/configs/gddr/GDDR5_8Gb_x32.ini
+PIM-Config: Memory Protocol: GDDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BITSIMD_V
+PIM-Config: #ranks = 1, #banksPerRank = 128, #subarraysPerBank = 32, #rowsPerSubarray = 1024, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for bit-serial PIM
+PIM-Info: Created PIM device with 2048 cores of 2048 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 2048
+        Number of Rows per Core : 2048
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 53.360000
+                 Row Write (ns) : 53.360000
+                      tCCD (ns) : 1.334000
+Data Copy Stats:
+                                Host to Device : 90112 bytes
+                                Device to Host : 65536 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 155648 bytes       0.005662 ms Estimated Runtime       0.002072 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  add.int64.v :         32       0.336083      10.526746       0.000778   65.03   32.52    2.45
+                            eq_scalar.int32.v :       1024       1.980723      60.386131       0.017365   88.28    2.76    8.97
+                          redsum_range.bool.v :       1024       0.067538       0.125737       8.339445   80.90    0.00   19.10
+                              TOTAL --------- :       2080       2.384344      71.038614       0.029637   84.29    1.86   13.85
+----------------------------------------
+All correct!
+Host elapsed time: 0.004 ms.
+Host elapsed time for Prefix Sum: 0.003 ms.

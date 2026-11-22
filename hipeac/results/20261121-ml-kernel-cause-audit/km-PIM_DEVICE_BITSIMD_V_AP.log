@@ -1,0 +1,49 @@
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: <DEFAULT>
+PIM-Config: Memory Protocol: DDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BITSIMD_V_AP
+PIM-Config: #ranks = 4, #banksPerRank = 128, #subarraysPerBank = 32, #rowsPerSubarray = 1024, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for bit-serial PIM
+PIM-Info: Created PIM device with 8192 cores of 2048 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=cond_select_scalar dataType=int32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=cond_select_scalar dataType=int32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=cond_select_scalar dataType=int32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=cond_select_scalar dataType=int32
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 4, 128, 32, 1024, 8192
+            Number of PIM Cores : 8192
+        Number of Rows per Core : 2048
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 46.500000
+                 Row Write (ns) : 46.500000
+                      tCCD (ns) : 3.000000
+Data Copy Stats:
+                                Host to Device : 160 bytes
+                                Device to Host : 64 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 224 bytes       0.000002 ms Estimated Runtime       0.000005 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  abs.int32.v :          4       0.014430       0.583415       0.000055   42.54   41.25   16.22
+                                  add.int32.v :          2       0.009510       0.427444       0.000037   62.59   31.29    6.12
+                            broadcast.int32.v :          4       0.006336       0.015816       0.000000    0.00   93.94    6.06
+                   cond_select_scalar.int32.v :          4 4000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                   eq.int32.v :          2       0.006633       0.289988       0.000055   89.73    1.40    8.86
+                                  min.int32.v :          1       0.008019       0.356481       0.000022   74.22   18.56    7.22
+                                redsum.bool.v :          2       0.000095       0.000434       0.036844   97.49    0.00    2.51
+                               redsum.int32.v :          4       0.006051       0.015527       0.002061   98.36    0.00    1.64
+                                  sub.int32.v :          4       0.019020       0.854887       0.000037   62.59   31.29    6.12
+                              TOTAL --------- :         27 4000000.070094       2.543992       0.000060   51.40   27.77    6.01
+----------------------------------------
+KMEANS_MISMATCH expected=(1,1),(11,11) actual=(1,1)(14,14)

@@ -1,0 +1,2 @@
+architecture,profile,exit_code,verification,wall_time,peak_rss_kib,bytes_transferred,modeled_copy_ms,command_count,modeled_command_ms,modeled_command_mj,reported_host_ms,reported_host_prefix_ms
+PIM_DEVICE_BANK_LEVEL,hipeac/results/20261121-axpy-gddr-gdl-sensitivity/GDDR5_8Gb_x32_BL16.ini,0,pass,0:21.34,743032,590557968,1.342773,100,0.188683,36.184100,545.891,

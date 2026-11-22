@@ -1,0 +1,2 @@
+3654bd336ef1bbe55d585609d3102ac486ae42ccda4ad7e4977bbb4a9645bb47  hipeac/results/20261121-prefix-bitserial-functional/check.cpp
+d988555f95600f1f69abb230a1680dcd440820d06d421da6b61da35855c2dfbf  hipeac/results/20261121-prefix-bitserial-functional/run.sh

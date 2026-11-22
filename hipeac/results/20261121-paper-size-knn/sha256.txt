@@ -1,0 +1,6 @@
+6aceba09f79c8f495063497dcbfec6301aec3d5562f916353b984855ef0011fb  hipeac/results/20261121-paper-size-knn/run.sh
+d3662454ff9a622c78a5cb5fbc88ac45edf2b3443e351cdfb4fde518b8c96d4b  .hipeac-paper-scale/PIMbench/knn/PIM/knn.out
+6d1f83a8deaacdb18836247445587c2232e454fbf99bb205716fb8a87e938b73  .hipeac-paper-scale/configs/taco/DDR4_8Gb_x16_3200.ini
+a097880935b6c2198562e2ff0b8037fe375bc2b3996a8d02c5bd6e88a1802595  .hipeac-paper-scale/configs/taco/HBM2_8Gb_x128.ini
+15b84d767098f8e447f0da45fede7846929dca143452deaddc8eb8aa50c5ec16  .hipeac-paper-scale/configs/lpddr/LPDDR4_8Gb_x16_2400.ini
+498992f6b4c3517ce056f5a234c4117f19cb6bcda8c1375ab24eacbddde55ea7  .hipeac-paper-scale/configs/gddr/GDDR5_8Gb_x32.ini

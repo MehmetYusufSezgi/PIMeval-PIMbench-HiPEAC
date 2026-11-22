@@ -1,0 +1,1362 @@
+PIMeval Functional Testing
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: /home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/configs/hbm/HBM2_8Gb_x128.ini
+PIM-Config: Memory Protocol: HBM
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BITSIMD_V_AP
+PIM-Config: #ranks = 1, #banksPerRank = 128, #subarraysPerBank = 32, #rowsPerSubarray = 1024, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for bit-serial PIM
+PIM-Info: Created PIM device with 2048 cores of 2048 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+================================================================
+INFO: PIMeval Functional Tests for INT8
+================================================================
+[PASS] INT8 pimAdd
+[PASS] INT8 pimSub
+[PASS] INT8 pimMul
+[PASS] INT8 pimDiv
+[PASS] INT8 pimAbs
+[PASS] INT8 pimAnd
+[PASS] INT8 pimOr
+[PASS] INT8 pimXor
+[PASS] INT8 pimXnor
+[PASS] INT8 pimGT
+[PASS] INT8 pimLT
+[PASS] INT8 pimEQ
+[PASS] INT8 pimMin
+[PASS] INT8 pimMax
+[PASS] INT8 pimAddScalar
+[PASS] INT8 pimSubScalar
+[PASS] INT8 pimMulScalar
+[PASS] INT8 pimDivScalar
+[PASS] INT8 pimAndScalar
+[PASS] INT8 pimOrScalar
+[PASS] INT8 pimXorScalar
+[PASS] INT8 pimXnorScalar
+[PASS] INT8 pimGTScalar
+[PASS] INT8 pimLTScalar
+[PASS] INT8 pimEQScalar
+[PASS] INT8 pimMinScalar
+[PASS] INT8 pimMaxScalar
+[PASS] INT8 pimScaledAdd
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=int8
+[PASS] INT8 pimPopCount
+[PASS] INT8 pimRedMin
+[PASS] INT8 pimRedMinRanged
+[PASS] INT8 pimRedMax
+[PASS] INT8 pimRedMaxRanged
+[PASS] INT8 pimRedSum
+[PASS] INT8 pimRedSumRanged
+[PASS] INT8 pimBroadcastInt
+[PASS] INT8 pimBroadcastUInt
+[PASS] INT8 pimRotateElementsRight
+[PASS] INT8 pimRotateElementsLeft
+[PASS] INT8 pimShiftElementsRight
+[PASS] INT8 pimShiftElementsLeft
+[PASS] INT8 pimShiftBitsRight
+[PASS] INT8 pimShiftBitsLeft
+[PASS] INT8 pimCopyObjectToObject
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 2048
+        Number of Rows per Core : 2048
+        Number of Cols per Core : 8192
+                Typical Rank BW : 285.000000 GB/s
+                  Row Read (ns) : 47.000000
+                 Row Write (ns) : 47.000000
+                      tCCD (ns) : 2.000000
+Data Copy Stats:
+                                Host to Device : 12000 bytes
+                                Device to Host : 155000 bytes
+                              Device to Device : 16000 bytes
+                               TOTAL --------- : 167000 bytes       0.000598 ms Estimated Runtime       0.000079 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                   abs.int8.v :          1       0.000901       0.034378       0.116354   46.95   41.73   11.32
+                                   add.int8.v :          1       0.001178       0.043131       0.092741   63.84   31.92    4.24
+                            add_scalar.int8.v :          1       0.000818       0.030631       0.130585   45.97   45.97    8.07
+                                   and.int8.v :          1       0.001160       0.042096       0.095021   64.83   32.41    2.76
+                            and_scalar.int8.v :          1       0.000800       0.029597       0.135150   47.00   47.00    6.00
+                             broadcast.int8.v :          2       0.000784       0.000105       0.000000    0.00   95.92    4.08
+                              copy_o2o.int8.v :          1       0.000752       0.026838       0.000000   50.00   50.00    0.00
+                                   div.int8.v :          1       0.016637       0.615236       0.006502   55.37   38.70    5.93
+                            div_scalar.int8.v :          1       0.014779       0.551454       0.007254   46.43   46.11    7.46
+                                    eq.int8.v :          1       0.000851       0.031504       0.126968   88.37    5.52    6.11
+                             eq_scalar.int8.v :          1       0.000491       0.019005       0.210474   76.58    9.57   13.85
+                                    gt.int8.v :          1       0.000865       0.032309       0.123806   86.94    5.43    7.63
+                             gt_scalar.int8.v :          1       0.000505       0.019809       0.201925   74.46    9.31   16.24
+                                    lt.int8.v :          1       0.000865       0.032309       0.123806   86.94    5.43    7.63
+                             lt_scalar.int8.v :          1       0.000505       0.019809       0.201925   74.46    9.31   16.24
+                                   max.int8.v :          1       0.001978       0.072728       0.055000   76.04   19.01    4.95
+                            max_scalar.int8.v :          1       0.001258       0.047729       0.083807   59.78   29.89   10.33
+                                   min.int8.v :          1       0.001978       0.072728       0.055000   76.04   19.01    4.95
+                            min_scalar.int8.v :          1       0.001258       0.047729       0.083807   59.78   29.89   10.33
+                                   mul.int8.v :          1       0.005348       0.196790       0.020326   63.28   31.64    5.09
+                            mul_scalar.int8.v :          1       0.003728       0.140543       0.028461   45.39   45.39    9.23
+                                    or.int8.v :          1       0.001162       0.042211       0.094762   64.72   32.36    2.93
+                             or_scalar.int8.v :          1       0.000802       0.029712       0.134627   46.88   46.88    6.23
+                              popcount.int8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                redmax.int8.v :          1       0.023736       0.872730       0.055000   76.04   19.01    4.95
+                          redmax_range.int8.v :          1       0.023736       0.872730       0.055000   76.04   19.01    4.95
+                                redmin.int8.v :          1       0.023736       0.872730       0.055000   76.04   19.01    4.95
+                          redmin_range.int8.v :          1       0.023736       0.872730       0.055000   76.04   19.01    4.95
+                                redsum.int8.v :          1       0.000759       0.000205      19.549886   49.51    0.00   50.49
+                          redsum_range.int8.v :          1       0.000759       0.000205      19.549886   49.51    0.00   50.49
+                         rotate_elem_l.int8.v :          1       0.000800       0.000007    7528.028870   47.00   47.00    6.00
+                         rotate_elem_r.int8.v :          1       0.000800       0.000007    7528.028870   47.00   47.00    6.00
+                            scaled_add.int8.v :          1       0.004906       0.183673       0.043556   49.82   42.15    8.03
+                          shift_bits_l.int8.v :          1       0.000707       0.000208      19.229660   46.53   53.18    0.28
+                          shift_bits_r.int8.v :          1       0.000707       0.000208      19.229660   46.53   53.18    0.28
+                          shift_elem_l.int8.v :          1       0.000800       0.000007    7528.028870   47.00   47.00    6.00
+                          shift_elem_r.int8.v :          1       0.000800       0.000007    7528.028870   47.00   47.00    6.00
+                                   sub.int8.v :          1       0.001178       0.043131       0.092741   63.84   31.92    4.24
+                            sub_scalar.int8.v :          1       0.000818       0.030631       0.130585   45.97   45.97    8.07
+                                  xnor.int8.v :          1       0.001160       0.042096       0.095021   64.83   32.41    2.76
+                           xnor_scalar.int8.v :          1       0.000800       0.029597       0.135150   47.00   47.00    6.00
+                                   xor.int8.v :          1       0.001178       0.043131       0.092741   63.84   31.92    4.24
+                            xor_scalar.int8.v :          1       0.000818       0.030631       0.130585   45.97   45.97    8.07
+                              TOTAL --------- :         44 1000000.171338       6.073042       0.085724   56.03   33.46    8.24
+----------------------------------------
+================================================================
+INFO: PIMeval Functional Tests for UINT8
+================================================================
+[PASS] UINT8 pimAdd
+[PASS] UINT8 pimSub
+[PASS] UINT8 pimMul
+[PASS] UINT8 pimDiv
+[PASS] UINT8 pimAbs
+[PASS] UINT8 pimAnd
+[PASS] UINT8 pimOr
+[PASS] UINT8 pimXor
+[PASS] UINT8 pimXnor
+[PASS] UINT8 pimGT
+[PASS] UINT8 pimLT
+[PASS] UINT8 pimEQ
+[PASS] UINT8 pimMin
+[PASS] UINT8 pimMax
+[PASS] UINT8 pimAddScalar
+[PASS] UINT8 pimSubScalar
+[PASS] UINT8 pimMulScalar
+[PASS] UINT8 pimDivScalar
+[PASS] UINT8 pimAndScalar
+[PASS] UINT8 pimOrScalar
+[PASS] UINT8 pimXorScalar
+[PASS] UINT8 pimXnorScalar
+[PASS] UINT8 pimGTScalar
+[PASS] UINT8 pimLTScalar
+[PASS] UINT8 pimEQScalar
+[PASS] UINT8 pimMinScalar
+[PASS] UINT8 pimMaxScalar
+[PASS] UINT8 pimScaledAdd
+[PASS] UINT8 pimPopCount
+[PASS] UINT8 pimRedMin
+[PASS] UINT8 pimRedMinRanged
+[PASS] UINT8 pimRedMax
+[PASS] UINT8 pimRedMaxRanged
+[PASS] UINT8 pimRedSum
+[PASS] UINT8 pimRedSumRanged
+[PASS] UINT8 pimBroadcastInt
+[PASS] UINT8 pimBroadcastUInt
+[PASS] UINT8 pimRotateElementsRight
+[PASS] UINT8 pimRotateElementsLeft
+[PASS] UINT8 pimShiftElementsRight
+[PASS] UINT8 pimShiftElementsLeft
+[PASS] UINT8 pimShiftBitsRight
+[PASS] UINT8 pimShiftBitsLeft
+[PASS] UINT8 pimCopyObjectToObject
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 2048
+        Number of Rows per Core : 2048
+        Number of Cols per Core : 8192
+                Typical Rank BW : 285.000000 GB/s
+                  Row Read (ns) : 47.000000
+                 Row Write (ns) : 47.000000
+                      tCCD (ns) : 2.000000
+Data Copy Stats:
+                                Host to Device : 12000 bytes
+                                Device to Host : 155000 bytes
+                              Device to Device : 16000 bytes
+                               TOTAL --------- : 167000 bytes       0.001196 ms Estimated Runtime       0.000158 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  abs.uint8.v :          1       0.000752       0.026838       0.149043   50.00   50.00    0.00
+                                  add.uint8.v :          1       0.001178       0.043131       0.092741   63.84   31.92    4.24
+                           add_scalar.uint8.v :          1       0.000818       0.030631       0.130585   45.97   45.97    8.07
+                                  and.uint8.v :          1       0.001160       0.042096       0.095021   64.83   32.41    2.76
+                           and_scalar.uint8.v :          1       0.000800       0.029597       0.135150   47.00   47.00    6.00
+                            broadcast.uint8.v :          2       0.000784       0.000105       0.000000    0.00   95.92    4.08
+                             copy_o2o.uint8.v :          1       0.000752       0.026838       0.000000   50.00   50.00    0.00
+                                  div.uint8.v :          1       0.017598       0.646919       0.006183   57.69   37.39    4.92
+                           div_scalar.uint8.v :          1       0.014718       0.546924       0.007314   48.54   44.71    6.75
+                                   eq.uint8.v :          1       0.000851       0.031504       0.126968   88.37    5.52    6.11
+                            eq_scalar.uint8.v :          1       0.000491       0.019005       0.210474   76.58    9.57   13.85
+                                   gt.uint8.v :          1       0.000869       0.032539       0.122931   86.54    5.41    8.06
+                            gt_scalar.uint8.v :          1       0.000509       0.020039       0.199608   73.87    9.23   16.90
+                                   lt.uint8.v :          1       0.000869       0.032539       0.122931   86.54    5.41    8.06
+                            lt_scalar.uint8.v :          1       0.000509       0.020039       0.199608   73.87    9.23   16.90
+                                  max.uint8.v :          1       0.001982       0.072957       0.054826   75.88   18.97    5.15
+                           max_scalar.uint8.v :          1       0.001262       0.047959       0.083405   59.59   29.79   10.62
+                                  min.uint8.v :          1       0.001982       0.072957       0.054826   75.88   18.97    5.15
+                           min_scalar.uint8.v :          1       0.001262       0.047959       0.083405   59.59   29.79   10.62
+                                  mul.uint8.v :          1       0.005348       0.196790       0.020326   63.28   31.64    5.09
+                           mul_scalar.uint8.v :          1       0.003728       0.140543       0.028461   45.39   45.39    9.23
+                                   or.uint8.v :          1       0.001162       0.042211       0.094762   64.72   32.36    2.93
+                            or_scalar.uint8.v :          1       0.000802       0.029712       0.134627   46.88   46.88    6.23
+                             popcount.uint8.v :          1       0.000000       0.000000       0.000000    0.00    0.00    0.00
+                               redmax.uint8.v :          1       0.023784       0.875489       0.054826   75.88   18.97    5.15
+                         redmax_range.uint8.v :          1       0.023784       0.875489       0.054826   75.88   18.97    5.15
+                               redmin.uint8.v :          1       0.023784       0.875489       0.054826   75.88   18.97    5.15
+                         redmin_range.uint8.v :          1       0.023784       0.875489       0.054826   75.88   18.97    5.15
+                               redsum.uint8.v :          1       0.000759       0.000205      19.549886   49.51    0.00   50.49
+                         redsum_range.uint8.v :          1       0.000759       0.000205      19.549886   49.51    0.00   50.49
+                        rotate_elem_l.uint8.v :          1       0.000800       0.000007    7528.028870   47.00   47.00    6.00
+                        rotate_elem_r.uint8.v :          1       0.000800       0.000007    7528.028870   47.00   47.00    6.00
+                           scaled_add.uint8.v :          1       0.004906       0.183673       0.043556   49.82   42.15    8.03
+                         shift_bits_l.uint8.v :          1       0.000707       0.000208      19.229660   46.53   53.18    0.28
+                         shift_bits_r.uint8.v :          1       0.000707       0.000208      19.229660   46.53   53.18    0.28
+                         shift_elem_l.uint8.v :          1       0.000800       0.000007    7528.028870   47.00   47.00    6.00
+                         shift_elem_r.uint8.v :          1       0.000800       0.000007    7528.028870   47.00   47.00    6.00
+                                  sub.uint8.v :          1       0.001178       0.043131       0.092741   63.84   31.92    4.24
+                           sub_scalar.uint8.v :          1       0.000818       0.030631       0.130585   45.97   45.97    8.07
+                                 xnor.uint8.v :          1       0.001160       0.042096       0.095021   64.83   32.41    2.76
+                          xnor_scalar.uint8.v :          1       0.000800       0.029597       0.135150   47.00   47.00    6.00
+                                  xor.uint8.v :          1       0.001178       0.043131       0.092741   63.84   31.92    4.24
+                           xor_scalar.uint8.v :          1       0.000818       0.030631       0.130585   45.97   45.97    8.07
+                              TOTAL --------- :         44       0.172313       6.105529       0.085923   56.13   33.57    8.03
+----------------------------------------
+================================================================
+INFO: PIMeval Functional Tests for INT16
+================================================================
+[PASS] INT16 pimAdd
+[PASS] INT16 pimSub
+[PASS] INT16 pimMul
+[PASS] INT16 pimDiv
+[PASS] INT16 pimAbs
+[PASS] INT16 pimAnd
+[PASS] INT16 pimOr
+[PASS] INT16 pimXor
+[PASS] INT16 pimXnor
+[PASS] INT16 pimGT
+[PASS] INT16 pimLT
+[PASS] INT16 pimEQ
+[PASS] INT16 pimMin
+[PASS] INT16 pimMax
+[PASS] INT16 pimAddScalar
+[PASS] INT16 pimSubScalar
+[PASS] INT16 pimMulScalar
+[PASS] INT16 pimDivScalar
+[PASS] INT16 pimAndScalar
+[PASS] INT16 pimOrScalar
+[PASS] INT16 pimXorScalar
+[PASS] INT16 pimXnorScalar
+[PASS] INT16 pimGTScalar
+[PASS] INT16 pimLTScalar
+[PASS] INT16 pimEQScalar
+[PASS] INT16 pimMinScalar
+[PASS] INT16 pimMaxScalar
+[PASS] INT16 pimScaledAdd
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=int16
+[PASS] INT16 pimPopCount
+[PASS] INT16 pimRedMin
+[PASS] INT16 pimRedMinRanged
+[PASS] INT16 pimRedMax
+[PASS] INT16 pimRedMaxRanged
+[PASS] INT16 pimRedSum
+[PASS] INT16 pimRedSumRanged
+[PASS] INT16 pimBroadcastInt
+[PASS] INT16 pimBroadcastUInt
+[PASS] INT16 pimRotateElementsRight
+[PASS] INT16 pimRotateElementsLeft
+[PASS] INT16 pimShiftElementsRight
+[PASS] INT16 pimShiftElementsLeft
+[PASS] INT16 pimShiftBitsRight
+[PASS] INT16 pimShiftBitsLeft
+[PASS] INT16 pimCopyObjectToObject
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 2048
+        Number of Rows per Core : 2048
+        Number of Cols per Core : 8192
+                Typical Rank BW : 285.000000 GB/s
+                  Row Read (ns) : 47.000000
+                 Row Write (ns) : 47.000000
+                      tCCD (ns) : 2.000000
+Data Copy Stats:
+                                Host to Device : 24000 bytes
+                                Device to Host : 307000 bytes
+                              Device to Device : 32000 bytes
+                               TOTAL --------- : 331000 bytes       0.002382 ms Estimated Runtime       0.000314 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  abs.int16.v :          1       0.001749       0.066734       0.059940   45.68   43.00   11.32
+                                  add.int16.v :          1       0.002354       0.086147       0.046433   63.89   31.95    4.16
+                           add_scalar.int16.v :          1       0.001634       0.061148       0.065415   46.02   46.02    7.96
+                                  and.int16.v :          1       0.002320       0.084192       0.047510   64.83   32.41    2.76
+                           and_scalar.int16.v :          1       0.001600       0.059194       0.067575   47.00   47.00    6.00
+                            broadcast.int16.v :          2       0.001568       0.000209       0.000000    0.00   95.92    4.08
+                             copy_o2o.int16.v :          1       0.001504       0.053676       0.000000   50.00   50.00    0.00
+                                  div.int16.v :          1       0.061809       2.281750       0.001753   58.70   35.66    5.63
+                           div_scalar.int16.v :          1       0.052423       1.957320       0.002044   48.95   43.48    7.57
+                                   eq.int16.v :          1       0.001651       0.061101       0.065466   91.10    2.85    6.06
+                            eq_scalar.int16.v :          1       0.000931       0.036102       0.110797   80.77    5.05   14.18
+                                   gt.int16.v :          1       0.001681       0.062825       0.063669   89.47    2.80    7.73
+                            gt_scalar.int16.v :          1       0.000961       0.037826       0.105746   78.25    4.89   16.86
+                                   lt.int16.v :          1       0.001681       0.062825       0.063669   89.47    2.80    7.73
+                            lt_scalar.int16.v :          1       0.000961       0.037826       0.105746   78.25    4.89   16.86
+                                  max.int16.v :          1       0.003954       0.145340       0.027522   76.07   19.02    4.91
+                           max_scalar.int16.v :          1       0.002514       0.095343       0.041954   59.82   29.91   10.26
+                                  min.int16.v :          1       0.003954       0.145340       0.027522   76.07   19.02    4.91
+                           min_scalar.int16.v :          1       0.002514       0.095343       0.041954   59.82   29.91   10.26
+                                  mul.int16.v :          1       0.020232       0.745062       0.005369   63.19   31.59    5.22
+                           mul_scalar.int16.v :          1       0.014112       0.532573       0.007511   45.29   45.29    9.41
+                                   or.int16.v :          1       0.002322       0.084307       0.047445   64.77   32.39    2.84
+                            or_scalar.int16.v :          1       0.001602       0.059309       0.067444   46.94   46.94    6.12
+                             popcount.int16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                               redmax.int16.v :          1       0.047448       1.744081       0.027522   76.07   19.02    4.91
+                         redmax_range.int16.v :          1       0.047448       1.744081       0.027522   76.07   19.02    4.91
+                               redmin.int16.v :          1       0.047448       1.744081       0.027522   76.07   19.02    4.91
+                         redmin_range.int16.v :          1       0.047448       1.744081       0.027522   76.07   19.02    4.91
+                               redsum.int16.v :          1       0.001519       0.000311      12.848266   49.52    0.00   50.48
+                         redsum_range.int16.v :          1       0.001519       0.000311      12.848266   49.52    0.00   50.48
+                        rotate_elem_l.int16.v :          1       0.001600       0.000013    7528.028870   47.00   47.00    6.00
+                        rotate_elem_r.int16.v :          1       0.001600       0.000013    7528.028870   47.00   47.00    6.00
+                           scaled_add.int16.v :          1       0.016466       0.618720       0.012930   47.95   43.39    8.66
+                         shift_bits_l.int16.v :          1       0.001459       0.000307      13.017613   48.32   51.54    0.14
+                         shift_bits_r.int16.v :          1       0.001459       0.000307      13.017613   48.32   51.54    0.14
+                         shift_elem_l.int16.v :          1       0.001600       0.000013    7528.028870   47.00   47.00    6.00
+                         shift_elem_r.int16.v :          1       0.001600       0.000013    7528.028870   47.00   47.00    6.00
+                                  sub.int16.v :          1       0.002354       0.086147       0.046433   63.89   31.95    4.16
+                           sub_scalar.int16.v :          1       0.001634       0.061148       0.065415   46.02   46.02    7.96
+                                 xnor.int16.v :          1       0.002320       0.084192       0.047510   64.83   32.41    2.76
+                          xnor_scalar.int16.v :          1       0.001600       0.059194       0.067575   47.00   47.00    6.00
+                                  xor.int16.v :          1       0.002354       0.086147       0.046433   63.89   31.95    4.16
+                           xor_scalar.int16.v :          1       0.001634       0.061148       0.065415   46.02   46.02    7.96
+                              TOTAL --------- :         44 1000000.416540      14.885802       0.048181   56.64   32.83    8.26
+----------------------------------------
+================================================================
+INFO: PIMeval Functional Tests for UINT16
+================================================================
+[PASS] UINT16 pimAdd
+[PASS] UINT16 pimSub
+[PASS] UINT16 pimMul
+[PASS] UINT16 pimDiv
+[PASS] UINT16 pimAbs
+[PASS] UINT16 pimAnd
+[PASS] UINT16 pimOr
+[PASS] UINT16 pimXor
+[PASS] UINT16 pimXnor
+[PASS] UINT16 pimGT
+[PASS] UINT16 pimLT
+[PASS] UINT16 pimEQ
+[PASS] UINT16 pimMin
+[PASS] UINT16 pimMax
+[PASS] UINT16 pimAddScalar
+[PASS] UINT16 pimSubScalar
+[PASS] UINT16 pimMulScalar
+[PASS] UINT16 pimDivScalar
+[PASS] UINT16 pimAndScalar
+[PASS] UINT16 pimOrScalar
+[PASS] UINT16 pimXorScalar
+[PASS] UINT16 pimXnorScalar
+[PASS] UINT16 pimGTScalar
+[PASS] UINT16 pimLTScalar
+[PASS] UINT16 pimEQScalar
+[PASS] UINT16 pimMinScalar
+[PASS] UINT16 pimMaxScalar
+[PASS] UINT16 pimScaledAdd
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=uint16
+[PASS] UINT16 pimPopCount
+[PASS] UINT16 pimRedMin
+[PASS] UINT16 pimRedMinRanged
+[PASS] UINT16 pimRedMax
+[PASS] UINT16 pimRedMaxRanged
+[PASS] UINT16 pimRedSum
+[PASS] UINT16 pimRedSumRanged
+[PASS] UINT16 pimBroadcastInt
+[PASS] UINT16 pimBroadcastUInt
+[PASS] UINT16 pimRotateElementsRight
+[PASS] UINT16 pimRotateElementsLeft
+[PASS] UINT16 pimShiftElementsRight
+[PASS] UINT16 pimShiftElementsLeft
+[PASS] UINT16 pimShiftBitsRight
+[PASS] UINT16 pimShiftBitsLeft
+[PASS] UINT16 pimCopyObjectToObject
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 2048
+        Number of Rows per Core : 2048
+        Number of Cols per Core : 8192
+                Typical Rank BW : 285.000000 GB/s
+                  Row Read (ns) : 47.000000
+                 Row Write (ns) : 47.000000
+                      tCCD (ns) : 2.000000
+Data Copy Stats:
+                                Host to Device : 24000 bytes
+                                Device to Host : 307000 bytes
+                              Device to Device : 32000 bytes
+                               TOTAL --------- : 331000 bytes       0.003568 ms Estimated Runtime       0.000471 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                 abs.uint16.v :          1       0.001504       0.053676       0.074521   50.00   50.00    0.00
+                                 add.uint16.v :          1       0.002354       0.086147       0.046433   63.89   31.95    4.16
+                          add_scalar.uint16.v :          1       0.001634       0.061148       0.065415   46.02   46.02    7.96
+                                 and.uint16.v :          1       0.002320       0.084192       0.047510   64.83   32.41    2.76
+                          and_scalar.uint16.v :          1       0.001600       0.059194       0.067575   47.00   47.00    6.00
+                           broadcast.uint16.v :          2       0.001568       0.000209       0.000000    0.00   95.92    4.08
+                            copy_o2o.uint16.v :          1       0.001504       0.053676       0.000000   50.00   50.00    0.00
+                                 div.uint16.v :          1       0.063802       2.348172       0.001703   60.11   34.77    5.12
+                          div_scalar.uint16.v :          1       0.052282       1.948192       0.002053   50.34   42.43    7.23
+                                  eq.uint16.v :          1       0.001651       0.061101       0.065466   91.10    2.85    6.06
+                           eq_scalar.uint16.v :          1       0.000931       0.036102       0.110797   80.77    5.05   14.18
+                                  gt.uint16.v :          1       0.001685       0.063055       0.063437   89.26    2.79    7.95
+                           gt_scalar.uint16.v :          1       0.000965       0.038056       0.105107   77.93    4.87   17.20
+                                  lt.uint16.v :          1       0.001685       0.063055       0.063437   89.26    2.79    7.95
+                           lt_scalar.uint16.v :          1       0.000965       0.038056       0.105107   77.93    4.87   17.20
+                                 max.uint16.v :          1       0.003958       0.145570       0.027478   76.00   19.00    5.00
+                          max_scalar.uint16.v :          1       0.002518       0.095573       0.041853   59.73   29.86   10.41
+                                 min.uint16.v :          1       0.003958       0.145570       0.027478   76.00   19.00    5.00
+                          min_scalar.uint16.v :          1       0.002518       0.095573       0.041853   59.73   29.86   10.41
+                                 mul.uint16.v :          1       0.020232       0.745062       0.005369   63.19   31.59    5.22
+                          mul_scalar.uint16.v :          1       0.014112       0.532573       0.007511   45.29   45.29    9.41
+                                  or.uint16.v :          1       0.002322       0.084307       0.047445   64.77   32.39    2.84
+                           or_scalar.uint16.v :          1       0.001602       0.059309       0.067444   46.94   46.94    6.12
+                            popcount.uint16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                              redmax.uint16.v :          1       0.047496       1.746840       0.027478   76.00   19.00    5.00
+                        redmax_range.uint16.v :          1       0.047496       1.746840       0.027478   76.00   19.00    5.00
+                              redmin.uint16.v :          1       0.047496       1.746840       0.027478   76.00   19.00    5.00
+                        redmin_range.uint16.v :          1       0.047496       1.746840       0.027478   76.00   19.00    5.00
+                              redsum.uint16.v :          1       0.001519       0.000311      12.848266   49.52    0.00   50.48
+                        redsum_range.uint16.v :          1       0.001519       0.000311      12.848266   49.52    0.00   50.48
+                       rotate_elem_l.uint16.v :          1       0.001600       0.000013    7528.028870   47.00   47.00    6.00
+                       rotate_elem_r.uint16.v :          1       0.001600       0.000013    7528.028870   47.00   47.00    6.00
+                          scaled_add.uint16.v :          1       0.016466       0.618720       0.012930   47.95   43.39    8.66
+                        shift_bits_l.uint16.v :          1       0.001459       0.000307      13.017613   48.32   51.54    0.14
+                        shift_bits_r.uint16.v :          1       0.001459       0.000307      13.017613   48.32   51.54    0.14
+                        shift_elem_l.uint16.v :          1       0.001600       0.000013    7528.028870   47.00   47.00    6.00
+                        shift_elem_r.uint16.v :          1       0.001600       0.000013    7528.028870   47.00   47.00    6.00
+                                 sub.uint16.v :          1       0.002354       0.086147       0.046433   63.89   31.95    4.16
+                          sub_scalar.uint16.v :          1       0.001634       0.061148       0.065415   46.02   46.02    7.96
+                                xnor.uint16.v :          1       0.002320       0.084192       0.047510   64.83   32.41    2.76
+                         xnor_scalar.uint16.v :          1       0.001600       0.059194       0.067575   47.00   47.00    6.00
+                                 xor.uint16.v :          1       0.002354       0.086147       0.046433   63.89   31.95    4.16
+                          xor_scalar.uint16.v :          1       0.001634       0.061148       0.065415   46.02   46.02    7.96
+                              TOTAL --------- :         44 1000000.418371      14.942912       0.047997   56.76   32.94    8.03
+----------------------------------------
+================================================================
+INFO: PIMeval Functional Tests for INT32
+================================================================
+[PASS] INT32 pimAdd
+[PASS] INT32 pimSub
+[PASS] INT32 pimMul
+[PASS] INT32 pimDiv
+[PASS] INT32 pimAbs
+[PASS] INT32 pimAnd
+[PASS] INT32 pimOr
+[PASS] INT32 pimXor
+[PASS] INT32 pimXnor
+[PASS] INT32 pimGT
+[PASS] INT32 pimLT
+[PASS] INT32 pimEQ
+[PASS] INT32 pimMin
+[PASS] INT32 pimMax
+[PASS] INT32 pimAddScalar
+[PASS] INT32 pimSubScalar
+[PASS] INT32 pimMulScalar
+[PASS] INT32 pimDivScalar
+[PASS] INT32 pimAndScalar
+[PASS] INT32 pimOrScalar
+[PASS] INT32 pimXorScalar
+[PASS] INT32 pimXnorScalar
+[PASS] INT32 pimGTScalar
+[PASS] INT32 pimLTScalar
+[PASS] INT32 pimEQScalar
+[PASS] INT32 pimMinScalar
+[PASS] INT32 pimMaxScalar
+[PASS] INT32 pimScaledAdd
+[PASS] INT32 pimPopCount
+[PASS] INT32 pimRedMin
+[PASS] INT32 pimRedMinRanged
+[PASS] INT32 pimRedMax
+[PASS] INT32 pimRedMaxRanged
+[PASS] INT32 pimRedSum
+[PASS] INT32 pimRedSumRanged
+[PASS] INT32 pimBroadcastInt
+[PASS] INT32 pimBroadcastUInt
+[PASS] INT32 pimRotateElementsRight
+[PASS] INT32 pimRotateElementsLeft
+[PASS] INT32 pimShiftElementsRight
+[PASS] INT32 pimShiftElementsLeft
+[PASS] INT32 pimShiftBitsRight
+[PASS] INT32 pimShiftBitsLeft
+[PASS] INT32 pimCopyObjectToObject
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 2048
+        Number of Rows per Core : 2048
+        Number of Cols per Core : 8192
+                Typical Rank BW : 285.000000 GB/s
+                  Row Read (ns) : 47.000000
+                 Row Write (ns) : 47.000000
+                      tCCD (ns) : 2.000000
+Data Copy Stats:
+                                Host to Device : 48000 bytes
+                                Device to Host : 611000 bytes
+                              Device to Device : 64000 bytes
+                               TOTAL --------- : 659000 bytes       0.005931 ms Estimated Runtime       0.000783 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  abs.int32.v :          1       0.003445       0.131445       0.030431   45.02   43.66   11.32
+                                  add.int32.v :          1       0.004706       0.172178       0.023232   63.92   31.96    4.12
+                           add_scalar.int32.v :          1       0.003266       0.122181       0.032738   46.05   46.05    7.90
+                                  and.int32.v :          1       0.004640       0.168385       0.023755   64.83   32.41    2.76
+                           and_scalar.int32.v :          1       0.003200       0.118387       0.033787   47.00   47.00    6.00
+                            broadcast.int32.v :          2       0.003136       0.000416       0.000000    0.00   95.92    4.08
+                             copy_o2o.int32.v :          1       0.003008       0.107352       0.000000   50.00   50.00    0.00
+                                  div.int32.v :          1       0.237977       8.778127       0.000456   60.75   33.75    5.50
+                           div_scalar.int32.v :          1       0.196255       7.332433       0.000546   50.63   41.69    7.68
+                                   eq.int32.v :          1       0.003251       0.120294       0.033252   92.53    1.45    6.03
+                            eq_scalar.int32.v :          1       0.001811       0.070297       0.056901   83.05    2.60   14.36
+                                   gt.int32.v :          1       0.003313       0.123858       0.032295   90.79    1.42    7.79
+                            gt_scalar.int32.v :          1       0.001873       0.073861       0.054156   80.30    2.51   17.19
+                                   lt.int32.v :          1       0.003313       0.123858       0.032295   90.79    1.42    7.79
+                            lt_scalar.int32.v :          1       0.001873       0.073861       0.054156   80.30    2.51   17.19
+                                  max.int32.v :          1       0.007906       0.290565       0.013766   76.09   19.02    4.88
+                           max_scalar.int32.v :          1       0.005026       0.190570       0.020990   59.85   29.92   10.23
+                                  min.int32.v :          1       0.007906       0.290565       0.013766   76.09   19.02    4.88
+                           min_scalar.int32.v :          1       0.005026       0.190570       0.020990   59.85   29.92   10.23
+                                  mul.int32.v :          1       0.078608       2.896058       0.001381   63.14   31.57    5.29
+                           mul_scalar.int32.v :          1       0.054848       2.071100       0.001931   45.25   45.25    9.51
+                                   or.int32.v :          1       0.004642       0.168500       0.023739   64.80   32.40    2.80
+                            or_scalar.int32.v :          1       0.003202       0.118502       0.033755   46.97   46.97    6.06
+                             popcount.int32.v :          1       0.011350       0.418881       0.009549   47.21   47.21    5.59
+                               redmax.int32.v :          1       0.094872       3.486783       0.013766   76.09   19.02    4.88
+                         redmax_range.int32.v :          1       0.094872       3.486783       0.013766   76.09   19.02    4.88
+                               redmin.int32.v :          1       0.094872       3.486783       0.013766   76.09   19.02    4.88
+                         redmin_range.int32.v :          1       0.094872       3.486783       0.013766   76.09   19.02    4.88
+                               redsum.int32.v :          1       0.003037       0.000525       7.622407   49.53    0.00   50.47
+                         redsum_range.int32.v :          1       0.003037       0.000525       7.622407   49.53    0.00   50.47
+                        rotate_elem_l.int32.v :          1       0.003200       0.000026    7528.028870   47.00   47.00    6.00
+                        rotate_elem_r.int32.v :          1       0.003200       0.000026    7528.028870   47.00   47.00    6.00
+                           scaled_add.int32.v :          1       0.059554       2.243278       0.003566   46.72   44.20    9.08
+                         shift_bits_l.int32.v :          1       0.002963       0.000506       7.908202   49.17   50.76    0.07
+                         shift_bits_r.int32.v :          1       0.002963       0.000506       7.908202   49.17   50.76    0.07
+                         shift_elem_l.int32.v :          1       0.003200       0.000026    7528.028870   47.00   47.00    6.00
+                         shift_elem_r.int32.v :          1       0.003200       0.000026    7528.028870   47.00   47.00    6.00
+                                  sub.int32.v :          1       0.004706       0.172178       0.023232   63.92   31.96    4.12
+                           sub_scalar.int32.v :          1       0.003266       0.122181       0.032738   46.05   46.05    7.90
+                                 xnor.int32.v :          1       0.004640       0.168385       0.023755   64.83   32.41    2.76
+                          xnor_scalar.int32.v :          1       0.003200       0.118387       0.033787   47.00   47.00    6.00
+                                  xor.int32.v :          1       0.004706       0.172178       0.023232   63.92   31.96    4.12
+                           xor_scalar.int32.v :          1       0.003266       0.122181       0.032738   46.05   46.05    7.90
+                              TOTAL --------- :         44       1.141206      41.220308       0.027036   58.03   33.56    8.40
+----------------------------------------
+================================================================
+INFO: PIMeval Functional Tests for UINT32
+================================================================
+[PASS] UINT32 pimAdd
+[PASS] UINT32 pimSub
+[PASS] UINT32 pimMul
+[PASS] UINT32 pimDiv
+[PASS] UINT32 pimAbs
+[PASS] UINT32 pimAnd
+[PASS] UINT32 pimOr
+[PASS] UINT32 pimXor
+[PASS] UINT32 pimXnor
+[PASS] UINT32 pimGT
+[PASS] UINT32 pimLT
+[PASS] UINT32 pimEQ
+[PASS] UINT32 pimMin
+[PASS] UINT32 pimMax
+[PASS] UINT32 pimAddScalar
+[PASS] UINT32 pimSubScalar
+[PASS] UINT32 pimMulScalar
+[PASS] UINT32 pimDivScalar
+[PASS] UINT32 pimAndScalar
+[PASS] UINT32 pimOrScalar
+[PASS] UINT32 pimXorScalar
+[PASS] UINT32 pimXnorScalar
+[PASS] UINT32 pimGTScalar
+[PASS] UINT32 pimLTScalar
+[PASS] UINT32 pimEQScalar
+[PASS] UINT32 pimMinScalar
+[PASS] UINT32 pimMaxScalar
+[PASS] UINT32 pimScaledAdd
+[PASS] UINT32 pimPopCount
+[PASS] UINT32 pimRedMin
+[PASS] UINT32 pimRedMinRanged
+[PASS] UINT32 pimRedMax
+[PASS] UINT32 pimRedMaxRanged
+[PASS] UINT32 pimRedSum
+[PASS] UINT32 pimRedSumRanged
+[PASS] UINT32 pimBroadcastInt
+[PASS] UINT32 pimBroadcastUInt
+[PASS] UINT32 pimRotateElementsRight
+[PASS] UINT32 pimRotateElementsLeft
+[PASS] UINT32 pimShiftElementsRight
+[PASS] UINT32 pimShiftElementsLeft
+[PASS] UINT32 pimShiftBitsRight
+[PASS] UINT32 pimShiftBitsLeft
+[PASS] UINT32 pimCopyObjectToObject
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 2048
+        Number of Rows per Core : 2048
+        Number of Cols per Core : 8192
+                Typical Rank BW : 285.000000 GB/s
+                  Row Read (ns) : 47.000000
+                 Row Write (ns) : 47.000000
+                      tCCD (ns) : 2.000000
+Data Copy Stats:
+                                Host to Device : 48000 bytes
+                                Device to Host : 611000 bytes
+                              Device to Device : 64000 bytes
+                               TOTAL --------- : 659000 bytes       0.008294 ms Estimated Runtime       0.001095 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                 abs.uint32.v :          1       0.003008       0.107352       0.037261   50.00   50.00    0.00
+                                 add.uint32.v :          1       0.004706       0.172178       0.023232   63.92   31.96    4.12
+                          add_scalar.uint32.v :          1       0.003266       0.122181       0.032738   46.05   46.05    7.90
+                                 and.uint32.v :          1       0.004640       0.168385       0.023755   64.83   32.41    2.76
+                          and_scalar.uint32.v :          1       0.003200       0.118387       0.033787   47.00   47.00    6.00
+                           broadcast.uint32.v :          2       0.003136       0.000416       0.000000    0.00   95.92    4.08
+                            copy_o2o.uint32.v :          1       0.003008       0.107352       0.000000   50.00   50.00    0.00
+                                 div.uint32.v :          1       0.242034       8.914027       0.000449   61.52   33.24    5.24
+                          div_scalar.uint32.v :          1       0.195954       7.314109       0.000547   51.42   41.06    7.51
+                                  eq.uint32.v :          1       0.003251       0.120294       0.033252   92.53    1.45    6.03
+                           eq_scalar.uint32.v :          1       0.001811       0.070297       0.056901   83.05    2.60   14.36
+                                  gt.uint32.v :          1       0.003317       0.124088       0.032235   90.68    1.42    7.90
+                           gt_scalar.uint32.v :          1       0.001877       0.074090       0.053988   80.13    2.50   17.37
+                                  lt.uint32.v :          1       0.003317       0.124088       0.032235   90.68    1.42    7.90
+                           lt_scalar.uint32.v :          1       0.001877       0.074090       0.053988   80.13    2.50   17.37
+                                 max.uint32.v :          1       0.007910       0.290795       0.013755   76.06   19.01    4.93
+                          max_scalar.uint32.v :          1       0.005030       0.190800       0.020964   59.80   29.90   10.30
+                                 min.uint32.v :          1       0.007910       0.290795       0.013755   76.06   19.01    4.93
+                          min_scalar.uint32.v :          1       0.005030       0.190800       0.020964   59.80   29.90   10.30
+                                 mul.uint32.v :          1       0.078608       2.896058       0.001381   63.14   31.57    5.29
+                          mul_scalar.uint32.v :          1       0.054848       2.071100       0.001931   45.25   45.25    9.51
+                                  or.uint32.v :          1       0.004642       0.168500       0.023739   64.80   32.40    2.80
+                           or_scalar.uint32.v :          1       0.003202       0.118502       0.033755   46.97   46.97    6.06
+                            popcount.uint32.v :          1       0.011350       0.418881       0.009549   47.21   47.21    5.59
+                              redmax.uint32.v :          1       0.094920       3.489542       0.013755   76.06   19.01    4.93
+                        redmax_range.uint32.v :          1       0.094920       3.489542       0.013755   76.06   19.01    4.93
+                              redmin.uint32.v :          1       0.094920       3.489542       0.013755   76.06   19.01    4.93
+                        redmin_range.uint32.v :          1       0.094920       3.489542       0.013755   76.06   19.01    4.93
+                              redsum.uint32.v :          1       0.003037       0.000525       7.622407   49.53    0.00   50.47
+                        redsum_range.uint32.v :          1       0.003037       0.000525       7.622407   49.53    0.00   50.47
+                       rotate_elem_l.uint32.v :          1       0.003200       0.000026    7528.028870   47.00   47.00    6.00
+                       rotate_elem_r.uint32.v :          1       0.003200       0.000026    7528.028870   47.00   47.00    6.00
+                          scaled_add.uint32.v :          1       0.059554       2.243278       0.003566   46.72   44.20    9.08
+                        shift_bits_l.uint32.v :          1       0.002963       0.000506       7.908202   49.17   50.76    0.07
+                        shift_bits_r.uint32.v :          1       0.002963       0.000506       7.908202   49.17   50.76    0.07
+                        shift_elem_l.uint32.v :          1       0.003200       0.000026    7528.028870   47.00   47.00    6.00
+                        shift_elem_r.uint32.v :          1       0.003200       0.000026    7528.028870   47.00   47.00    6.00
+                                 sub.uint32.v :          1       0.004706       0.172178       0.023232   63.92   31.96    4.12
+                          sub_scalar.uint32.v :          1       0.003266       0.122181       0.032738   46.05   46.05    7.90
+                                xnor.uint32.v :          1       0.004640       0.168385       0.023755   64.83   32.41    2.76
+                         xnor_scalar.uint32.v :          1       0.003200       0.118387       0.033787   47.00   47.00    6.00
+                                 xor.uint32.v :          1       0.004706       0.172178       0.023232   63.92   31.96    4.12
+                          xor_scalar.uint32.v :          1       0.003266       0.122181       0.032738   46.05   46.05    7.90
+                              TOTAL --------- :         44       1.144749      41.326665       0.026966   58.16   33.68    8.16
+----------------------------------------
+================================================================
+INFO: PIMeval Functional Tests for INT64
+================================================================
+[PASS] INT64 pimAdd
+[PASS] INT64 pimSub
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=int64
+[PASS] INT64 pimMul
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=int64
+[PASS] INT64 pimDiv
+[PASS] INT64 pimAbs
+[PASS] INT64 pimAnd
+[PASS] INT64 pimOr
+[PASS] INT64 pimXor
+[PASS] INT64 pimXnor
+[PASS] INT64 pimGT
+[PASS] INT64 pimLT
+[PASS] INT64 pimEQ
+[PASS] INT64 pimMin
+[PASS] INT64 pimMax
+[PASS] INT64 pimAddScalar
+[PASS] INT64 pimSubScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=int64
+[PASS] INT64 pimMulScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=int64
+[PASS] INT64 pimDivScalar
+[PASS] INT64 pimAndScalar
+[PASS] INT64 pimOrScalar
+[PASS] INT64 pimXorScalar
+[PASS] INT64 pimXnorScalar
+[PASS] INT64 pimGTScalar
+[PASS] INT64 pimLTScalar
+[PASS] INT64 pimEQScalar
+[PASS] INT64 pimMinScalar
+[PASS] INT64 pimMaxScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=int64
+[PASS] INT64 pimScaledAdd
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=int64
+[PASS] INT64 pimPopCount
+[PASS] INT64 pimRedMin
+[PASS] INT64 pimRedMinRanged
+[PASS] INT64 pimRedMax
+[PASS] INT64 pimRedMaxRanged
+[PASS] INT64 pimRedSum
+[PASS] INT64 pimRedSumRanged
+[PASS] INT64 pimBroadcastInt
+[PASS] INT64 pimBroadcastUInt
+[PASS] INT64 pimRotateElementsRight
+[PASS] INT64 pimRotateElementsLeft
+[PASS] INT64 pimShiftElementsRight
+[PASS] INT64 pimShiftElementsLeft
+[PASS] INT64 pimShiftBitsRight
+[PASS] INT64 pimShiftBitsLeft
+[PASS] INT64 pimCopyObjectToObject
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 2048
+        Number of Rows per Core : 2048
+        Number of Cols per Core : 8192
+                Typical Rank BW : 285.000000 GB/s
+                  Row Read (ns) : 47.000000
+                 Row Write (ns) : 47.000000
+                      tCCD (ns) : 2.000000
+Data Copy Stats:
+                                Host to Device : 96000 bytes
+                                Device to Host : 1219000 bytes
+                              Device to Device : 128000 bytes
+                               TOTAL --------- : 1315000 bytes       0.013009 ms Estimated Runtime       0.001717 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  abs.int64.v :          1       0.006837       0.260867       0.015333   44.68   44.00   11.32
+                                  add.int64.v :          1       0.009410       0.344241       0.011620   63.93   31.97    4.10
+                           add_scalar.int64.v :          1       0.006530       0.244246       0.016377   46.06   46.06    7.87
+                                  and.int64.v :          1       0.009280       0.336769       0.011878   64.83   32.41    2.76
+                           and_scalar.int64.v :          1       0.006400       0.236774       0.016894   47.00   47.00    6.00
+                            broadcast.int64.v :          2       0.006272       0.000830       0.000000    0.00   95.92    4.08
+                             copy_o2o.int64.v :          1       0.006016       0.214704       0.000000   50.00   50.00    0.00
+                                  div.int64.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                           div_scalar.int64.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                   eq.int64.v :          1       0.006451       0.238682       0.016759   93.26    0.73    6.01
+                            eq_scalar.int64.v :          1       0.003571       0.138687       0.028842   84.23    1.32   14.45
+                                   gt.int64.v :          1       0.006577       0.245924       0.016265   91.47    0.71    7.82
+                            gt_scalar.int64.v :          1       0.003697       0.145929       0.027411   81.36    1.27   17.37
+                                   lt.int64.v :          1       0.006577       0.245924       0.016265   91.47    0.71    7.82
+                            lt_scalar.int64.v :          1       0.003697       0.145929       0.027411   81.36    1.27   17.37
+                                  max.int64.v :          1       0.015810       0.581016       0.006884   76.10   19.03    4.87
+                           max_scalar.int64.v :          1       0.010050       0.381026       0.010498   59.86   29.93   10.21
+                                  min.int64.v :          1       0.015810       0.581016       0.006884   76.10   19.03    4.87
+                           min_scalar.int64.v :          1       0.010050       0.381026       0.010498   59.86   29.93   10.21
+                                  mul.int64.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                           mul_scalar.int64.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                   or.int64.v :          1       0.009282       0.336884       0.011874   64.81   32.41    2.78
+                            or_scalar.int64.v :          1       0.006402       0.236889       0.016886   46.99   46.99    6.03
+                             popcount.int64.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                               redmax.int64.v :          1       0.189720       6.972187       0.006884   76.10   19.03    4.87
+                         redmax_range.int64.v :          1       0.189720       6.972187       0.006884   76.10   19.03    4.87
+                               redmin.int64.v :          1       0.189720       6.972187       0.006884   76.10   19.03    4.87
+                         redmin_range.int64.v :          1       0.189720       6.972187       0.006884   76.10   19.03    4.87
+                               redsum.int64.v :          1       0.006073       0.000952       4.203209   49.53    0.00   50.47
+                         redsum_range.int64.v :          1       0.006073       0.000952       4.203209   49.53    0.00   50.47
+                        rotate_elem_l.int64.v :          1       0.006400       0.000052    7528.028870   47.00   47.00    6.00
+                        rotate_elem_r.int64.v :          1       0.006400       0.000052    7528.028870   47.00   47.00    6.00
+                           scaled_add.int64.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                         shift_bits_l.int64.v :          1       0.005971       0.000903       4.430366   49.59   50.38    0.03
+                         shift_bits_r.int64.v :          1       0.005971       0.000903       4.430366   49.59   50.38    0.03
+                         shift_elem_l.int64.v :          1       0.006400       0.000052    7528.028870   47.00   47.00    6.00
+                         shift_elem_r.int64.v :          1       0.006400       0.000052    7528.028870   47.00   47.00    6.00
+                                  sub.int64.v :          1       0.009410       0.344241       0.011620   63.93   31.97    4.10
+                           sub_scalar.int64.v :          1       0.006530       0.244246       0.016377   46.06   46.06    7.87
+                                 xnor.int64.v :          1       0.009280       0.336769       0.011878   64.83   32.41    2.76
+                          xnor_scalar.int64.v :          1       0.006400       0.236774       0.016894   47.00   47.00    6.00
+                                  xor.int64.v :          1       0.009410       0.344241       0.011620   63.93   31.97    4.10
+                           xor_scalar.int64.v :          1       0.006530       0.244246       0.016377   46.06   46.06    7.87
+                              TOTAL --------- :         44 6000001.004847      34.940547       0.053601   51.04   27.88    7.44
+----------------------------------------
+================================================================
+INFO: PIMeval Functional Tests for UINT64
+================================================================
+[PASS] UINT64 pimAdd
+[PASS] UINT64 pimSub
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=uint64
+[PASS] UINT64 pimMul
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=uint64
+[PASS] UINT64 pimDiv
+[PASS] UINT64 pimAbs
+[PASS] UINT64 pimAnd
+[PASS] UINT64 pimOr
+[PASS] UINT64 pimXor
+[PASS] UINT64 pimXnor
+[PASS] UINT64 pimGT
+[PASS] UINT64 pimLT
+[PASS] UINT64 pimEQ
+[PASS] UINT64 pimMin
+[PASS] UINT64 pimMax
+[PASS] UINT64 pimAddScalar
+[PASS] UINT64 pimSubScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=uint64
+[PASS] UINT64 pimMulScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=uint64
+[PASS] UINT64 pimDivScalar
+[PASS] UINT64 pimAndScalar
+[PASS] UINT64 pimOrScalar
+[PASS] UINT64 pimXorScalar
+[PASS] UINT64 pimXnorScalar
+[PASS] UINT64 pimGTScalar
+[PASS] UINT64 pimLTScalar
+[PASS] UINT64 pimEQScalar
+[PASS] UINT64 pimMinScalar
+[PASS] UINT64 pimMaxScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=uint64
+[PASS] UINT64 pimScaledAdd
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=uint64
+[PASS] UINT64 pimPopCount
+[PASS] UINT64 pimRedMin
+[PASS] UINT64 pimRedMinRanged
+[PASS] UINT64 pimRedMax
+[PASS] UINT64 pimRedMaxRanged
+[PASS] UINT64 pimRedSum
+[PASS] UINT64 pimRedSumRanged
+[PASS] UINT64 pimBroadcastInt
+[PASS] UINT64 pimBroadcastUInt
+[PASS] UINT64 pimRotateElementsRight
+[PASS] UINT64 pimRotateElementsLeft
+[PASS] UINT64 pimShiftElementsRight
+[PASS] UINT64 pimShiftElementsLeft
+[PASS] UINT64 pimShiftBitsRight
+[PASS] UINT64 pimShiftBitsLeft
+[PASS] UINT64 pimCopyObjectToObject
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 2048
+        Number of Rows per Core : 2048
+        Number of Cols per Core : 8192
+                Typical Rank BW : 285.000000 GB/s
+                  Row Read (ns) : 47.000000
+                 Row Write (ns) : 47.000000
+                      tCCD (ns) : 2.000000
+Data Copy Stats:
+                                Host to Device : 96000 bytes
+                                Device to Host : 1219000 bytes
+                              Device to Device : 128000 bytes
+                               TOTAL --------- : 1315000 bytes       0.017725 ms Estimated Runtime       0.002340 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                 abs.uint64.v :          1       0.006016       0.214704       0.018630   50.00   50.00    0.00
+                                 add.uint64.v :          1       0.009410       0.344241       0.011620   63.93   31.97    4.10
+                          add_scalar.uint64.v :          1       0.006530       0.244246       0.016377   46.06   46.06    7.87
+                                 and.uint64.v :          1       0.009280       0.336769       0.011878   64.83   32.41    2.76
+                          and_scalar.uint64.v :          1       0.006400       0.236774       0.016894   47.00   47.00    6.00
+                           broadcast.uint64.v :          2       0.006272       0.000830       0.000000    0.00   95.92    4.08
+                            copy_o2o.uint64.v :          1       0.006016       0.214704       0.000000   50.00   50.00    0.00
+                                 div.uint64.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                          div_scalar.uint64.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                  eq.uint64.v :          1       0.006451       0.238682       0.016759   93.26    0.73    6.01
+                           eq_scalar.uint64.v :          1       0.003571       0.138687       0.028842   84.23    1.32   14.45
+                                  gt.uint64.v :          1       0.006581       0.246154       0.016250   91.41    0.71    7.87
+                           gt_scalar.uint64.v :          1       0.003701       0.146159       0.027368   81.28    1.27   17.45
+                                  lt.uint64.v :          1       0.006581       0.246154       0.016250   91.41    0.71    7.87
+                           lt_scalar.uint64.v :          1       0.003701       0.146159       0.027368   81.28    1.27   17.45
+                                 max.uint64.v :          1       0.015814       0.581246       0.006882   76.08   19.02    4.89
+                          max_scalar.uint64.v :          1       0.010054       0.381256       0.010492   59.84   29.92   10.24
+                                 min.uint64.v :          1       0.015814       0.581246       0.006882   76.08   19.02    4.89
+                          min_scalar.uint64.v :          1       0.010054       0.381256       0.010492   59.84   29.92   10.24
+                                 mul.uint64.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                          mul_scalar.uint64.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                  or.uint64.v :          1       0.009282       0.336884       0.011874   64.81   32.41    2.78
+                           or_scalar.uint64.v :          1       0.006402       0.236889       0.016886   46.99   46.99    6.03
+                            popcount.uint64.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                              redmax.uint64.v :          1       0.189768       6.974946       0.006882   76.08   19.02    4.89
+                        redmax_range.uint64.v :          1       0.189768       6.974946       0.006882   76.08   19.02    4.89
+                              redmin.uint64.v :          1       0.189768       6.974946       0.006882   76.08   19.02    4.89
+                        redmin_range.uint64.v :          1       0.189768       6.974946       0.006882   76.08   19.02    4.89
+                              redsum.uint64.v :          1       0.006073       0.000952       4.203209   49.53    0.00   50.47
+                        redsum_range.uint64.v :          1       0.006073       0.000952       4.203209   49.53    0.00   50.47
+                       rotate_elem_l.uint64.v :          1       0.006400       0.000052    7528.028870   47.00   47.00    6.00
+                       rotate_elem_r.uint64.v :          1       0.006400       0.000052    7528.028870   47.00   47.00    6.00
+                          scaled_add.uint64.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                        shift_bits_l.uint64.v :          1       0.005971       0.000903       4.430366   49.59   50.38    0.03
+                        shift_bits_r.uint64.v :          1       0.005971       0.000903       4.430366   49.59   50.38    0.03
+                        shift_elem_l.uint64.v :          1       0.006400       0.000052    7528.028870   47.00   47.00    6.00
+                        shift_elem_r.uint64.v :          1       0.006400       0.000052    7528.028870   47.00   47.00    6.00
+                                 sub.uint64.v :          1       0.009410       0.344241       0.011620   63.93   31.97    4.10
+                          sub_scalar.uint64.v :          1       0.006530       0.244246       0.016377   46.06   46.06    7.87
+                                xnor.uint64.v :          1       0.009280       0.336769       0.011878   64.83   32.41    2.76
+                         xnor_scalar.uint64.v :          1       0.006400       0.236774       0.016894   47.00   47.00    6.00
+                                 xor.uint64.v :          1       0.009410       0.344241       0.011620   63.93   31.97    4.10
+                          xor_scalar.uint64.v :          1       0.006530       0.244246       0.016377   46.06   46.06    7.87
+                              TOTAL --------- :         44 6000001.004250      34.907258       0.053653   51.15   28.02    7.19
+----------------------------------------
+================================================================
+INFO: PIMeval Functional Tests for FP32
+================================================================
+[PASS] FP32 pimAdd
+[PASS] FP32 pimSub
+[PASS] FP32 pimMul
+[PASS] FP32 pimDiv
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=abs dataType=fp32
+[PASS] FP32 pimAbs
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt dataType=fp32
+[PASS] FP32 pimGT
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt dataType=fp32
+[PASS] FP32 pimLT
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq dataType=fp32
+[PASS] FP32 pimEQ
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min dataType=fp32
+[PASS] FP32 pimMin
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max dataType=fp32
+[PASS] FP32 pimMax
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add_scalar dataType=fp32
+[PASS] FP32 pimAddScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub_scalar dataType=fp32
+[PASS] FP32 pimSubScalar
+[PASS] FP32 pimMulScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=fp32
+[PASS] FP32 pimDivScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt_scalar dataType=fp32
+[PASS] FP32 pimGTScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt_scalar dataType=fp32
+[PASS] FP32 pimLTScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq_scalar dataType=fp32
+[PASS] FP32 pimEQScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min_scalar dataType=fp32
+[PASS] FP32 pimMinScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max_scalar dataType=fp32
+[PASS] FP32 pimMaxScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=fp32
+[PASS] FP32 pimScaledAdd
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+[PASS] FP32 pimBroadcastFP32
+[PASS] FP32 pimRotateElementsRight
+[PASS] FP32 pimRotateElementsLeft
+[PASS] FP32 pimShiftElementsRight
+[PASS] FP32 pimShiftElementsLeft
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+[PASS] FP32 pimRedMin
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+[PASS] FP32 pimRedMinRanged
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+[PASS] FP32 pimRedMax
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+[PASS] FP32 pimRedMaxRanged
+[PASS] FP32 pimCopyObjectToObject
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 2048
+        Number of Rows per Core : 2048
+        Number of Cols per Core : 8192
+                Typical Rank BW : 285.000000 GB/s
+                  Row Read (ns) : 47.000000
+                 Row Write (ns) : 47.000000
+                      tCCD (ns) : 2.000000
+Data Copy Stats:
+                                Host to Device : 48000 bytes
+                                Device to Host : 419000 bytes
+                              Device to Device : 64000 bytes
+                               TOTAL --------- : 467000 bytes       0.019460 ms Estimated Runtime       0.002569 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                   abs.fp32.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                   add.fp32.v :          1       0.117741       4.290226       0.000932   63.75   32.81    3.44
+                            add_scalar.fp32.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                             broadcast.fp32.v :          1       0.001568       0.000208       0.000000    0.00   95.92    4.08
+                              copy_o2o.fp32.v :          1       0.003008       0.107352       0.000000   50.00   50.00    0.00
+                                   div.fp32.v :          1       0.246975       9.033152       0.000443   62.65   33.28    4.07
+                            div_scalar.fp32.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                    eq.fp32.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                             eq_scalar.fp32.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                    gt.fp32.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                             gt_scalar.fp32.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                    lt.fp32.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                             lt_scalar.fp32.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                   max.fp32.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                            max_scalar.fp32.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                   min.fp32.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                            min_scalar.fp32.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                   mul.fp32.v :          1       0.168162       6.161152       0.000649   62.10   33.54    4.36
+                            mul_scalar.fp32.v :          1       0.168162       6.161152       0.000649   62.10   33.54    4.36
+                                redmax.fp32.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                          redmax_range.fp32.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                                redmin.fp32.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                          redmin_range.fp32.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                                redsum.fp32.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                          redsum_range.fp32.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                         rotate_elem_l.fp32.v :          1       0.003200       0.000026    7528.028870   47.00   47.00    6.00
+                         rotate_elem_r.fp32.v :          1       0.003200       0.000026    7528.028870   47.00   47.00    6.00
+                            scaled_add.fp32.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                          shift_elem_l.fp32.v :          1       0.003200       0.000026    7528.028870   47.00   47.00    6.00
+                          shift_elem_r.fp32.v :          1       0.003200       0.000026    7528.028870   47.00   47.00    6.00
+                                   sub.fp32.v :          1       0.117741       4.290226       0.000932   63.75   32.81    3.44
+                            sub_scalar.fp32.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                              TOTAL --------- :         32 6015000000.236155 6000000029.443569       0.000000   17.26   15.62    1.49
+----------------------------------------
+================================================================
+INFO: PIMeval Functional Tests for FP16
+================================================================
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add dataType=fp16
+[PASS] FP16 pimAdd
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub dataType=fp16
+[PASS] FP16 pimSub
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=fp16
+[PASS] FP16 pimMul
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=fp16
+[PASS] FP16 pimDiv
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=abs dataType=fp16
+[PASS] FP16 pimAbs
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt dataType=fp16
+[PASS] FP16 pimGT
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt dataType=fp16
+[PASS] FP16 pimLT
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq dataType=fp16
+[PASS] FP16 pimEQ
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min dataType=fp16
+[PASS] FP16 pimMin
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max dataType=fp16
+[PASS] FP16 pimMax
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add_scalar dataType=fp16
+[PASS] FP16 pimAddScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub_scalar dataType=fp16
+[PASS] FP16 pimSubScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=fp16
+[PASS] FP16 pimMulScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=fp16
+[PASS] FP16 pimDivScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt_scalar dataType=fp16
+[PASS] FP16 pimGTScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt_scalar dataType=fp16
+[PASS] FP16 pimLTScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq_scalar dataType=fp16
+[PASS] FP16 pimEQScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min_scalar dataType=fp16
+[PASS] FP16 pimMinScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max_scalar dataType=fp16
+[PASS] FP16 pimMaxScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=fp16
+[PASS] FP16 pimScaledAdd
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+[PASS] FP16 pimBroadcastFP32
+[PASS] FP16 pimRotateElementsRight
+[PASS] FP16 pimRotateElementsLeft
+[PASS] FP16 pimShiftElementsRight
+[PASS] FP16 pimShiftElementsLeft
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+[PASS] FP16 pimRedMin
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+[PASS] FP16 pimRedMinRanged
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+[PASS] FP16 pimRedMax
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+[PASS] FP16 pimRedMaxRanged
+[PASS] FP16 pimCopyObjectToObject
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 2048
+        Number of Rows per Core : 2048
+        Number of Cols per Core : 8192
+                Typical Rank BW : 285.000000 GB/s
+                  Row Read (ns) : 47.000000
+                 Row Write (ns) : 47.000000
+                      tCCD (ns) : 2.000000
+Data Copy Stats:
+                                Host to Device : 24000 bytes
+                                Device to Host : 211000 bytes
+                              Device to Device : 32000 bytes
+                               TOTAL --------- : 235000 bytes       0.020332 ms Estimated Runtime       0.002684 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                   abs.fp16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                   add.fp16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                            add_scalar.fp16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                             broadcast.fp16.v :          1       0.000784       0.000104       0.000000    0.00   95.92    4.08
+                              copy_o2o.fp16.v :          1       0.001504       0.053676       0.000000   50.00   50.00    0.00
+                                   div.fp16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                            div_scalar.fp16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                    eq.fp16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                             eq_scalar.fp16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                    gt.fp16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                             gt_scalar.fp16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                    lt.fp16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                             lt_scalar.fp16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                   max.fp16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                            max_scalar.fp16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                   min.fp16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                            min_scalar.fp16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                   mul.fp16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                            mul_scalar.fp16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                redmax.fp16.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                          redmax_range.fp16.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                                redmin.fp16.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                          redmin_range.fp16.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                                redsum.fp16.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                          redsum_range.fp16.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                         rotate_elem_l.fp16.v :          1       0.001600       0.000013    7528.028870   47.00   47.00    6.00
+                         rotate_elem_r.fp16.v :          1       0.001600       0.000013    7528.028870   47.00   47.00    6.00
+                            scaled_add.fp16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                          shift_elem_l.fp16.v :          1       0.001600       0.000013    7528.028870   47.00   47.00    6.00
+                          shift_elem_r.fp16.v :          1       0.001600       0.000013    7528.028870   47.00   47.00    6.00
+                                   sub.fp16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                            sub_scalar.fp16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                              TOTAL --------- :         32 6019999999.408689 5999999999.453834       0.000000    7.44   10.43    0.88
+----------------------------------------
+================================================================
+INFO: PIMeval Functional Tests for BF16
+================================================================
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add dataType=bf16
+[PASS] BF16 pimAdd
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub dataType=bf16
+[PASS] BF16 pimSub
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=bf16
+[PASS] BF16 pimMul
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=bf16
+[PASS] BF16 pimDiv
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=abs dataType=bf16
+[PASS] BF16 pimAbs
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt dataType=bf16
+[PASS] BF16 pimGT
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt dataType=bf16
+[PASS] BF16 pimLT
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq dataType=bf16
+[PASS] BF16 pimEQ
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min dataType=bf16
+[PASS] BF16 pimMin
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max dataType=bf16
+[PASS] BF16 pimMax
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add_scalar dataType=bf16
+[PASS] BF16 pimAddScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub_scalar dataType=bf16
+[PASS] BF16 pimSubScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=bf16
+[PASS] BF16 pimMulScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=bf16
+[PASS] BF16 pimDivScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt_scalar dataType=bf16
+[PASS] BF16 pimGTScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt_scalar dataType=bf16
+[PASS] BF16 pimLTScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq_scalar dataType=bf16
+[PASS] BF16 pimEQScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min_scalar dataType=bf16
+[PASS] BF16 pimMinScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max_scalar dataType=bf16
+[PASS] BF16 pimMaxScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=bf16
+[PASS] BF16 pimScaledAdd
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+[PASS] BF16 pimBroadcastFP32
+[PASS] BF16 pimRotateElementsRight
+[PASS] BF16 pimRotateElementsLeft
+[PASS] BF16 pimShiftElementsRight
+[PASS] BF16 pimShiftElementsLeft
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+[PASS] BF16 pimRedMin
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+[PASS] BF16 pimRedMinRanged
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+[PASS] BF16 pimRedMax
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+[PASS] BF16 pimRedMaxRanged
+[PASS] BF16 pimCopyObjectToObject
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 2048
+        Number of Rows per Core : 2048
+        Number of Cols per Core : 8192
+                Typical Rank BW : 285.000000 GB/s
+                  Row Read (ns) : 47.000000
+                 Row Write (ns) : 47.000000
+                      tCCD (ns) : 2.000000
+Data Copy Stats:
+                                Host to Device : 24000 bytes
+                                Device to Host : 211000 bytes
+                              Device to Device : 32000 bytes
+                               TOTAL --------- : 235000 bytes       0.021205 ms Estimated Runtime       0.002799 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                   abs.bf16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                   add.bf16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                            add_scalar.bf16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                             broadcast.bf16.v :          1       0.000784       0.000104       0.000000    0.00   95.92    4.08
+                              copy_o2o.bf16.v :          1       0.001504       0.053676       0.000000   50.00   50.00    0.00
+                                   div.bf16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                            div_scalar.bf16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                    eq.bf16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                             eq_scalar.bf16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                    gt.bf16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                             gt_scalar.bf16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                    lt.bf16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                             lt_scalar.bf16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                   max.bf16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                            max_scalar.bf16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                   min.bf16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                            min_scalar.bf16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                   mul.bf16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                            mul_scalar.bf16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                redmax.bf16.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                          redmax_range.bf16.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                                redmin.bf16.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                          redmin_range.bf16.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                                redsum.bf16.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                          redsum_range.bf16.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                         rotate_elem_l.bf16.v :          1       0.001600       0.000013    7528.028870   47.00   47.00    6.00
+                         rotate_elem_r.bf16.v :          1       0.001600       0.000013    7528.028870   47.00   47.00    6.00
+                            scaled_add.bf16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                          shift_elem_l.bf16.v :          1       0.001600       0.000013    7528.028870   47.00   47.00    6.00
+                          shift_elem_r.bf16.v :          1       0.001600       0.000013    7528.028870   47.00   47.00    6.00
+                                   sub.bf16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                            sub_scalar.bf16.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                              TOTAL --------- :         32 6019999999.408689 5999999999.453834       0.000000    7.44   10.43    0.88
+----------------------------------------
+================================================================
+INFO: PIMeval Functional Tests for FP8
+================================================================
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add dataType=fp8
+[PASS] FP8 pimAdd
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub dataType=fp8
+[PASS] FP8 pimSub
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=fp8
+[PASS] FP8 pimMul
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=fp8
+[PASS] FP8 pimDiv
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=abs dataType=fp8
+[PASS] FP8 pimAbs
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt dataType=fp8
+[PASS] FP8 pimGT
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt dataType=fp8
+[PASS] FP8 pimLT
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq dataType=fp8
+[PASS] FP8 pimEQ
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min dataType=fp8
+[PASS] FP8 pimMin
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max dataType=fp8
+[PASS] FP8 pimMax
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add_scalar dataType=fp8
+[PASS] FP8 pimAddScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub_scalar dataType=fp8
+[PASS] FP8 pimSubScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=fp8
+[PASS] FP8 pimMulScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=fp8
+[PASS] FP8 pimDivScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt_scalar dataType=fp8
+[PASS] FP8 pimGTScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt_scalar dataType=fp8
+[PASS] FP8 pimLTScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq_scalar dataType=fp8
+[PASS] FP8 pimEQScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min_scalar dataType=fp8
+[PASS] FP8 pimMinScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max_scalar dataType=fp8
+[PASS] FP8 pimMaxScalar
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=fp8
+[PASS] FP8 pimScaledAdd
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+[PASS] FP8 pimBroadcastFP32
+[PASS] FP8 pimRotateElementsRight
+[PASS] FP8 pimRotateElementsLeft
+[PASS] FP8 pimShiftElementsRight
+[PASS] FP8 pimShiftElementsLeft
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+[PASS] FP8 pimRedMin
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+[PASS] FP8 pimRedMinRanged
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+[PASS] FP8 pimRedMax
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+[PASS] FP8 pimRedMaxRanged
+[PASS] FP8 pimCopyObjectToObject
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 2048
+        Number of Rows per Core : 2048
+        Number of Cols per Core : 8192
+                Typical Rank BW : 285.000000 GB/s
+                  Row Read (ns) : 47.000000
+                 Row Write (ns) : 47.000000
+                      tCCD (ns) : 2.000000
+Data Copy Stats:
+                                Host to Device : 12000 bytes
+                                Device to Host : 107000 bytes
+                              Device to Device : 16000 bytes
+                               TOTAL --------- : 119000 bytes       0.021646 ms Estimated Runtime       0.002857 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                    abs.fp8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                    add.fp8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                             add_scalar.fp8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                              broadcast.fp8.v :          1       0.000392       0.000053       0.000000    0.00   95.92    4.08
+                               copy_o2o.fp8.v :          1       0.000752       0.026838       0.000000   50.00   50.00    0.00
+                                    div.fp8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                             div_scalar.fp8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                     eq.fp8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                              eq_scalar.fp8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                     gt.fp8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                              gt_scalar.fp8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                     lt.fp8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                              lt_scalar.fp8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                    max.fp8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                             max_scalar.fp8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                    min.fp8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                             min_scalar.fp8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                    mul.fp8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                             mul_scalar.fp8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                                 redmax.fp8.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                           redmax_range.fp8.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                                 redmin.fp8.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                           redmin_range.fp8.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                                 redsum.fp8.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                           redsum_range.fp8.v :          1 999999999.900000 999999999.900000       0.000000    0.00    0.00    0.00
+                          rotate_elem_l.fp8.v :          1       0.000800       0.000007    7528.028870   47.00   47.00    6.00
+                          rotate_elem_r.fp8.v :          1       0.000800       0.000007    7528.028870   47.00   47.00    6.00
+                             scaled_add.fp8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                           shift_elem_l.fp8.v :          1       0.000800       0.000007    7528.028870   47.00   47.00    6.00
+                           shift_elem_r.fp8.v :          1       0.000800       0.000007    7528.028870   47.00   47.00    6.00
+                                    sub.fp8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                             sub_scalar.fp8.v :          1 1000000.000000       0.000000       0.000000    0.00    0.00    0.00
+                              TOTAL --------- :         32 6019999999.404345 5999999999.426917       0.000000    7.44   10.43    0.88
+----------------------------------------
+Result: COMPLETED

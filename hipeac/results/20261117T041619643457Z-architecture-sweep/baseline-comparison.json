@@ -1,0 +1,62 @@
+[
+  {
+    "memory": "ddr4",
+    "workload": "axpy",
+    "all_modeled_fields_match": true
+  },
+  {
+    "memory": "ddr4",
+    "workload": "gemv",
+    "all_modeled_fields_match": true
+  },
+  {
+    "memory": "ddr4",
+    "workload": "gemm",
+    "all_modeled_fields_match": true
+  },
+  {
+    "memory": "lpddr4",
+    "workload": "axpy",
+    "all_modeled_fields_match": true
+  },
+  {
+    "memory": "lpddr4",
+    "workload": "gemv",
+    "all_modeled_fields_match": true
+  },
+  {
+    "memory": "lpddr4",
+    "workload": "gemm",
+    "all_modeled_fields_match": true
+  },
+  {
+    "memory": "gddr5",
+    "workload": "axpy",
+    "all_modeled_fields_match": true
+  },
+  {
+    "memory": "gddr5",
+    "workload": "gemv",
+    "all_modeled_fields_match": true
+  },
+  {
+    "memory": "gddr5",
+    "workload": "gemm",
+    "all_modeled_fields_match": true
+  },
+  {
+    "memory": "hbm2",
+    "workload": "axpy",
+    "all_modeled_fields_match": true
+  },
+  {
+    "memory": "hbm2",
+    "workload": "gemv",
+    "all_modeled_fields_match": true
+  },
+  {
+    "memory": "hbm2",
+    "workload": "gemm",
+    "all_modeled_fields_match": true
+  }
+]

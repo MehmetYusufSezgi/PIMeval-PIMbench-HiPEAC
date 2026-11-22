@@ -1,0 +1,5 @@
+phase,architecture,exit_code
+encrypt,PIM_DEVICE_BANK_LEVEL,0
+encrypt,PIM_DEVICE_FULCRUM,0
+decrypt,PIM_DEVICE_BANK_LEVEL,0
+decrypt,PIM_DEVICE_FULCRUM,0

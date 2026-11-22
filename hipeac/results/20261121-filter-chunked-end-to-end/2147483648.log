@@ -1,0 +1,59 @@
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: .hipeac-paper-scale/configs/taco/DDR4_8Gb_x16_3200.ini
+PIM-Config: Memory Protocol: DDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BANK_LEVEL
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 12
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate all subarrays within a bank as a single core
+PIM-Info: Created performance energy model for bank-level PIM
+PIM-Info: Created PIM device with 1280 cores of 65536 rows and 8192 columns.
+PIM-Info: Created thread pool with 11 threads.
+PIM bitmap filled through: 134217728
+PIM bitmap filled through: 268435456
+PIM bitmap filled through: 402653184
+PIM bitmap filled through: 536870912
+PIM bitmap filled through: 671088640
+PIM bitmap filled through: 805306368
+PIM bitmap filled through: 939524096
+PIM bitmap filled through: 1073741824
+PIM bitmap filled through: 1207959552
+PIM bitmap filled through: 1342177280
+PIM bitmap filled through: 1476395008
+PIM bitmap filled through: 1610612736
+PIM bitmap filled through: 1744830464
+PIM bitmap filled through: 1879048192
+PIM bitmap filled through: 2013265920
+PIM bitmap filled through: 2147483648
+Pairs: 2147483648
+Selected: 21474471 (expected 21474471)
+Gather checksum: 96644760 (expected 96644760)
+PIM simulator wall ms: 57637.971
+Cache preparation ms: 18986.891
+Bitmap preparation ms: 682.364
+Host gather ms: 2398.145
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BANK_LEVEL
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 1280
+        Number of Rows per Core : 65536
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 46.620000
+                 Row Write (ns) : 46.620000
+                      tCCD (ns) : 2.520000
+Data Copy Stats:
+                                Host to Device : 17179869184 bytes
+                                Device to Host : 268435456 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 17448304640 bytes      63.476562 ms Estimated Runtime     170.625512 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                           lt_scalar.uint64.h :         16       9.183948    1248.974077       1.719398    3.97   50.00   46.04
+                              TOTAL --------- :         16       9.183948    1248.974077       1.719398    3.97   50.00   46.04
+----------------------------------------

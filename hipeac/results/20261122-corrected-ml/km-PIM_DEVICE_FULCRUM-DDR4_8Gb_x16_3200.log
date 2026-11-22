@@ -1,0 +1,126 @@
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: .hipeac-paper-scale/configs/taco/DDR4_8Gb_x16_3200.ini
+PIM-Config: Memory Protocol: DDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_FULCRUM
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for Fulcrum
+PIM-Info: Created PIM device with 10240 cores of 8192 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+PIM-Warning: Perf energy model not available for PIM command cond_select_scalar
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_FULCRUM
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 10240
+        Number of Rows per Core : 8192
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 46.620000
+                 Row Write (ns) : 46.620000
+                      tCCD (ns) : 2.520000
+Data Copy Stats:
+                                Host to Device : 184549376 bytes
+                                Device to Host : 167772160 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 352321536 bytes       1.281738 ms Estimated Runtime       3.445323 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  abs.int32.h :         80       0.017347       5.404825      15.520590   21.50   21.50   57.00
+                                  add.int32.h :         40       0.010538       4.043878      10.371984   35.39   17.70   46.91
+                            broadcast.int32.h :         80       0.013618       2.721895       0.000000    0.00   27.39   72.61
+                   cond_select_scalar.int32.h :         80       0.000000       0.000000       0.000000    0.00    0.00    0.00
+                                   eq.int32.h :         40       0.010538       4.043878      10.371984   35.39   17.70   46.91
+                                  min.int32.h :         38       0.010011       3.841684      10.371984   35.39   17.70   46.91
+                                redsum.bool.h :         40       0.073254      17.561379       2.388368    2.55    0.00   97.45
+                               redsum.int32.h :         80       0.156087      35.160505       2.385804    2.39    0.00   97.61
+                                  sub.int32.h :         80       0.021077       8.087756      10.371984   35.39   17.70   46.91
+                              TOTAL --------- :        558       0.312471      80.865801       5.160813   16.17   13.29   56.21
+----------------------------------------
+Points: 1048576, clusters: 20
+Reference verified

@@ -1,0 +1,37 @@
+--- stock/pimResMgr.h
++++ analysis-storage/pimResMgr.h
+@@ -79,6 +79,7 @@
+ //! Assumption: Caller gurantees correct range and indices
+ class pimDataHolder
+ {
++  static bool allocateStorage();
+ public:
+   pimDataHolder(PimDataType dataType, uint64_t numElements)
+     : m_dataType(dataType),
+@@ -88,7 +89,9 @@
+     // Note: Each data element is stored as m_bytesPerElement bytes in this data holder.
+     // This aligns with the number of bytes per element in the host void* ptr for memcpy.
+     m_bytesPerElement = (numBitsOfDataType + 7) / 8;  // round up, e.g. 1 byte per bool
+-    m_data.resize(m_numElements * m_bytesPerElement);
++    if (allocateStorage()) {
++      m_data.resize(m_numElements * m_bytesPerElement);
++    }
+   }
+   ~pimDataHolder() {}
+ 
+--- stock/pimResMgr.cpp
++++ analysis-storage/pimResMgr.cpp
+@@ -5,6 +5,13 @@
+ // See the LICENSE file in the root of this repository for more details.
+ 
+ #include "pimResMgr.h"       // for pimResMgr
++#include "pimSim.h"
++
++bool pimDataHolder::allocateStorage()
++{
++  const pimSim* sim = pimSim::get();
++  return !sim->isAnalysisMode() || sim->getDeviceType() != PIM_FUNCTIONAL;
++}
+ #include "pimDevice.h"       // for pimDevice
+ #include <cstdio>            // for printf
+ #include <algorithm>         // for sort, prev

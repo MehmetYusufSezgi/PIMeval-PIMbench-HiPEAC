@@ -1,0 +1,2 @@
+architecture,profile,exit_code,model_completion,wall_time,peak_rss_kib,bytes_transferred,modeled_copy_ms,command_count,modeled_command_ms,modeled_command_mj,reported_host_ms,reported_host_prefix_ms
+PIM_DEVICE_BITSIMD_V_AP,taco/DDR4_8Gb_x16_3200.ini,0,pass,3:34.01,302296,2147483680,7.812500,4124,52.906584,29035.945687,,

@@ -1,0 +1,44 @@
+PIM test: Radix Sort
+PIM-Warning: Running analysis only mode. Ignoring computation for fast performance and energy analysis.
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: .hipeac-paper-scale/configs/taco/HBM2_8Gb_x128.ini
+PIM-Config: Memory Protocol: HBM
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BITSIMD_V_AP
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for bit-serial PIM
+PIM-Info: Created PIM device with 10240 cores of 8192 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+Host bucket counts supply data for verification in modeling-only mode.
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 10240
+        Number of Rows per Core : 8192
+        Number of Cols per Core : 8192
+                Typical Rank BW : 285.000000 GB/s
+                  Row Read (ns) : 47.000000
+                 Row Write (ns) : 47.000000
+                      tCCD (ns) : 2.000000
+Data Copy Stats:
+                                Host to Device : 2147557376 bytes
+                                Device to Host : 65536 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 2147622912 bytes       0.701800 ms Estimated Runtime       0.926380 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  add.int64.v :         32       0.301120      51.962423       0.000158   63.93   31.97    4.10
+                            eq_scalar.int32.v :       1024       3.708928     882.290537     155.775164   83.05    2.60   14.36
+                          redsum_range.bool.v :       1024       4.854512    1049.301648     130.981357    1.98    0.00   98.02
+                              TOTAL --------- :       2080       8.864560    1983.554608     138.578446   42.84    1.77   55.39
+----------------------------------------
+All correct!
+Host elapsed time: 7544.117 ms.
+Host elapsed time for Prefix Sum: 0.005 ms.

@@ -1,0 +1,1 @@
+make -C PIMbench/filter-by-key/PIM -B -j2

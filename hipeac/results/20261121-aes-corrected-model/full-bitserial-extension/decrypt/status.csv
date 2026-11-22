@@ -1,0 +1,5 @@
+architecture,profile,exit_code,model_completion
+PIM_DEVICE_BITSIMD_V_AP,.hipeac-paper-scale/configs/taco/DDR4_8Gb_x16_3200.ini,0,pass
+PIM_DEVICE_BITSIMD_V_AP,.hipeac-paper-scale/configs/lpddr/LPDDR4_8Gb_x16_2400.ini,0,pass
+PIM_DEVICE_BITSIMD_V_AP,.hipeac-paper-scale/configs/gddr/GDDR5_8Gb_x32.ini,0,pass
+PIM_DEVICE_BITSIMD_V_AP,.hipeac-paper-scale/configs/taco/HBM2_8Gb_x128.ini,0,pass

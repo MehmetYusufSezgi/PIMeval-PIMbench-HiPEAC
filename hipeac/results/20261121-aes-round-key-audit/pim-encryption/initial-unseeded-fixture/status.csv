@@ -1,0 +1,4 @@
+architecture,ciphertext_matches_openssl
+PIM_DEVICE_BANK_LEVEL,fail
+PIM_DEVICE_FULCRUM,fail
+PIM_DEVICE_BITSIMD_V_AP,fail

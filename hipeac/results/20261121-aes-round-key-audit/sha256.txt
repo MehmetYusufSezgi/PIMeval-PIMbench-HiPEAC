@@ -1,0 +1,6 @@
+dfa38609140e5daac508fbfc449371a8ff1f14a81990363fc3a103b1ee30740a  hipeac/results/20261121-aes-round-key-audit/check.cpp
+af7c1fb1f1da705a96d290c72cafb1ea3245f7f3e50a85ca3ae7cbe72bc29152  hipeac/results/20261121-aes-round-key-audit/run.sh
+c52c2d7779c6d37182de649905ec74ab69cca0ea3c504f02cbdfa635c0a1cfba  hipeac/results/20261121-aes-round-key-audit/round_key_test.patch
+942cb864ffb91b644354fe6ac79b7c28821d645fbce34fcdd6d8d4099df6ae39  hipeac/results/20261121-aes-round-key-audit/stock.txt
+754db349948f54cb52c063398f64ecc73d7b5b0cb9c9df2b9723bacceb717915  hipeac/results/20261121-aes-round-key-audit/odd-round-key.txt
+754db349948f54cb52c063398f64ecc73d7b5b0cb9c9df2b9723bacceb717915  hipeac/results/20261121-aes-round-key-audit/openssl.txt

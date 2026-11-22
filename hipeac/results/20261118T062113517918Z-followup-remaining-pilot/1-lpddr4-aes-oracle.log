@@ -1,0 +1,78 @@
+CPU_AES_DIFFERS_FROM_OPENSSL
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: /home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/configs/lpddr/LPDDR4_8Gb_x16_2400.ini
+PIM-Config: Memory Protocol: LPDDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BITSIMD_V_AP
+PIM-Config: #ranks = 1, #banksPerRank = 128, #subarraysPerBank = 32, #rowsPerSubarray = 1024, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for bit-serial PIM
+PIM-Info: Created PIM device with 2048 cores of 2048 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+PIM_AES_MATCHES_UPSTREAM_CPU
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 2048
+        Number of Rows per Core : 2048
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 39.010000
+                 Row Write (ns) : 39.010000
+                      tCCD (ns) : 3.320000
+Data Copy Stats:
+                                Host to Device : 64 bytes
+                                Device to Host : 64 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 128 bytes       0.000005 ms Estimated Runtime       0.000001 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                             aes_sbox.uint8.v :        224      42.559691    3649.215041       0.000000   50.30   43.36    6.33
+                           and_scalar.uint8.v :        208       0.146399      11.886666       0.000070   44.34   44.34   11.32
+                    bit_slice_extract.uint8.v :        208       0.016228       1.485247       0.000560   50.00   50.00    0.00
+                            broadcast.uint8.v :        288       0.097528       0.022503       0.000000    0.00   92.16    7.84
+                       cond_broadcast.uint8.v :        208       0.149679      12.627922       0.000066   48.79   43.37    7.84
+                             copy_o2o.uint8.v :       1344       0.838871      76.775848       0.000000   50.00   50.00    0.00
+                         shift_bits_l.uint8.v :        208       0.122402       0.027653       0.030087   46.40   53.03    0.56
+                         shift_bits_r.uint8.v :        208       0.122402       0.027653       0.030087   46.40   53.03    0.56
+                                  xor.uint8.v :       1228       1.251627     105.252880       0.000047   61.24   30.62    8.14
+                              TOTAL --------- :       4124      45.304826    3857.321414       0.000003   49.16   46.50    4.34
+----------------------------------------
+AES_ENCRYPT_MISMATCH
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 2048
+        Number of Rows per Core : 2048
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 39.010000
+                 Row Write (ns) : 39.010000
+                      tCCD (ns) : 3.320000
+Data Copy Stats:
+                                Host to Device : 0 bytes
+                                Device to Host : 64 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 64 bytes       0.000007 ms Estimated Runtime       0.000002 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                     aes_inverse_sbox.uint8.v :        224      42.059194    3604.425973       0.000000   50.28   43.34    6.38
+                           and_scalar.uint8.v :        468       0.329397      26.744998       0.000070   44.34   44.34   11.32
+                    bit_slice_extract.uint8.v :        468       0.036513       3.341806       0.000560   50.00   50.00    0.00
+                            broadcast.uint8.v :        288       0.097528       0.022503       0.000000    0.00   92.16    7.84
+                       cond_broadcast.uint8.v :        468       0.336777      28.412824       0.000066   48.79   43.37    7.84
+                             copy_o2o.uint8.v :       1656       1.033609      94.598813       0.000000   50.00   50.00    0.00
+                         shift_bits_l.uint8.v :        468       0.275404       0.062220       0.030087   46.40   53.03    0.56
+                         shift_bits_r.uint8.v :        468       0.275404       0.062220       0.030087   46.40   53.03    0.56
+                                  xor.uint8.v :       1800       1.834632     154.279466       0.000047   61.24   30.62    8.14
+                              TOTAL --------- :       6308      46.278459    3911.950823       0.000004   49.89   45.70    4.41
+----------------------------------------
+AES_DECRYPT_VERIFIED

@@ -216,3 +216,93 @@ sweep measures that implementation's transfer and command scaling.
 The [Ekin shape capture](results/20261106T040600853459Z-shape-sweep)
 passed 32/32. Its modeled results match the local sweep, and all eight
 repeated cases agree with the initial `mid-128` values at printed precision.
+
+## Expanded architecture/profile pilot (17 November 2026)
+
+Run from the repository root with Python 3, GCC and GNU Make available:
+
+```bash
+python3 hipeac/scripts/run_architecture_sweep.py --suite initial
+python3 hipeac/scripts/run_architecture_sweep.py --suite applications
+```
+
+Each invocation creates a separate timestamped capture, clean rebuilds the library,
+force rebuilds the selected binaries and executes 96 cases sequentially. Do not run
+these commands concurrently because both rebuild the shared library. Each case has
+a 120-second timeout. `summary.csv` includes every attempted case, including failures;
+`validation.json` distinguishes functional checks and modeled-metric screening. Read
+those records rather than interpreting runner exit zero alone as experiment success.
+The runner archives exact commands, build logs/statuses, source and binary hashes,
+profiles, environment, raw output and its own source. Existing captures are preserved.
+
+See [the pilot findings](findings/architecture-sweep-2026-11-17.md) for coverage,
+verification limitations and the pending applications. These are small compatibility
+cases with common synthetic geometry, not a completed architecture ranking.
+
+## Remaining applications and stronger reference checks (18 November 2026)
+
+```bash
+python3 hipeac/scripts/run_remaining_pilot.py
+python3 hipeac/scripts/run_remaining_pilot.py --focus followup
+```
+
+The live default runner builds all 11 remaining stock executables and the functional
+suite, then runs deterministic image/graph fixtures, independent AES/k-means/random-
+forest harnesses, a bounded filter pipeline and the functional suite. It currently
+plans 240 cases. The first historical capture planned 192 before the filter and AES
+follow-up checks were added. `--focus followup` runs 64 AES/filter cases. Both create
+new timestamped directories and clean rebuild the shared library; run sequentially.
+
+The stock algorithms and simulator are unchanged. The diagnostic harness includes
+upstream code with its main renamed. The generated filter source adds a deterministic
+seed and bitmap check and returns before host cache flushing/postprocessing. Its
+capture is a PIM-pipeline test, not an end-to-end filter benchmark. OpenSSL supplies
+the AES ciphertext reference and must be available on PATH. Execution is bounded by
+a 45-second per-case timeout (configurable with `--timeout`) and 3 GiB address space.
+
+Verification failures are expected with the currently recorded AES/k-means/random-
+forest discrepancies. The runner returns 1 and retains failed rows and logs;
+`completion.json` distinguishes complete collection from passing verification.
+VGG applications are built only until suitable full-network references are defined.
+
+Recheck historical evidence:
+
+```bash
+python3 hipeac/scripts/validate_remaining_pilot.py \
+  hipeac/results/20261118T061836588681Z-remaining-pilot \
+  hipeac/results/20261118T062113517918Z-followup-remaining-pilot
+```
+
+See [findings and coverage](findings/remaining-benchmarks-2026-11-18.md) before using
+any modeled metrics. The functional suite's unsupported-model warnings exclude its
+performance/energy totals. It uses unsaved random inputs; its result is not an exact
+input replay across profiles.
+
+## Paper-scale extension (21 November 2026)
+
+Use `6cf3c053c68c95d2f11441081014047da9a26866` as the source checkpoint for these captures. The recorded commands expect its source export under `.hipeac-paper-scale` and should be run from the parent repository root. The [workload mapping](findings/paper-workload-mapping-2026-11-21.md) records input flags, dataset needs, architecture mappings, and unresolved details from the supplied TACO PDF.
+
+The paper's ten-rank main configuration is passed directly via `PIMEVAL_*` environment variables because `app_launcher.py` requires a power-of-two rank count. The runs use the stock functional simulator and four simulator threads unless otherwise recorded. The capture scripts record exact commands before invocation, stdout and stderr, wall time and peak RSS when available, exit status, and the output-based verification decision. The smaller GEMV/GEMM probes and default-parameter k-NN runs are documented in [the progress log](PROGRESS.md).
+
+Each capture has its own replay script. A replay overwrites its original case outputs, so copy the script and change its output directory to a new dated location before starting. To regenerate the summary CSVs from existing raw logs without rerunning a benchmark:
+
+```bash
+python3 -B hipeac/scripts/summarize_paper_scale.py \
+    hipeac/results/20261121-paper-scale-axpy \
+    hipeac/results/20261121-paper-scale-axpy-128gib \
+    hipeac/results/20261121-paper-geometry-gemv \
+    hipeac/results/20261121-paper-size-knn
+```
+
+The [combined comparison CSV](results/paper-scale-comparison-2026-11-21.csv) preserves each raw summary source, geometry, profile, and evidence basis. Run `python3 -B hipeac/scripts/build_paper_scale_comparison.py` after refreshing the relevant summaries. Its DDR4 ratios compare matched workload and architecture within one geometry. Analysis-mode metrics, functionally verified runs, and model sensitivity probes have distinct capture directories.
+
+The same comparison script rebuilds the [GDL width sweep CSV](results/paper-scale-gdl-sweep-2026-11-21.csv) from its five-width summaries. The vector, filter, and other analysis-storage drivers require the archived `prepare.py` and `build.sh` from [the storage retry](results/20261121-vector-model-storage-retry/). The corrected AES modeling driver requires the generated source from the [PIM known-answer run](results/20261121-aes-round-key-audit/pim-round-trip/) before its own prepare/build step.
+
+## Overnight functional checks
+
+The [functional check index](results/overnight-functional-checks-2026-11-21.csv) points to the exact captured command and log for each completed case. Run `python3 -B hipeac/scripts/summarize_overnight_checks.py` to refresh it from the case ledgers. Prefix sum, vector addition, and the end-to-end filter use archived diagnostic drivers linked against the unmodified pinned simulator. The radix control invokes the stock benchmark. Each capture includes its build or run script and source hashes. Replay into a fresh dated capture to preserve the original logs.
+
+## Corrected AES, k-means and random-forest follow-up
+
+The [corrected benchmark index](results/corrected-benchmark-comparison-2026-11-22.csv) records the evidence basis, rank count, configuration and raw log for each case. Regenerate it with `python3 -B hipeac/scripts/summarize_corrected_benchmarks.py`. The captures contain the test drivers and replay scripts. The AES horizontal runner links the isolated allocator build under [allocator-check](results/20261122-corrected-aes-horizontal/allocator-check/). To rebuild it, first prepare the corrected AES driver and the analysis-storage library documented above, then run the allocator capture's `build.sh`, `control.sh`, and `check-placement.sh`. For the k-means modeled cases, the functional and analysis controls run before the full-size traces. Random forest uses the checked-in synthetic generator, 2,000 trees, depth 5 and 10 input dimensions.
+

@@ -1,0 +1,52 @@
+--- stock/pimResMgr.h
++++ first-free/pimResMgr.h
+@@ -316,6 +316,7 @@
+   private:
+     unsigned m_numRowsPerCore = 0;
+     unsigned m_totRowsInUse = 0;
++    unsigned m_firstFreeRow = 0;
+     std::map<std::pair<unsigned, unsigned>, PimObjId> m_rangesInUse;
+     std::set<std::pair<unsigned, unsigned>> m_newAlloc;
+   };
+--- stock/pimResMgr.cpp
++++ first-free/pimResMgr.cpp
+@@ -782,6 +782,14 @@
+ unsigned
+ pimResMgr::coreUsage::findAvailRange(unsigned numRowsToAlloc)
+ {
++  if (numRowsToAlloc == 1) {
++    auto it = m_rangesInUse.lower_bound({m_firstFreeRow, 0});
++    while (it != m_rangesInUse.end() && it->first.first == m_firstFreeRow) {
++      m_firstFreeRow += it->first.second;
++      ++it;
++    }
++    return m_firstFreeRow;
++  }
+   unsigned prevAvail = 0;
+   for (const auto& it : m_rangesInUse) {
+     unsigned rowIdx = it.first.first;
+@@ -815,12 +823,16 @@
+   m_rangesInUse.insert(std::make_pair(range, objId));
+   m_newAlloc.insert(range);
+   m_totRowsInUse += range.second;
++  if (range.first <= m_firstFreeRow && m_firstFreeRow - range.first < range.second) {
++    m_firstFreeRow = range.first + range.second;
++  }
+ }
+ 
+ //! @brief  Delete an object from core usage
+ void
+ pimResMgr::coreUsage::deleteObj(PimObjId objId)
+ {
++  m_firstFreeRow = 0;
+   for (auto it = m_rangesInUse.begin(); it != m_rangesInUse.end();) {
+     if (it->second == objId) {
+       m_totRowsInUse -= it->first.second;
+@@ -843,6 +855,7 @@
+ pimResMgr::coreUsage::newAllocEnd(bool success)
+ {
+   if (!success) {
++    m_firstFreeRow = 0;
+     for (const auto &range : m_newAlloc) {
+       m_rangesInUse.erase(range);
+       m_totRowsInUse -= range.second;

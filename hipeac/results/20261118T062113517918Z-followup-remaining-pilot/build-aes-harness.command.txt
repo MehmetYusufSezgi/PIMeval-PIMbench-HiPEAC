@@ -1,0 +1,1 @@
+g++ -std=c++17 -O3 -Wall -Wno-unknown-pragmas -DAUDIT_AES -Ilibpimeval/include -Iutil hipeac/diagnostics/verify_remaining_kernels.cpp PIMbench/aes/PIM/PIMAuxilary.cpp -Llibpimeval/lib -lpimeval -pthread -o /home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/aes-verified.out

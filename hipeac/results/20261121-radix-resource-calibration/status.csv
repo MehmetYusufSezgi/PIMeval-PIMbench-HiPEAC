@@ -1,0 +1,5 @@
+elements,threads,exit_code,verification
+1048576,4,0,pass
+1048576,12,0,pass
+4194304,4,124,fail
+4194304,12,124,fail

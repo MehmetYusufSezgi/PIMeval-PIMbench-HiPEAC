@@ -1,0 +1,45 @@
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: /home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/configs/gddr/GDDR5_8Gb_x32.ini
+PIM-Config: Memory Protocol: GDDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BANK_LEVEL
+PIM-Config: #ranks = 1, #banksPerRank = 128, #subarraysPerBank = 32, #rowsPerSubarray = 1024, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate all subarrays within a bank as a single core
+PIM-Info: Created performance energy model for bank-level PIM
+PIM-Info: Created PIM device with 128 cores of 32768 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BANK_LEVEL
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 128
+        Number of Rows per Core : 32768
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 53.360000
+                 Row Write (ns) : 53.360000
+                      tCCD (ns) : 1.334000
+Data Copy Stats:
+                                Host to Device : 160 bytes
+                                Device to Host : 64 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 224 bytes       0.000008 ms Estimated Runtime       0.000003 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  abs.int32.h :          4       0.000436       0.001025       0.031233   48.97   50.80    0.23
+                                  add.int32.h :          2       0.000329       0.000769       0.020800   66.16   33.69    0.15
+                                  and.int32.h :          4       0.000657       0.001538       0.020802   66.16   33.69    0.15
+                            broadcast.int32.h :          4       0.000221       0.000513       0.000000    0.00  100.00    0.00
+                                   eq.int32.h :          2       0.000329       0.000769       0.020802   66.16   33.69    0.15
+                                  min.int32.h :          1       0.000164       0.000385       0.020802   66.16   33.69    0.15
+                                redsum.bool.h :          2       0.000108       0.000451       0.035439   99.18    0.00    0.82
+                               redsum.int32.h :          4       0.000216       0.000904       0.035416   98.73    0.00    1.27
+                                  sub.int32.h :          4       0.000657       0.001538       0.020800   66.16   33.69    0.15
+                              TOTAL --------- :         27       0.003117       0.007892       0.023314   61.08   38.56    0.36
+----------------------------------------
+KMEANS_MISMATCH expected=(1,1),(11,11) actual=(4,4)(4,4)

@@ -1,0 +1,11 @@
+--- aes.cpp
++++ aes_odd_round_diagnostic.cpp
+@@ -381,7 +381,7 @@
+         aesShiftRows(bufT);   
+         aesMixColumns(bufT);
+         if( l & 1 ){
+-            aesAddRoundKey(bufT, ctx_key_local);
++            aesAddRoundKey(bufT, ctx_key_local + 16);
+         }
+         else{
+             aesExpandEncKey(ctx_key_local, &rcon, sbox);

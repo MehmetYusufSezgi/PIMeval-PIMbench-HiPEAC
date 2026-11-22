@@ -24,6 +24,11 @@ the predicted activation/precharge correction at the logged precision.
 
 ## Host-copy model audit
 
+Status update, 17 November 2026: the user remains unconvinced and has deferred
+this concern. Preserve this audit as a historical observation; no further
+investigation or correction is planned within the current scope.
+
+
 `pimCmdCopy::updateStats()` in `libpimeval/src/pimCmd.cpp` passes payload bytes
 to `pimPerfEnergyBase::getPerfEnergyForBytesTransfer()`. The base model computes
 `time_ms = bytes * 1000 / (rank_bandwidth * ranks * 2^30)`. Although the

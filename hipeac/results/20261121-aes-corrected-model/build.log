@@ -1,0 +1,23 @@
+In file included from .hipeac-paper-scale/aes_model_core.cpp:8,
+                 from hipeac/results/20261121-aes-corrected-model/check.cpp:3:
+.hipeac-paper-scale/util/util.h:29: warning: ignoring ‘#pragma omp parallel’ [-Wunknown-pragmas]
+   29 | #pragma omp parallel for
+      | 
+.hipeac-paper-scale/util/util.h:43: warning: ignoring ‘#pragma omp parallel’ [-Wunknown-pragmas]
+   43 |   #pragma omp parallel for
+      | 
+.hipeac-paper-scale/util/util.h:56: warning: ignoring ‘#pragma omp parallel’ [-Wunknown-pragmas]
+   56 | #pragma omp parallel for
+      | 
+In file included from .hipeac-paper-scale/aes_model_core.cpp:8,
+                 from hipeac/results/20261121-aes-corrected-model/check.cpp:3:
+.hipeac-paper-scale/util/util.h:69: warning: ignoring ‘#pragma omp parallel’ [-Wunknown-pragmas]
+   69 | #pragma omp parallel for
+      | 
+In file included from hipeac/results/20261121-aes-corrected-model/check.cpp:3:
+.hipeac-paper-scale/aes_model_core.cpp:1600: warning: ignoring ‘#pragma omp parallel’ [-Wunknown-pragmas]
+ 1600 |        #pragma omp parallel for
+      | 
+.hipeac-paper-scale/aes_model_core.cpp:1640: warning: ignoring ‘#pragma omp parallel’ [-Wunknown-pragmas]
+ 1640 |        #pragma omp parallel for
+      | 

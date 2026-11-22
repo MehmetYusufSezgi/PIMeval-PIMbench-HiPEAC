@@ -1,0 +1,43 @@
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: .hipeac-paper-scale/configs/taco/HBM2_8Gb_x128.ini
+PIM-Config: Memory Protocol: HBM
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_FULCRUM
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for Fulcrum
+PIM-Info: Created PIM device with 10240 cores of 8192 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+Verified every path: 64000
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_FULCRUM
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 10240
+        Number of Rows per Core : 8192
+        Number of Cols per Core : 8192
+                Typical Rank BW : 285.000000 GB/s
+                  Row Read (ns) : 47.000000
+                 Row Write (ns) : 47.000000
+                      tCCD (ns) : 2.000000
+Data Copy Stats:
+                                Host to Device : 7680000 bytes
+                                Device to Host : 8000 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 7688000 bytes       0.002512 ms Estimated Runtime       0.003316 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                   and.bool.h :          9       0.001271       0.239730       2.402698   66.54   33.27    0.19
+                              copy_o2o.bool.h :          1       0.000094       0.016836       0.000000   50.00   50.00    0.00
+                                   eq.int32.h :         10       0.001494       0.266577       2.400812   62.92   31.46    5.62
+                                   lt.int32.h :         10       0.001494       0.266577       2.400812   62.92   31.46    5.62
+                                    or.bool.h :         10       0.001413       0.266367       2.402698   66.54   33.27    0.19
+                              TOTAL --------- :         40       0.005766       1.056086       2.363443   64.32   32.78    2.90
+----------------------------------------
+Trees: 2000, label: 30, expected: 30
+Reference verified

@@ -1,0 +1,4 @@
+kernel,architecture,exit_code
+km_mask_and_sum,PIM_DEVICE_BANK_LEVEL,0
+km_mask_and_sum,PIM_DEVICE_FULCRUM,0
+km_mask_and_sum,PIM_DEVICE_BITSIMD_V_AP,0

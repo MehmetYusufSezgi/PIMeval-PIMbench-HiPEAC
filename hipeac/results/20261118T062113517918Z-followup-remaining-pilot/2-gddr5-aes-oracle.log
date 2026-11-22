@@ -1,0 +1,76 @@
+CPU_AES_DIFFERS_FROM_OPENSSL
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: /home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/configs/gddr/GDDR5_8Gb_x32.ini
+PIM-Config: Memory Protocol: GDDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_FULCRUM
+PIM-Config: #ranks = 1, #banksPerRank = 128, #subarraysPerBank = 32, #rowsPerSubarray = 1024, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for Fulcrum
+PIM-Info: Created PIM device with 2048 cores of 2048 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+PIM_AES_MATCHES_UPSTREAM_CPU
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_FULCRUM
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 2048
+        Number of Rows per Core : 2048
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 53.360000
+                 Row Write (ns) : 53.360000
+                      tCCD (ns) : 1.334000
+Data Copy Stats:
+                                Host to Device : 960 bytes
+                                Device to Host : 960 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 1920 bytes       0.000070 ms Estimated Runtime       0.000026 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                           and_scalar.uint8.h :        208       0.022260       0.710535       0.001171   49.86   49.86    0.28
+                    bit_slice_extract.uint8.h :        208       0.022260       0.710535       0.001171   49.86   49.86    0.28
+                            broadcast.uint8.h :        288       0.015454       0.491936       0.000000    0.00   99.44    0.56
+                       cond_broadcast.uint8.h :        208       0.033359       1.065784       0.000781   66.54   33.27    0.19
+                             copy_o2o.uint8.h :       1344       0.143432       4.590904       0.000000   50.00   50.00    0.00
+                         shift_bits_l.uint8.h :        208       0.022260       0.710535       0.001171   49.86   49.86    0.28
+                         shift_bits_r.uint8.h :        208       0.022260       0.710535       0.001171   49.86   49.86    0.28
+                                  xor.uint8.h :       1228       0.196947       6.292225       0.000781   66.54   33.27    0.19
+                              TOTAL --------- :       3900       0.478232      15.282990       0.000594   52.37   47.46    0.17
+----------------------------------------
+AES_ENCRYPT_MISMATCH
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_FULCRUM
+ Rank, Bank, Subarray, Row, Col : 1, 128, 32, 1024, 8192
+            Number of PIM Cores : 2048
+        Number of Rows per Core : 2048
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 53.360000
+                 Row Write (ns) : 53.360000
+                      tCCD (ns) : 1.334000
+Data Copy Stats:
+                                Host to Device : 896 bytes
+                                Device to Host : 960 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 1856 bytes       0.000137 ms Estimated Runtime       0.000050 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                           and_scalar.uint8.h :        468       0.050085       1.598705       0.001171   49.86   49.86    0.28
+                    bit_slice_extract.uint8.h :        468       0.050085       1.598705       0.001171   49.86   49.86    0.28
+                            broadcast.uint8.h :        288       0.015454       0.491936       0.000000    0.00   99.44    0.56
+                       cond_broadcast.uint8.h :        468       0.075058       2.398014       0.000781   66.54   33.27    0.19
+                             copy_o2o.uint8.h :       1656       0.176728       5.656649       0.000000   50.00   50.00    0.00
+                         shift_bits_l.uint8.h :        468       0.050085       1.598705       0.001171   49.86   49.86    0.28
+                         shift_bits_r.uint8.h :        468       0.050085       1.598705       0.001171   49.86   49.86    0.28
+                                  xor.uint8.h :       1800       0.288684       9.223131       0.000781   66.54   33.27    0.19
+                              TOTAL --------- :       6084       0.756266      24.164549       0.000685   53.76   46.06    0.18
+----------------------------------------
+AES_DECRYPT_VERIFIED

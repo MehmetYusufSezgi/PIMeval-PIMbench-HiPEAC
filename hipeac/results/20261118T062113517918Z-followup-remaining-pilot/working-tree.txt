@@ -1,0 +1,18 @@
+ M hipeac/PROGRESS.md
+ M hipeac/REPRODUCE.md
+ M hipeac/findings/clock-regression-copy-audit-and-size-pilot-2026-11-05.md
+?? .codex-cli/
+?? .codex/
+?? hipeac/diagnostics/verify_remaining_kernels.cpp
+?? hipeac/findings/activation-sign-audit-2026-11-17.md
+?? hipeac/findings/architecture-sweep-2026-11-17.md
+?? hipeac/findings/upstream-energy-check-2026-11-17.md
+?? hipeac/results/20261117-activation-sign-audit/
+?? hipeac/results/20261117T041619643457Z-architecture-sweep/
+?? hipeac/results/20261117T041710277316Z-applications-architecture-sweep/
+?? hipeac/results/20261118T061836588681Z-remaining-pilot/
+?? hipeac/results/20261118T062113517918Z-followup-remaining-pilot/
+?? hipeac/scripts/__pycache__/
+?? hipeac/scripts/run_architecture_sweep.py
+?? hipeac/scripts/run_remaining_pilot.py
+?? start_codex.sh

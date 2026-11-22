@@ -1,0 +1,1 @@
+g++ -O3 -std=c++17 -DAUDIT_RF -I.hipeac-paper-scale/util -I.hipeac-paper-scale/libpimeval/include hipeac/results/20261121-ml-kernel-cause-audit/rf_check.cpp .hipeac-paper-scale/libpimeval/lib/libpimeval.a -pthread -o .hipeac-paper-scale/rf_diagnostic.out 

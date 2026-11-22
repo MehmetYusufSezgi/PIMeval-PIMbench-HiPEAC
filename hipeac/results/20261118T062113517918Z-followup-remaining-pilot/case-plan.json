@@ -1,0 +1,62 @@
+[
+  {
+    "name": "aes-oracle",
+    "workload": "aes",
+    "binary": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/aes-verified.out",
+    "args": [
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/fixtures/aes-plain.bin",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/fixtures/aes-key.bin",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/fixtures/aes-expected.bin"
+    ],
+    "markers": [
+      "AES_ENCRYPT_VERIFIED_OPENSSL",
+      "AES_DECRYPT_VERIFIED"
+    ],
+    "verification": "external harness calling unchanged upstream kernel; independent known expected outputs"
+  },
+  {
+    "name": "filter-key-0",
+    "workload": "filter-by-key",
+    "binary": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/filter-bounded.out",
+    "args": [
+      "-n",
+      "1024",
+      "-k",
+      "0"
+    ],
+    "markers": [
+      "FILTER_BITMAP_VERIFIED"
+    ],
+    "verification": "instrumented upstream PIM sequence; deterministic seed; every bitmap entry checked; host cache-flush/postprocessing skipped"
+  },
+  {
+    "name": "filter-key-500",
+    "workload": "filter-by-key",
+    "binary": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/filter-bounded.out",
+    "args": [
+      "-n",
+      "1024",
+      "-k",
+      "500"
+    ],
+    "markers": [
+      "FILTER_BITMAP_VERIFIED"
+    ],
+    "verification": "instrumented upstream PIM sequence; deterministic seed; every bitmap entry checked; host cache-flush/postprocessing skipped"
+  },
+  {
+    "name": "filter-key-1000",
+    "workload": "filter-by-key",
+    "binary": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/filter-bounded.out",
+    "args": [
+      "-n",
+      "1024",
+      "-k",
+      "1000"
+    ],
+    "markers": [
+      "FILTER_BITMAP_VERIFIED"
+    ],
+    "verification": "instrumented upstream PIM sequence; deterministic seed; every bitmap entry checked; host cache-flush/postprocessing skipped"
+  }
+]

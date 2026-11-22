@@ -1,0 +1,48 @@
+PIM-Warning: Running analysis only mode. Ignoring computation for fast performance and energy analysis.
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: .hipeac-paper-scale/configs/lpddr/LPDDR4_8Gb_x16_2400.ini
+PIM-Config: Memory Protocol: LPDDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_FULCRUM
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for Fulcrum
+PIM-Info: Created PIM device with 10240 cores of 8192 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_FULCRUM
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 10240
+        Number of Rows per Core : 8192
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 39.010000
+                 Row Write (ns) : 39.010000
+                      tCCD (ns) : 3.320000
+Data Copy Stats:
+                                Host to Device : 23622320128 bytes
+                                Device to Host : 21474836480 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 45097156608 bytes     164.062500 ms Estimated Runtime     370.126107 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  abs.int32.h :         80       1.264610       6.335104    1694.908003    0.25    0.25   99.51
+                                  add.int32.h :         40       0.872606     234.199737      22.923634   18.60    9.30   72.10
+                            broadcast.int32.h :         80       1.420650     159.076533       0.000000    0.00   11.42   88.58
+                          convert_type.bool.h :         40       0.632305       3.167552    1694.908003    0.25    0.25   99.51
+                                   eq.int32.h :         40       0.872606     234.199737      22.923634   18.60    9.30   72.10
+                                  min.int32.h :         38       0.828976     222.489750      22.923634   18.60    9.30   72.10
+                                  mul.int32.h :         80       6.873062     483.752519      22.196098    4.72    2.36   92.92
+                                redsum.bool.h :         40       0.199309     117.691517      45.616789    0.78    0.00   99.22
+                               redsum.int32.h :         80       1.617663     239.660125      44.802690    0.19    0.00   99.81
+                                  sub.int32.h :         80       1.745213     468.399474      22.923634   18.60    9.30   72.10
+                              TOTAL --------- :        598      16.327000    2168.972047      32.054255    6.92    4.97   88.11
+----------------------------------------
+Modeled points: 134217728, clusters: 20
+Model trace completed

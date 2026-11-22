@@ -1,0 +1,1 @@
+make -C PIMbench/triangle-count/PIM -B -j2

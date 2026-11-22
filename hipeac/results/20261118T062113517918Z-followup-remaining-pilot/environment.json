@@ -1,0 +1,26 @@
+{
+  "host": "ekin",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "focus": "followup",
+  "timeout_seconds": 45,
+  "address_space_limit_bytes": 3221225472,
+  "core_dumps": false,
+  "geometry": [
+    "--ra",
+    "1",
+    "--ba",
+    "128",
+    "--sa",
+    "32",
+    "--ro",
+    "1024",
+    "--co",
+    "8192",
+    "--max-threads",
+    "4"
+  ],
+  "load_balance": 1,
+  "wall_time_scope": "launcher, host work, simulator and verification",
+  "model_stage": "existing two energy corrections; deferred copy-energy concern unchanged"
+}

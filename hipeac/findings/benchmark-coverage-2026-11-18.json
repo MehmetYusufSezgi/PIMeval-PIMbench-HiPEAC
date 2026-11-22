@@ -1,0 +1,117 @@
+[
+  {
+    "workload": "aes",
+    "status": "new independent expected-output check failed; investigate before ranking",
+    "evidence": "hipeac/results/20261118T062113517918Z-followup-remaining-pilot"
+  },
+  {
+    "workload": "axpy",
+    "status": "prior pilot passed; verifier/input limitations documented",
+    "evidence": "architecture-sweep-2026-11-17.md"
+  },
+  {
+    "workload": "brightness",
+    "status": "new verified fixture cases passed",
+    "evidence": "hipeac/results/20261118T061836588681Z-remaining-pilot"
+  },
+  {
+    "workload": "convolution",
+    "status": "prior pilot passed; verifier/input limitations documented",
+    "evidence": "architecture-sweep-2026-11-17.md"
+  },
+  {
+    "workload": "filter-by-key",
+    "status": "bounded PIM bitmap pipeline passed; full host application unverified",
+    "evidence": "hipeac/results/20261118T062113517918Z-followup-remaining-pilot"
+  },
+  {
+    "workload": "gemm",
+    "status": "prior pilot passed; verifier/input limitations documented",
+    "evidence": "architecture-sweep-2026-11-17.md"
+  },
+  {
+    "workload": "gemv",
+    "status": "prior pilot passed; verifier/input limitations documented",
+    "evidence": "architecture-sweep-2026-11-17.md"
+  },
+  {
+    "workload": "hdc",
+    "status": "prior pilot passed; verifier/input limitations documented",
+    "evidence": "architecture-sweep-2026-11-17.md"
+  },
+  {
+    "workload": "histogram",
+    "status": "new verified fixture cases passed",
+    "evidence": "hipeac/results/20261118T061836588681Z-remaining-pilot"
+  },
+  {
+    "workload": "image-downsampling",
+    "status": "new verified fixture cases passed",
+    "evidence": "hipeac/results/20261118T061836588681Z-remaining-pilot"
+  },
+  {
+    "workload": "kmeans",
+    "status": "new independent expected-output check failed; investigate before ranking",
+    "evidence": "hipeac/results/20261118T061836588681Z-remaining-pilot"
+  },
+  {
+    "workload": "knn",
+    "status": "prior pilot passed; verifier/input limitations documented",
+    "evidence": "architecture-sweep-2026-11-17.md"
+  },
+  {
+    "workload": "linear-regression",
+    "status": "prior pilot passed; verifier/input limitations documented",
+    "evidence": "architecture-sweep-2026-11-17.md"
+  },
+  {
+    "workload": "pooling",
+    "status": "prior pilot passed; verifier/input limitations documented",
+    "evidence": "architecture-sweep-2026-11-17.md"
+  },
+  {
+    "workload": "prefix-sum",
+    "status": "prior pilot passed; verifier/input limitations documented",
+    "evidence": "architecture-sweep-2026-11-17.md"
+  },
+  {
+    "workload": "radix-sort",
+    "status": "prior pilot passed; verifier/input limitations documented",
+    "evidence": "architecture-sweep-2026-11-17.md"
+  },
+  {
+    "workload": "random-forest",
+    "status": "new independent expected-output check failed; investigate before ranking",
+    "evidence": "hipeac/results/20261118T061836588681Z-remaining-pilot"
+  },
+  {
+    "workload": "relu",
+    "status": "prior pilot passed; verifier/input limitations documented",
+    "evidence": "architecture-sweep-2026-11-17.md"
+  },
+  {
+    "workload": "triangle-count",
+    "status": "new verified fixture cases passed",
+    "evidence": "hipeac/results/20261118T061836588681Z-remaining-pilot"
+  },
+  {
+    "workload": "vec-add",
+    "status": "prior pilot passed; verifier/input limitations documented",
+    "evidence": "architecture-sweep-2026-11-17.md"
+  },
+  {
+    "workload": "vgg13",
+    "status": "build passed; full-network execution and reference verification pending",
+    "evidence": "hipeac/results/20261118T061836588681Z-remaining-pilot"
+  },
+  {
+    "workload": "vgg16",
+    "status": "build passed; full-network execution and reference verification pending",
+    "evidence": "hipeac/results/20261118T061836588681Z-remaining-pilot"
+  },
+  {
+    "workload": "vgg19",
+    "status": "build passed; full-network execution and reference verification pending",
+    "evidence": "hipeac/results/20261118T061836588681Z-remaining-pilot"
+  }
+]

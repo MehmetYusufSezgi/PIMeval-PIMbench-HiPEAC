@@ -1,0 +1,5 @@
+880b7ac9775bab855824912ac2afe8b6c0bb425a7f4c184aac99626de985e1b6  hipeac/results/20261121-bank-128gib-linear-regression-modeled/run.sh
+d5856187aa1c215733b968bf183144b1f6cf4284db4a4cb469534d81c01cb009  hipeac/results/20261121-bank-128gib-linear-regression-modeled/build.sh
+e600423097731a2f352c9e00ce4956e3bca6d8c3f83d93e8d7494732a1d388e6  hipeac/results/20261121-bank-128gib-linear-regression-modeled/lr_trace_driver.cpp
+abfcfe104d447ad2f40a4f1b105d19f7f4842db6a87211f70fd5a3c4e80f0960  hipeac/results/20261121-bank-128gib-linear-regression-modeled/control/run.sh
+1afcfc2971e93e256a6c67b99e8116b8fb88c19bb4fe0aba08baf65bf3fb0885  .hipeac-paper-scale/lr_trace_driver.out

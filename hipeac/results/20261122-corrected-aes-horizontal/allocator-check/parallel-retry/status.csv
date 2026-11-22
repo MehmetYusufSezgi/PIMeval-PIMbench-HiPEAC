@@ -1,0 +1,5 @@
+phase,architecture,profile,exit_code,model_completion
+decrypt,PIM_DEVICE_BANK_LEVEL,taco/HBM2_8Gb_x128.ini,0,pass
+decrypt,PIM_DEVICE_BANK_LEVEL,gddr/GDDR5_8Gb_x32.ini,0,pass
+decrypt,PIM_DEVICE_FULCRUM,gddr/GDDR5_8Gb_x32.ini,0,pass
+decrypt,PIM_DEVICE_FULCRUM,taco/HBM2_8Gb_x128.ini,0,pass

@@ -1,0 +1,7 @@
+62f88f98211de8a3077af5879ac633a39dbcc0b54ffc585499bf1ebcef9e371a  hipeac/results/20261121-paper-scale-vector-modeled/run.sh
+22ba3e95b5fd4c5e0dc935a1f3ab3148e90e57743221f17b3d0d53cea6476317  hipeac/results/20261121-vector-analysis-mode-controls/vector_model_driver.cpp
+f2f4ef2ec34da0b936efa9c6ef8610967f3ee2cdbf1fc6e3c1d7b2975f057b60  .hipeac-paper-scale/vector_model_driver.out
+6d1f83a8deaacdb18836247445587c2232e454fbf99bb205716fb8a87e938b73  .hipeac-paper-scale/configs/taco/DDR4_8Gb_x16_3200.ini
+a097880935b6c2198562e2ff0b8037fe375bc2b3996a8d02c5bd6e88a1802595  .hipeac-paper-scale/configs/taco/HBM2_8Gb_x128.ini
+15b84d767098f8e447f0da45fede7846929dca143452deaddc8eb8aa50c5ec16  .hipeac-paper-scale/configs/lpddr/LPDDR4_8Gb_x16_2400.ini
+498992f6b4c3517ce056f5a234c4117f19cb6bcda8c1375ab24eacbddde55ea7  .hipeac-paper-scale/configs/gddr/GDDR5_8Gb_x32.ini

@@ -1,0 +1,9 @@
+{
+  "fixtures/cycle.edges": "a756a82a1a475ca3c51c038dee3f887984c4c1b8c68bfaeba9a79d1af1926816",
+  "fixtures/pattern-8x8.bmp": "d6e5ee3a75354bd704343c3278652c07a028f0735b223371254bfa470e36f4e1",
+  "fixtures/aes-expected.bin": "274e6802f46e3f569af65c2b35d0d147691b16c64db34c4f26c379d54f38a2b6",
+  "fixtures/aes-key.bin": "630dcd2966c4336691125448bbb25b4ff412a49c732db2c8abc1b8581bd710dd",
+  "fixtures/pattern-12x8.bmp": "dc410597efbe7172006ef91ce0836ff30a1a6fb7198dd6a432e9a72a34198ced",
+  "fixtures/aes-plain.bin": "e7a402f6bfefa6ff48bc1fe1bb5b77e5c9c24ca9185937a8cf07a8fdaf2424f0",
+  "fixtures/four-triangles.edges": "ac67f82b782269f91cf53701c96b09e16dfe99b7f964f2816a6f7e3dfc4a6035"
+}

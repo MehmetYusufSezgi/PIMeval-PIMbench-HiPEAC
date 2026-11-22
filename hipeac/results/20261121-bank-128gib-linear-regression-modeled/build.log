@@ -1,0 +1,20 @@
+In file included from hipeac/results/20261121-bank-128gib-linear-regression-modeled/../../../.hipeac-paper-scale/PIMbench/linear-regression/PIM/lr.cpp:15,
+                 from hipeac/results/20261121-bank-128gib-linear-regression-modeled/lr_trace_driver.cpp:4:
+.hipeac-paper-scale/util/util.h:29: warning: ignoring ‘#pragma omp parallel’ [-Wunknown-pragmas]
+   29 | #pragma omp parallel for
+      | 
+.hipeac-paper-scale/util/util.h:43: warning: ignoring ‘#pragma omp parallel’ [-Wunknown-pragmas]
+   43 |   #pragma omp parallel for
+      | 
+.hipeac-paper-scale/util/util.h:56: warning: ignoring ‘#pragma omp parallel’ [-Wunknown-pragmas]
+   56 | #pragma omp parallel for
+      | 
+In file included from hipeac/results/20261121-bank-128gib-linear-regression-modeled/../../../.hipeac-paper-scale/PIMbench/linear-regression/PIM/lr.cpp:15,
+                 from hipeac/results/20261121-bank-128gib-linear-regression-modeled/lr_trace_driver.cpp:4:
+.hipeac-paper-scale/util/util.h:69: warning: ignoring ‘#pragma omp parallel’ [-Wunknown-pragmas]
+   69 | #pragma omp parallel for
+      | 
+In file included from hipeac/results/20261121-bank-128gib-linear-regression-modeled/lr_trace_driver.cpp:4:
+hipeac/results/20261121-bank-128gib-linear-regression-modeled/../../../.hipeac-paper-scale/PIMbench/linear-regression/PIM/lr.cpp:194: warning: ignoring ‘#pragma omp parallel’ [-Wunknown-pragmas]
+  194 |     #pragma omp parallel for reduction(+ : SX, SXX, SY, SXY)
+      | 

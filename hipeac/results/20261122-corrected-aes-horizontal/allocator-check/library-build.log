@@ -1,0 +1,28 @@
+make: Entering directory '/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/.hipeac-paper-scale/aes-first-free-lib'
+mkdir -p build
+mkdir -p lib
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/libpimeval.cpp -o build/libpimeval.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimCmd.cpp -o build/pimCmd.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimCmdFuse.cpp -o build/pimCmdFuse.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimCore.cpp -o build/pimCore.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimDevice.cpp -o build/pimDevice.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimParamsDDRDram.cpp -o build/pimParamsDDRDram.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimParamsDram.cpp -o build/pimParamsDram.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimParamsGDDRDram.cpp -o build/pimParamsGDDRDram.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimParamsHBMDram.cpp -o build/pimParamsHBMDram.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimParamsLPDDRDram.cpp -o build/pimParamsLPDDRDram.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimPerfEnergyAim.cpp -o build/pimPerfEnergyAim.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimPerfEnergyAquabolt.cpp -o build/pimPerfEnergyAquabolt.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimPerfEnergyBankLevel.cpp -o build/pimPerfEnergyBankLevel.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimPerfEnergyBase.cpp -o build/pimPerfEnergyBase.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimPerfEnergyBitSerial.cpp -o build/pimPerfEnergyBitSerial.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimPerfEnergyFulcrum.cpp -o build/pimPerfEnergyFulcrum.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimPerfEnergyTables.cpp -o build/pimPerfEnergyTables.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimResMgr.cpp -o build/pimResMgr.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimSim.cpp -o build/pimSim.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimSimConfig.cpp -o build/pimSimConfig.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimStats.cpp -o build/pimStats.o
+g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimUtils.cpp -o build/pimUtils.o
+ar rcs lib/libpimeval.a build/libpimeval.o build/pimCmd.o build/pimCmdFuse.o build/pimCore.o build/pimDevice.o build/pimParamsDDRDram.o build/pimParamsDram.o build/pimParamsGDDRDram.o build/pimParamsHBMDram.o build/pimParamsLPDDRDram.o build/pimPerfEnergyAim.o build/pimPerfEnergyAquabolt.o build/pimPerfEnergyBankLevel.o build/pimPerfEnergyBase.o build/pimPerfEnergyBitSerial.o build/pimPerfEnergyFulcrum.o build/pimPerfEnergyTables.o build/pimResMgr.o build/pimSim.o build/pimSimConfig.o build/pimStats.o build/pimUtils.o 
+INFO: libpimeval target = perf, CXXFLAGS = -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE
+make: Leaving directory '/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/.hipeac-paper-scale/aes-first-free-lib'

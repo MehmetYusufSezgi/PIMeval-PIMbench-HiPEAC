@@ -1,0 +1,41 @@
+Running KNN on PIM for datapoints: 6710886
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: .hipeac-paper-scale/configs/taco/HBM2_8Gb_x128.ini
+PIM-Config: Memory Protocol: HBM
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_FULCRUM
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for Fulcrum
+PIM-Info: Created PIM device with 10240 cores of 8192 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_FULCRUM
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 10240
+        Number of Rows per Core : 8192
+        Number of Cols per Core : 8192
+                Typical Rank BW : 285.000000 GB/s
+                  Row Read (ns) : 47.000000
+                 Row Write (ns) : 47.000000
+                      tCCD (ns) : 2.000000
+Data Copy Stats:
+                                Host to Device : 53687088 bytes
+                                Device to Host : 536870880 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 590557968 bytes       0.192982 ms Estimated Runtime       0.254738 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  abs.int32.h :         40       0.035248       1.602244     167.537146    5.33    5.33   89.33
+                                  add.int32.h :         20       0.024204       4.564745      29.403115   23.30   11.65   65.05
+                           sub_scalar.int32.h :         40       0.035248       1.602244     167.537146    5.33    5.33   89.33
+                              TOTAL --------- :        100       0.094700       7.769234      86.377709    8.93    6.60   84.48
+----------------------------------------
+Host elapsed time: 247.770 ms.
+KNN was succesfully verified against host result

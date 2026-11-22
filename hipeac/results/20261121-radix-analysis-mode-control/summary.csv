@@ -1,0 +1,2 @@
+architecture,profile,exit_code,model_completion,wall_time,peak_rss_kib,bytes_transferred,modeled_copy_ms,command_count,modeled_command_ms,modeled_command_mj
+PIM_DEVICE_BANK_LEVEL,taco/DDR4_8Gb_x16_3200.ini,0,pass,0:00.30,68600,16793600,0.061095,2052,3.132999,465.862483

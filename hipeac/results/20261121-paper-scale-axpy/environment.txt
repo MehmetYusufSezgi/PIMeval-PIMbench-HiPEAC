@@ -1,0 +1,8 @@
+2026-11-21T17:11:01+03:00
+Linux 6.8.0-149-generic x86_64
+g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+Python 3.10.12
+12
+               total        used        free      shared  buff/cache   available
+Mem:            30Gi        15Gi        10Gi       469Mi       5.6Gi        14Gi
+Swap:          2.0Gi          0B       2.0Gi

@@ -1,0 +1,7 @@
+1a4e67c3da539a5d19798db919e09aef8d1e587e5bd5e719cda659bc86185e14  hipeac/results/20261121-paper-scale-radix-modeled/run.sh
+2c833eaf5ec1613c8b3e269a707fbb5fc00b74b948179454af980a0d6e939b07  hipeac/results/20261121-radix-analysis-mode-control/radix_model_driver.cpp
+2fc69dbff3da724bfb672389977b5f8edac1e27ac1972f669fbb7e8d54ef8ef5  .hipeac-paper-scale/PIMbench/radix-sort/PIM/radix_model_driver.out
+6d1f83a8deaacdb18836247445587c2232e454fbf99bb205716fb8a87e938b73  .hipeac-paper-scale/configs/taco/DDR4_8Gb_x16_3200.ini
+a097880935b6c2198562e2ff0b8037fe375bc2b3996a8d02c5bd6e88a1802595  .hipeac-paper-scale/configs/taco/HBM2_8Gb_x128.ini
+15b84d767098f8e447f0da45fede7846929dca143452deaddc8eb8aa50c5ec16  .hipeac-paper-scale/configs/lpddr/LPDDR4_8Gb_x16_2400.ini
+498992f6b4c3517ce056f5a234c4117f19cb6bcda8c1375ab24eacbddde55ea7  .hipeac-paper-scale/configs/gddr/GDDR5_8Gb_x32.ini

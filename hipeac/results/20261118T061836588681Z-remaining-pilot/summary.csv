@@ -1,0 +1,941 @@
+case,architecture,memory,workload,exit_status,simulator_wall_seconds,functional_passed,verification_evidence,model_screen_passed,statistics_sections,pim_command_count,pim_command_runtime_ms,pim_command_energy_mj,total_copy_bytes,copy_runtime_ms,reported_copy_energy_mj_diagnostic,model_warnings,errors
+0-ddr4-brightness-8x8,PIM_DEVICE_BITSIMD_V,ddr4,brightness,0,0.03520513100011158,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.006701,0.658609,768,2.8e-05,8e-06,,
+0-ddr4-histogram-8x8,PIM_DEVICE_BITSIMD_V,ddr4,histogram,0,0.03485218399964651,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.424761,35.610235,192,7e-06,2e-06,,
+0-ddr4-image-downsampling-8x8,PIM_DEVICE_BITSIMD_V,ddr4,image-downsampling,0,0.033464305000052263,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.006353,0.370164,240,9e-06,2e-06,,
+0-ddr4-brightness-12x8,PIM_DEVICE_BITSIMD_V,ddr4,brightness,0,0.03370862400061014,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.006701,0.659618,1152,4.2e-05,1.1e-05,,
+0-ddr4-histogram-12x8,PIM_DEVICE_BITSIMD_V,ddr4,histogram,0,0.06578408899986243,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.425345,35.640579,288,1e-05,3e-06,,
+0-ddr4-image-downsampling-12x8,PIM_DEVICE_BITSIMD_V,ddr4,image-downsampling,0,0.017245936000108486,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.006353,0.370255,400,1.5e-05,4e-06,,
+0-ddr4-triangle-count-cycle,PIM_DEVICE_BITSIMD_V,ddr4,triangle-count,0,0.6679169900007764,True,upstream CPU reference plus independent known graph count,True,1,3,0.017332,1.662517,192,7e-06,2e-06,,
+0-ddr4-triangle-count-four-triangles,PIM_DEVICE_BITSIMD_V,ddr4,triangle-count,0,0.6673431839999466,True,upstream CPU reference plus independent known graph count,True,1,3,0.017332,1.662558,224,8e-06,2e-06,,
+0-ddr4-aes-oracle,PIM_DEVICE_BITSIMD_V,ddr4,aes,1,0.11615091000021494,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,4124,52.878732,5539.859668,128,5e-06,1e-06,,AES_ENCRYPT_MISMATCH; missing: AES_ENCRYPT_VERIFIED_OPENSSL; missing: AES_DECRYPT_VERIFIED; expected two AES statistics sections
+0-ddr4-kmeans-oracle,PIM_DEVICE_BITSIMD_V,ddr4,kmeans,1,0.017585736000000907,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,27,0.08717,7.749319,224,8e-06,2e-06,,KMEANS_MISMATCH; missing: KMEANS_VERIFIED
+0-ddr4-random-forest-oracle,PIM_DEVICE_BITSIMD_V,ddr4,random-forest,1,0.033550223000020196,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,8,0.013632,1.390034,96,3e-06,1e-06,,RF_MISMATCH; missing: RF_VERIFIED
+0-ddr4-test-functional,PIM_DEVICE_BITSIMD_V,ddr4,test-functional,0,0.074664644999757,True,upstream integer/floating-point functional checks,False,12,480,24091000003.770332,24000000631.518967,6000000,1.506779,0.405027,"PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=int8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=uint8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=int16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=uint16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul_scalar dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul_scalar dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=abs dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=fp32
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=abs dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=abs dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=abs dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=fp8",
+0-lpddr4-brightness-8x8,PIM_DEVICE_BITSIMD_V,lpddr4,brightness,0,0.03351862599993183,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.005959,0.459876,768,2.8e-05,6e-06,,
+0-lpddr4-histogram-8x8,PIM_DEVICE_BITSIMD_V,lpddr4,histogram,0,0.03348186800030817,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.387206,24.860481,192,7e-06,2e-06,,
+0-lpddr4-image-downsampling-8x8,PIM_DEVICE_BITSIMD_V,lpddr4,image-downsampling,0,0.03343853099977423,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.005412,0.25783,240,9e-06,2e-06,,
+0-lpddr4-brightness-12x8,PIM_DEVICE_BITSIMD_V,lpddr4,brightness,0,0.03377057500074443,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.005959,0.461206,1152,4.2e-05,9e-06,,
+0-lpddr4-histogram-12x8,PIM_DEVICE_BITSIMD_V,lpddr4,histogram,0,0.06553928599987557,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.38779,24.900383,288,1e-05,2e-06,,
+0-lpddr4-image-downsampling-12x8,PIM_DEVICE_BITSIMD_V,lpddr4,image-downsampling,0,0.017691205000119226,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.005412,0.25795,400,1.5e-05,3e-06,,
+0-lpddr4-triangle-count-cycle,PIM_DEVICE_BITSIMD_V,lpddr4,triangle-count,0,0.6667901430000711,True,upstream CPU reference plus independent known graph count,True,1,3,0.014849,1.157753,192,7e-06,2e-06,,
+0-lpddr4-triangle-count-four-triangles,PIM_DEVICE_BITSIMD_V,lpddr4,triangle-count,0,0.6682338029995663,True,upstream CPU reference plus independent known graph count,True,1,3,0.014849,1.157807,224,8e-06,2e-06,,
+0-lpddr4-aes-oracle,PIM_DEVICE_BITSIMD_V,lpddr4,aes,1,0.0665062999996735,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,4124,45.268134,3857.311032,128,5e-06,1e-06,,AES_ENCRYPT_MISMATCH; missing: AES_ENCRYPT_VERIFIED_OPENSSL; missing: AES_DECRYPT_VERIFIED; expected two AES statistics sections
+0-lpddr4-kmeans-oracle,PIM_DEVICE_BITSIMD_V,lpddr4,kmeans,1,0.03401584699986415,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,27,0.07519,5.396308,224,8e-06,2e-06,,KMEANS_MISMATCH; missing: KMEANS_VERIFIED
+0-lpddr4-random-forest-oracle,PIM_DEVICE_BITSIMD_V,lpddr4,random-forest,1,0.03405973799999629,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,8,0.011886,0.967925,96,3e-06,1e-06,,RF_MISMATCH; missing: RF_VERIFIED
+0-lpddr4-test-functional,PIM_DEVICE_BITSIMD_V,lpddr4,test-functional,0,0.07569722000062029,True,upstream integer/floating-point functional checks,False,12,480,24091000002.938942,24000000451.35812,6000000,1.506779,0.33993,"PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=int8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=uint8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=int16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=uint16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul_scalar dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul_scalar dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=abs dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=fp32
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=abs dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=abs dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=abs dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=fp8",
+0-gddr5-brightness-8x8,PIM_DEVICE_BITSIMD_V,gddr5,brightness,0,0.01780575799966755,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.007218,0.219825,768,2.8e-05,1e-05,,
+0-gddr5-histogram-8x8,PIM_DEVICE_BITSIMD_V,gddr5,histogram,0,0.03403295500083914,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.445556,11.940988,192,7e-06,3e-06,,
+0-gddr5-image-downsampling-8x8,PIM_DEVICE_BITSIMD_V,gddr5,image-downsampling,0,0.03377377900051215,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.007149,0.124254,240,9e-06,3e-06,,
+0-gddr5-brightness-12x8,PIM_DEVICE_BITSIMD_V,gddr5,brightness,0,0.034209448999718006,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.007218,0.220359,1152,4.2e-05,1.5e-05,,
+0-gddr5-histogram-12x8,PIM_DEVICE_BITSIMD_V,gddr5,histogram,0,0.06619140099974175,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.446139,11.957182,288,1e-05,4e-06,,
+0-gddr5-image-downsampling-12x8,PIM_DEVICE_BITSIMD_V,gddr5,image-downsampling,0,0.03398556399952213,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.007149,0.124302,400,1.5e-05,5e-06,,
+0-gddr5-triangle-count-cycle,PIM_DEVICE_BITSIMD_V,gddr5,triangle-count,0,0.6682467970003927,True,upstream CPU reference plus independent known graph count,True,1,3,0.019397,0.554393,192,7e-06,3e-06,,
+0-gddr5-triangle-count-four-triangles,PIM_DEVICE_BITSIMD_V,gddr5,triangle-count,0,0.6687941690006483,True,upstream CPU reference plus independent known graph count,True,1,3,0.019397,0.554415,224,8e-06,3e-06,,
+0-gddr5-aes-oracle,PIM_DEVICE_BITSIMD_V,gddr5,aes,1,0.06596595000064553,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,4124,59.216815,1845.448461,128,5e-06,2e-06,,AES_ENCRYPT_MISMATCH; missing: AES_ENCRYPT_VERIFIED_OPENSSL; missing: AES_DECRYPT_VERIFIED; expected two AES statistics sections
+0-gddr5-kmeans-oracle,PIM_DEVICE_BITSIMD_V,gddr5,kmeans,1,0.017376974999933736,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,27,0.0969,2.585903,224,8e-06,3e-06,,KMEANS_MISMATCH; missing: KMEANS_VERIFIED
+0-gddr5-random-forest-oracle,PIM_DEVICE_BITSIMD_V,gddr5,random-forest,1,0.033613222999520076,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,8,0.014989,0.463071,96,3e-06,1e-06,,RF_MISMATCH; missing: RF_VERIFIED
+0-gddr5-test-functional,PIM_DEVICE_BITSIMD_V,gddr5,test-functional,0,0.07448111800022161,True,upstream integer/floating-point functional checks,False,12,480,24091000004.43885,24000000212.711136,6000000,1.506779,0.551483,"PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=int8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=uint8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=int16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=uint16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul_scalar dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul_scalar dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=abs dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=fp32
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=abs dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=abs dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=abs dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=fp8",
+0-hbm2-brightness-8x8,PIM_DEVICE_BITSIMD_V,hbm2,brightness,0,0.03370999799972196,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.006598,0.216382,768,3e-06,0.0,,
+0-hbm2-histogram-8x8,PIM_DEVICE_BITSIMD_V,hbm2,histogram,0,0.033787805999963894,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.414102,11.729448,192,1e-06,0.0,,
+0-hbm2-image-downsampling-8x8,PIM_DEVICE_BITSIMD_V,hbm2,image-downsampling,0,0.017180933999952686,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.006362,0.121273,240,1e-06,0.0,,
+0-hbm2-brightness-12x8,PIM_DEVICE_BITSIMD_V,hbm2,brightness,0,0.03358440600004542,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.006598,0.217183,1152,4e-06,0.0,,
+0-hbm2-histogram-12x8,PIM_DEVICE_BITSIMD_V,hbm2,histogram,0,0.03375373499966372,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.414685,11.753483,288,1e-06,0.0,,
+0-hbm2-image-downsampling-12x8,PIM_DEVICE_BITSIMD_V,hbm2,image-downsampling,0,0.03361038599996391,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.006362,0.121345,400,1e-06,0.0,,
+0-hbm2-triangle-count-cycle,PIM_DEVICE_BITSIMD_V,hbm2,triangle-count,0,0.6679737410004236,True,upstream CPU reference plus independent known graph count,True,1,3,0.017321,0.544063,192,1e-06,0.0,,
+0-hbm2-triangle-count-four-triangles,PIM_DEVICE_BITSIMD_V,hbm2,triangle-count,0,0.6680700480001178,True,upstream CPU reference plus independent known graph count,True,1,3,0.017321,0.544095,224,1e-06,0.0,,
+0-hbm2-aes-oracle,PIM_DEVICE_BITSIMD_V,hbm2,aes,1,0.0662748240001747,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,4124,52.854128,1812.175609,128,0.0,0.0,,AES_ENCRYPT_MISMATCH; missing: AES_ENCRYPT_VERIFIED_OPENSSL; missing: AES_DECRYPT_VERIFIED; expected two AES statistics sections
+0-hbm2-kmeans-oracle,PIM_DEVICE_BITSIMD_V,hbm2,kmeans,1,0.0337955779996264,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,27,0.086883,2.536022,224,1e-06,0.0,,KMEANS_MISMATCH; missing: KMEANS_VERIFIED
+0-hbm2-random-forest-oracle,PIM_DEVICE_BITSIMD_V,hbm2,random-forest,1,0.03422235400012141,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,8,0.013529,0.454718,96,0.0,0.0,,RF_MISMATCH; missing: RF_VERIFIED
+0-hbm2-test-functional,PIM_DEVICE_BITSIMD_V,hbm2,test-functional,0,0.08356797299984464,True,upstream integer/floating-point functional checks,False,12,480,24091000003.743645,24000000214.251865,6000000,0.13534600000000002,0.017866,"PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=int8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=uint8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=int16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=uint16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul_scalar dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul_scalar dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=popcount dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=abs dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=fp32
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=abs dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=abs dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=abs dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=add_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=sub_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=mul_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=div_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=gt_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=lt_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=eq_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=min_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=max_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V cmd=scaled_add dataType=fp8",
+1-ddr4-brightness-8x8,PIM_DEVICE_BITSIMD_V_AP,ddr4,brightness,0,0.01724063199981174,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.006781,0.658853,768,2.8e-05,8e-06,,
+1-ddr4-histogram-8x8,PIM_DEVICE_BITSIMD_V_AP,ddr4,histogram,0,0.03346972700001061,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.424761,35.610235,192,7e-06,2e-06,,
+1-ddr4-image-downsampling-8x8,PIM_DEVICE_BITSIMD_V_AP,ddr4,image-downsampling,0,0.03397764900000766,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.006353,0.370164,240,9e-06,2e-06,,
+1-ddr4-brightness-12x8,PIM_DEVICE_BITSIMD_V_AP,ddr4,brightness,0,0.03390258600029483,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.006781,0.659973,1152,4.2e-05,1.1e-05,,
+1-ddr4-histogram-12x8,PIM_DEVICE_BITSIMD_V_AP,ddr4,histogram,0,0.03415536400007113,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.425345,35.640579,288,1e-05,3e-06,,
+1-ddr4-image-downsampling-12x8,PIM_DEVICE_BITSIMD_V_AP,ddr4,image-downsampling,0,0.034073481000632455,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.006353,0.370255,400,1.5e-05,4e-06,,
+1-ddr4-triangle-count-cycle,PIM_DEVICE_BITSIMD_V_AP,ddr4,triangle-count,0,0.6688596340000004,True,upstream CPU reference plus independent known graph count,True,1,3,0.017582,1.66267,192,7e-06,2e-06,,
+1-ddr4-triangle-count-four-triangles,PIM_DEVICE_BITSIMD_V_AP,ddr4,triangle-count,0,0.6685709649991622,True,upstream CPU reference plus independent known graph count,True,1,3,0.017582,1.662725,224,8e-06,2e-06,,
+1-ddr4-aes-oracle,PIM_DEVICE_BITSIMD_V_AP,ddr4,aes,1,0.11616939200030174,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,4124,52.906584,5539.868752,128,5e-06,1e-06,,AES_ENCRYPT_MISMATCH; missing: AES_ENCRYPT_VERIFIED_OPENSSL; missing: AES_DECRYPT_VERIFIED; expected two AES statistics sections
+1-ddr4-kmeans-oracle,PIM_DEVICE_BITSIMD_V_AP,ddr4,kmeans,1,0.017233276999832015,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,27,0.087906,7.749602,224,8e-06,2e-06,,KMEANS_MISMATCH; missing: KMEANS_VERIFIED
+1-ddr4-random-forest-oracle,PIM_DEVICE_BITSIMD_V_AP,ddr4,random-forest,1,0.033242505000089295,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,8,0.013793,1.390086,96,3e-06,1e-06,,RF_MISMATCH; missing: RF_VERIFIED
+1-ddr4-test-functional,PIM_DEVICE_BITSIMD_V_AP,ddr4,test-functional,0,0.0745065210003304,True,upstream integer/floating-point functional checks,False,12,480,24090000003.971725,24000000649.962234,6000000,1.506779,0.405027,"PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=int8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=int16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=uint16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=abs dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=fp32
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=abs dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=abs dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=abs dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=fp8",
+1-lpddr4-brightness-8x8,PIM_DEVICE_BITSIMD_V_AP,lpddr4,brightness,0,0.017609124000045995,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.006066,0.460193,768,2.8e-05,6e-06,,
+1-lpddr4-histogram-8x8,PIM_DEVICE_BITSIMD_V_AP,lpddr4,histogram,0,0.03352394400008052,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.387206,24.860481,192,7e-06,2e-06,,
+1-lpddr4-image-downsampling-8x8,PIM_DEVICE_BITSIMD_V_AP,lpddr4,image-downsampling,0,0.03366187000028731,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.005412,0.25783,240,9e-06,2e-06,,
+1-lpddr4-brightness-12x8,PIM_DEVICE_BITSIMD_V_AP,lpddr4,brightness,0,0.03379373900042992,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.006066,0.461669,1152,4.2e-05,9e-06,,
+1-lpddr4-histogram-12x8,PIM_DEVICE_BITSIMD_V_AP,lpddr4,histogram,0,0.03388513499976398,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.38779,24.900383,288,1e-05,2e-06,,
+1-lpddr4-image-downsampling-12x8,PIM_DEVICE_BITSIMD_V_AP,lpddr4,image-downsampling,0,0.03373378399919602,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.005412,0.25795,400,1.5e-05,3e-06,,
+1-lpddr4-triangle-count-cycle,PIM_DEVICE_BITSIMD_V_AP,lpddr4,triangle-count,0,0.6678829379998206,True,upstream CPU reference plus independent known graph count,True,1,3,0.015177,1.15794,192,7e-06,2e-06,,
+1-lpddr4-triangle-count-four-triangles,PIM_DEVICE_BITSIMD_V_AP,lpddr4,triangle-count,0,0.6681460459994923,True,upstream CPU reference plus independent known graph count,True,1,3,0.015177,1.158013,224,8e-06,2e-06,,
+1-lpddr4-aes-oracle,PIM_DEVICE_BITSIMD_V_AP,lpddr4,aes,1,0.11616225699981442,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,4124,45.304826,3857.321414,128,5e-06,1e-06,,AES_ENCRYPT_MISMATCH; missing: AES_ENCRYPT_VERIFIED_OPENSSL; missing: AES_DECRYPT_VERIFIED; expected two AES statistics sections
+1-lpddr4-kmeans-oracle,PIM_DEVICE_BITSIMD_V_AP,lpddr4,kmeans,1,0.0337557859993467,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,27,0.076159,5.396638,224,8e-06,2e-06,,KMEANS_MISMATCH; missing: KMEANS_VERIFIED
+1-lpddr4-random-forest-oracle,PIM_DEVICE_BITSIMD_V_AP,lpddr4,random-forest,1,0.017030946999511798,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,8,0.012099,0.967985,96,3e-06,1e-06,,RF_MISMATCH; missing: RF_VERIFIED
+1-lpddr4-test-functional,PIM_DEVICE_BITSIMD_V_AP,lpddr4,test-functional,0,0.07482479499958572,True,upstream integer/floating-point functional checks,False,12,480,24090000003.1415,24000000466.729137,6000000,1.506779,0.33993,"PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=int8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=int16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=uint16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=abs dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=fp32
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=abs dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=abs dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=abs dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=fp8",
+1-gddr5-brightness-8x8,PIM_DEVICE_BITSIMD_V_AP,gddr5,brightness,0,0.03395115100011026,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.007261,0.219958,768,2.8e-05,1e-05,,
+1-gddr5-histogram-8x8,PIM_DEVICE_BITSIMD_V_AP,gddr5,histogram,0,0.06605768500048725,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.445556,11.940988,192,7e-06,3e-06,,
+1-gddr5-image-downsampling-8x8,PIM_DEVICE_BITSIMD_V_AP,gddr5,image-downsampling,0,0.033729595000295376,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.007149,0.124254,240,9e-06,3e-06,,
+1-gddr5-brightness-12x8,PIM_DEVICE_BITSIMD_V_AP,gddr5,brightness,0,0.03392323700063571,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.007261,0.220551,1152,4.2e-05,1.5e-05,,
+1-gddr5-histogram-12x8,PIM_DEVICE_BITSIMD_V_AP,gddr5,histogram,0,0.06603203000031499,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.446139,11.957182,288,1e-05,4e-06,,
+1-gddr5-image-downsampling-12x8,PIM_DEVICE_BITSIMD_V_AP,gddr5,image-downsampling,0,0.03385664300003555,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.007149,0.124302,400,1.5e-05,5e-06,,
+1-gddr5-triangle-count-cycle,PIM_DEVICE_BITSIMD_V_AP,gddr5,triangle-count,0,0.6684587790005025,True,upstream CPU reference plus independent known graph count,True,1,3,0.019529,0.554487,192,7e-06,3e-06,,
+1-gddr5-triangle-count-four-triangles,PIM_DEVICE_BITSIMD_V_AP,gddr5,triangle-count,0,0.718375802999617,True,upstream CPU reference plus independent known graph count,True,1,3,0.019529,0.554516,224,8e-06,3e-06,,
+1-gddr5-aes-oracle,PIM_DEVICE_BITSIMD_V_AP,gddr5,aes,1,0.06635236100009934,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,4124,59.231558,1845.454703,128,5e-06,2e-06,,AES_ENCRYPT_MISMATCH; missing: AES_ENCRYPT_VERIFIED_OPENSSL; missing: AES_DECRYPT_VERIFIED; expected two AES statistics sections
+1-gddr5-kmeans-oracle,PIM_DEVICE_BITSIMD_V_AP,gddr5,kmeans,1,0.0341737729995657,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,27,0.09729,2.58609,224,8e-06,3e-06,,KMEANS_MISMATCH; missing: KMEANS_VERIFIED
+1-gddr5-random-forest-oracle,PIM_DEVICE_BITSIMD_V_AP,gddr5,random-forest,1,0.017939358999683463,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,8,0.015074,0.463108,96,3e-06,1e-06,,RF_MISMATCH; missing: RF_VERIFIED
+1-gddr5-test-functional,PIM_DEVICE_BITSIMD_V_AP,gddr5,test-functional,0,0.07503654299944174,True,upstream integer/floating-point functional checks,False,12,480,24090000004.625797,24000000219.65824,6000000,1.506779,0.551483,"PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=int8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=int16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=uint16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=abs dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=fp32
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=abs dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=abs dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=abs dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=fp8",
+1-hbm2-brightness-8x8,PIM_DEVICE_BITSIMD_V_AP,hbm2,brightness,0,0.018051347999971767,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.006662,0.216567,768,3e-06,0.0,,
+1-hbm2-histogram-8x8,PIM_DEVICE_BITSIMD_V_AP,hbm2,histogram,0,0.0663511369994012,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.414102,11.729448,192,1e-06,0.0,,
+1-hbm2-image-downsampling-8x8,PIM_DEVICE_BITSIMD_V_AP,hbm2,image-downsampling,0,0.03429103599955852,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.006362,0.121273,240,1e-06,0.0,,
+1-hbm2-brightness-12x8,PIM_DEVICE_BITSIMD_V_AP,hbm2,brightness,0,0.018162800999562023,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.006662,0.217456,1152,4e-06,0.0,,
+1-hbm2-histogram-12x8,PIM_DEVICE_BITSIMD_V_AP,hbm2,histogram,0,0.033352243999615894,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.414685,11.753483,288,1e-06,0.0,,
+1-hbm2-image-downsampling-12x8,PIM_DEVICE_BITSIMD_V_AP,hbm2,image-downsampling,0,0.033460749000369105,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.006362,0.121345,400,1e-06,0.0,,
+1-hbm2-triangle-count-cycle,PIM_DEVICE_BITSIMD_V_AP,hbm2,triangle-count,0,0.6680445740003051,True,upstream CPU reference plus independent known graph count,True,1,3,0.017519,0.544157,192,1e-06,0.0,,
+1-hbm2-triangle-count-four-triangles,PIM_DEVICE_BITSIMD_V_AP,hbm2,triangle-count,0,0.6682745130001422,True,upstream CPU reference plus independent known graph count,True,1,3,0.017519,0.544201,224,1e-06,0.0,,
+1-hbm2-aes-oracle,PIM_DEVICE_BITSIMD_V_AP,hbm2,aes,1,0.06609617899994191,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,4124,52.876232,1812.179794,128,0.0,0.0,,AES_ENCRYPT_MISMATCH; missing: AES_ENCRYPT_VERIFIED_OPENSSL; missing: AES_DECRYPT_VERIFIED; expected two AES statistics sections
+1-hbm2-kmeans-oracle,PIM_DEVICE_BITSIMD_V_AP,hbm2,kmeans,1,0.03354157500052679,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,27,0.087467,2.536166,224,1e-06,0.0,,KMEANS_MISMATCH; missing: KMEANS_VERIFIED
+1-hbm2-random-forest-oracle,PIM_DEVICE_BITSIMD_V_AP,hbm2,random-forest,1,0.017460649999520683,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,8,0.013657,0.454742,96,0.0,0.0,,RF_MISMATCH; missing: RF_VERIFIED
+1-hbm2-test-functional,PIM_DEVICE_BITSIMD_V_AP,hbm2,test-functional,0,0.07447381199926895,True,upstream integer/floating-point functional checks,False,12,480,24090000003.931488,24000000222.180218,6000000,0.13534600000000002,0.017866,"PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=int8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=int16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=uint16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=int64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=popcount dataType=uint64
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=abs dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max_scalar dataType=fp32
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=fp32
+PIM-Warning: Perf energy model for FP reduction sum on bit-serial PIM is not available yet.
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=abs dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max_scalar dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=fp16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=abs dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max_scalar dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=bf16
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=abs dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=add_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=sub_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=mul_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=div_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=gt_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=lt_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=eq_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=min_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=max_scalar dataType=fp8
+PIM-Warning: Unimplemented bit-serial runtime estimation for device=PIM_DEVICE_BITSIMD_V_AP cmd=scaled_add dataType=fp8",
+2-ddr4-brightness-8x8,PIM_DEVICE_FULCRUM,ddr4,brightness,0,0.0173184780005613,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.000282,0.030769,768,2.8e-05,8e-06,,
+2-ddr4-histogram-8x8,PIM_DEVICE_FULCRUM,ddr4,histogram,0,0.033798731000388216,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.108006,11.89044,192,7e-06,2e-06,,
+2-ddr4-image-downsampling-8x8,PIM_DEVICE_FULCRUM,ddr4,image-downsampling,0,0.03351259000010032,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.000795,0.087178,240,9e-06,2e-06,,
+2-ddr4-brightness-12x8,PIM_DEVICE_FULCRUM,ddr4,brightness,0,0.017531210000015562,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.000282,0.030769,1152,4.2e-05,1.1e-05,,
+2-ddr4-histogram-12x8,PIM_DEVICE_FULCRUM,ddr4,histogram,0,0.033672859000034805,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.108006,11.89044,288,1e-05,3e-06,,
+2-ddr4-image-downsampling-12x8,PIM_DEVICE_FULCRUM,ddr4,image-downsampling,0,0.03364914499979932,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.000795,0.087178,400,1.5e-05,4e-06,,
+2-ddr4-triangle-count-cycle,PIM_DEVICE_FULCRUM,ddr4,triangle-count,0,0.6678563890000078,True,upstream CPU reference plus independent known graph count,True,1,3,0.000302,0.030877,192,7e-06,2e-06,,
+2-ddr4-triangle-count-four-triangles,PIM_DEVICE_FULCRUM,ddr4,triangle-count,0,0.668233194000095,True,upstream CPU reference plus independent known graph count,True,1,3,0.000302,0.030877,224,8e-06,2e-06,,
+2-ddr4-aes-oracle,PIM_DEVICE_FULCRUM,ddr4,aes,1,0.11632124600055249,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,3900,0.417923,45.886413,1920,7e-05,1.9e-05,,AES_ENCRYPT_MISMATCH; missing: AES_ENCRYPT_VERIFIED_OPENSSL; missing: AES_DECRYPT_VERIFIED; expected two AES statistics sections
+2-ddr4-kmeans-oracle,PIM_DEVICE_FULCRUM,ddr4,kmeans,1,0.03451500200026203,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,27,0.00269,0.292904,224,8e-06,2e-06,,KMEANS_MISMATCH; missing: KMEANS_VERIFIED
+2-ddr4-random-forest-oracle,PIM_DEVICE_FULCRUM,ddr4,random-forest,1,0.0337525340000866,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,8,0.001077,0.117948,96,3e-06,1e-06,,RF_MISMATCH; missing: RF_VERIFIED
+2-ddr4-test-functional,PIM_DEVICE_FULCRUM,ddr4,test-functional,0,0.07339689000036742,True,upstream integer/floating-point functional checks,False,12,480,0.052717,4.8001450000000006,6000000,1.506779,0.405027,"PIM-Warning: Perf energy model is not precise for PIM command rotate_elem_r
+PIM-Warning: Perf energy model is not precise for PIM command rotate_elem_l
+PIM-Warning: Perf energy model is not precise for PIM command shift_elem_r
+PIM-Warning: Perf energy model is not precise for PIM command shift_elem_l",
+2-lpddr4-brightness-8x8,PIM_DEVICE_FULCRUM,lpddr4,brightness,0,0.017526284999803465,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.000236,0.021423,768,2.8e-05,6e-06,,
+2-lpddr4-histogram-8x8,PIM_DEVICE_FULCRUM,lpddr4,histogram,0,0.0342954469997494,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.090472,8.301313,192,7e-06,2e-06,,
+2-lpddr4-image-downsampling-8x8,PIM_DEVICE_FULCRUM,lpddr4,image-downsampling,0,0.033929023000382585,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.000665,0.060696,240,9e-06,2e-06,,
+2-lpddr4-brightness-12x8,PIM_DEVICE_FULCRUM,lpddr4,brightness,0,0.033645927000179654,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.000236,0.021423,1152,4.2e-05,9e-06,,
+2-lpddr4-histogram-12x8,PIM_DEVICE_FULCRUM,lpddr4,histogram,0,0.06608941400008916,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.090472,8.301313,288,1e-05,2e-06,,
+2-lpddr4-image-downsampling-12x8,PIM_DEVICE_FULCRUM,lpddr4,image-downsampling,0,0.017704767999930482,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.000665,0.060696,400,1.5e-05,3e-06,,
+2-lpddr4-triangle-count-cycle,PIM_DEVICE_FULCRUM,lpddr4,triangle-count,0,0.6679386519999753,True,upstream CPU reference plus independent known graph count,True,1,3,0.000256,0.02153,192,7e-06,2e-06,,
+2-lpddr4-triangle-count-four-triangles,PIM_DEVICE_FULCRUM,lpddr4,triangle-count,0,0.7175857369993537,True,upstream CPU reference plus independent known graph count,True,1,3,0.000256,0.02153,224,8e-06,2e-06,,
+2-lpddr4-aes-oracle,PIM_DEVICE_FULCRUM,lpddr4,aes,1,0.06610864399954153,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,3900,0.349828,31.947458,1920,7e-05,1.6e-05,,AES_ENCRYPT_MISMATCH; missing: AES_ENCRYPT_VERIFIED_OPENSSL; missing: AES_DECRYPT_VERIFIED; expected two AES statistics sections
+2-lpddr4-kmeans-oracle,PIM_DEVICE_FULCRUM,lpddr4,kmeans,1,0.03441985400058911,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,27,0.002256,0.204109,224,8e-06,2e-06,,KMEANS_MISMATCH; missing: KMEANS_VERIFIED
+2-lpddr4-random-forest-oracle,PIM_DEVICE_FULCRUM,lpddr4,random-forest,1,0.03356781000002229,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,8,0.000902,0.082119,96,3e-06,1e-06,,RF_MISMATCH; missing: RF_VERIFIED
+2-lpddr4-test-functional,PIM_DEVICE_FULCRUM,lpddr4,test-functional,0,0.07367096100006165,True,upstream integer/floating-point functional checks,False,12,480,0.04612600000000001,3.3793209999999996,6000000,1.506779,0.33993,"PIM-Warning: Perf energy model is not precise for PIM command rotate_elem_r
+PIM-Warning: Perf energy model is not precise for PIM command rotate_elem_l
+PIM-Warning: Perf energy model is not precise for PIM command shift_elem_r
+PIM-Warning: Perf energy model is not precise for PIM command shift_elem_l",
+2-gddr5-brightness-8x8,PIM_DEVICE_FULCRUM,gddr5,brightness,0,0.01746115900004952,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.000322,0.010249,768,2.8e-05,1e-05,,
+2-gddr5-histogram-8x8,PIM_DEVICE_FULCRUM,gddr5,histogram,0,0.03382651199990505,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.123535,4.010473,192,7e-06,3e-06,,
+2-gddr5-image-downsampling-8x8,PIM_DEVICE_FULCRUM,gddr5,image-downsampling,0,0.017309898999883444,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.000909,0.029036,240,9e-06,3e-06,,
+2-gddr5-brightness-12x8,PIM_DEVICE_FULCRUM,gddr5,brightness,0,0.03332682600012049,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.000322,0.010249,1152,4.2e-05,1.5e-05,,
+2-gddr5-histogram-12x8,PIM_DEVICE_FULCRUM,gddr5,histogram,0,0.03360114999941288,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.123535,4.010473,288,1e-05,4e-06,,
+2-gddr5-image-downsampling-12x8,PIM_DEVICE_FULCRUM,gddr5,image-downsampling,0,0.03330171300058282,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.000909,0.029036,400,1.5e-05,5e-06,,
+2-gddr5-triangle-count-cycle,PIM_DEVICE_FULCRUM,gddr5,triangle-count,0,0.6676566529995398,True,upstream CPU reference plus independent known graph count,True,1,3,0.000342,0.010358,192,7e-06,3e-06,,
+2-gddr5-triangle-count-four-triangles,PIM_DEVICE_FULCRUM,gddr5,triangle-count,0,0.6680118939993918,True,upstream CPU reference plus independent known graph count,True,1,3,0.000342,0.010358,224,8e-06,3e-06,,
+2-gddr5-aes-oracle,PIM_DEVICE_FULCRUM,gddr5,aes,1,0.06594674799998756,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,3900,0.478232,15.28299,1920,7e-05,2.6e-05,,AES_ENCRYPT_MISMATCH; missing: AES_ENCRYPT_VERIFIED_OPENSSL; missing: AES_DECRYPT_VERIFIED; expected two AES statistics sections
+2-gddr5-kmeans-oracle,PIM_DEVICE_FULCRUM,gddr5,kmeans,1,0.0334783440002866,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,27,0.003074,0.097958,224,8e-06,3e-06,,KMEANS_MISMATCH; missing: KMEANS_VERIFIED
+2-gddr5-random-forest-oracle,PIM_DEVICE_FULCRUM,gddr5,random-forest,1,0.033944656000130635,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,8,0.001232,0.039285,96,3e-06,1e-06,,RF_MISMATCH; missing: RF_VERIFIED
+2-gddr5-test-functional,PIM_DEVICE_FULCRUM,gddr5,test-functional,0,0.07651382700078102,True,upstream integer/floating-point functional checks,False,12,480,0.05792100000000001,1.6811150000000001,6000000,1.506779,0.551483,"PIM-Warning: Perf energy model is not precise for PIM command rotate_elem_r
+PIM-Warning: Perf energy model is not precise for PIM command rotate_elem_l
+PIM-Warning: Perf energy model is not precise for PIM command shift_elem_r
+PIM-Warning: Perf energy model is not precise for PIM command shift_elem_l",
+2-hbm2-brightness-8x8,PIM_DEVICE_FULCRUM,hbm2,brightness,0,0.017266173000280105,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.000284,0.010065,768,3e-06,0.0,,
+2-hbm2-histogram-8x8,PIM_DEVICE_FULCRUM,hbm2,histogram,0,0.03355895499953476,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.108881,3.939939,192,1e-06,0.0,,
+2-hbm2-image-downsampling-8x8,PIM_DEVICE_FULCRUM,hbm2,image-downsampling,0,0.0336733029998868,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.000801,0.028516,240,1e-06,0.0,,
+2-hbm2-brightness-12x8,PIM_DEVICE_FULCRUM,hbm2,brightness,0,0.017773253999621375,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.000284,0.010065,1152,4e-06,0.0,,
+2-hbm2-histogram-12x8,PIM_DEVICE_FULCRUM,hbm2,histogram,0,0.03339080699970509,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.108881,3.939939,288,1e-06,0.0,,
+2-hbm2-image-downsampling-12x8,PIM_DEVICE_FULCRUM,hbm2,image-downsampling,0,0.03358328600006644,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.000801,0.028516,400,1e-06,0.0,,
+2-hbm2-triangle-count-cycle,PIM_DEVICE_FULCRUM,hbm2,triangle-count,0,0.6682759400000577,True,upstream CPU reference plus independent known graph count,True,1,3,0.000304,0.01017,192,1e-06,0.0,,
+2-hbm2-triangle-count-four-triangles,PIM_DEVICE_FULCRUM,hbm2,triangle-count,0,0.6683733649997521,True,upstream CPU reference plus independent known graph count,True,1,3,0.000304,0.01017,224,1e-06,0.0,,
+2-hbm2-aes-oracle,PIM_DEVICE_FULCRUM,hbm2,aes,1,0.065595516999565,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,3900,0.421323,15.009419,1920,6e-06,1e-06,,AES_ENCRYPT_MISMATCH; missing: AES_ENCRYPT_VERIFIED_OPENSSL; missing: AES_DECRYPT_VERIFIED; expected two AES statistics sections
+2-hbm2-kmeans-oracle,PIM_DEVICE_FULCRUM,hbm2,kmeans,1,0.017134907999206916,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,27,0.002712,0.096209,224,1e-06,0.0,,KMEANS_MISMATCH; missing: KMEANS_VERIFIED
+2-hbm2-random-forest-oracle,PIM_DEVICE_FULCRUM,hbm2,random-forest,1,0.03375672000038321,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,8,0.001086,0.038581,96,0.0,0.0,,RF_MISMATCH; missing: RF_VERIFIED
+2-hbm2-test-functional,PIM_DEVICE_FULCRUM,hbm2,test-functional,0,0.07876661899990722,True,upstream integer/floating-point functional checks,False,12,480,0.05218500000000001,1.6526699999999999,6000000,0.13534600000000002,0.017866,"PIM-Warning: Perf energy model is not precise for PIM command rotate_elem_r
+PIM-Warning: Perf energy model is not precise for PIM command rotate_elem_l
+PIM-Warning: Perf energy model is not precise for PIM command shift_elem_r
+PIM-Warning: Perf energy model is not precise for PIM command shift_elem_l",
+3-ddr4-brightness-8x8,PIM_DEVICE_BANK_LEVEL,ddr4,brightness,0,0.0341605180001352,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.000454,0.003062,768,2.8e-05,8e-06,,
+3-ddr4-histogram-8x8,PIM_DEVICE_BANK_LEVEL,ddr4,histogram,0,0.03417108400026336,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.151564,1.119464,192,7e-06,2e-06,,
+3-ddr4-image-downsampling-8x8,PIM_DEVICE_BANK_LEVEL,ddr4,image-downsampling,0,0.03351579100035451,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.000845,0.005779,240,9e-06,2e-06,,
+3-ddr4-brightness-12x8,PIM_DEVICE_BANK_LEVEL,ddr4,brightness,0,0.03415577499981737,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.000455,0.003062,1152,4.2e-05,1.1e-05,,
+3-ddr4-histogram-12x8,PIM_DEVICE_BANK_LEVEL,ddr4,histogram,0,0.03350614000009955,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.151564,1.119464,288,1e-05,3e-06,,
+3-ddr4-image-downsampling-12x8,PIM_DEVICE_BANK_LEVEL,ddr4,image-downsampling,0,0.03366899899992859,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.000845,0.005779,400,1.5e-05,4e-06,,
+3-ddr4-triangle-count-cycle,PIM_DEVICE_BANK_LEVEL,ddr4,triangle-count,0,0.6676877840000088,True,upstream CPU reference plus independent known graph count,True,1,3,0.000299,0.002138,192,7e-06,2e-06,,
+3-ddr4-triangle-count-four-triangles,PIM_DEVICE_BANK_LEVEL,ddr4,triangle-count,0,0.6678515069997957,True,upstream CPU reference plus independent known graph count,True,1,3,0.000299,0.002138,224,8e-06,2e-06,,
+3-ddr4-aes-oracle,PIM_DEVICE_BANK_LEVEL,ddr4,aes,1,0.06626849999975093,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,4124,0.485426,3.266831,128,5e-06,1e-06,,AES_ENCRYPT_MISMATCH; missing: AES_ENCRYPT_VERIFIED_OPENSSL; missing: AES_DECRYPT_VERIFIED; expected two AES statistics sections
+3-ddr4-kmeans-oracle,PIM_DEVICE_BANK_LEVEL,ddr4,kmeans,1,0.017403709000063827,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,27,0.002858,0.019973,224,8e-06,2e-06,,KMEANS_MISMATCH; missing: KMEANS_VERIFIED
+3-ddr4-random-forest-oracle,PIM_DEVICE_BANK_LEVEL,ddr4,random-forest,1,0.033684447999803524,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,8,0.001158,0.007824,96,3e-06,1e-06,,RF_MISMATCH; missing: RF_VERIFIED
+3-ddr4-test-functional,PIM_DEVICE_BANK_LEVEL,ddr4,test-functional,0,0.07468744600009813,True,upstream integer/floating-point functional checks,False,12,480,0.08278800000000001,0.516561,6000000,1.506779,0.405027,"PIM-Warning: Perf energy model is not precise for PIM command rotate_elem_r
+PIM-Warning: Perf energy model is not precise for PIM command rotate_elem_l
+PIM-Warning: Perf energy model is not precise for PIM command shift_elem_r
+PIM-Warning: Perf energy model is not precise for PIM command shift_elem_l",
+3-lpddr4-brightness-8x8,PIM_DEVICE_BANK_LEVEL,lpddr4,brightness,0,0.01744289399994159,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.000383,0.002139,768,2.8e-05,6e-06,,
+3-lpddr4-histogram-8x8,PIM_DEVICE_BANK_LEVEL,lpddr4,histogram,0,0.03354641600071773,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.127956,0.804752,192,7e-06,2e-06,,
+3-lpddr4-image-downsampling-8x8,PIM_DEVICE_BANK_LEVEL,lpddr4,image-downsampling,0,0.03337796600044385,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.000714,0.004038,240,9e-06,2e-06,,
+3-lpddr4-brightness-12x8,PIM_DEVICE_BANK_LEVEL,lpddr4,brightness,0,0.033621071000197844,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.000384,0.002139,1152,4.2e-05,9e-06,,
+3-lpddr4-histogram-12x8,PIM_DEVICE_BANK_LEVEL,lpddr4,histogram,0,0.06571196500044607,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.127956,0.804752,288,1e-05,2e-06,,
+3-lpddr4-image-downsampling-12x8,PIM_DEVICE_BANK_LEVEL,lpddr4,image-downsampling,0,0.03342997799973091,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.000714,0.004038,400,1.5e-05,3e-06,,
+3-lpddr4-triangle-count-cycle,PIM_DEVICE_BANK_LEVEL,lpddr4,triangle-count,0,0.668064291000519,True,upstream CPU reference plus independent known graph count,True,1,3,0.000251,0.001523,192,7e-06,2e-06,,
+3-lpddr4-triangle-count-four-triangles,PIM_DEVICE_BANK_LEVEL,lpddr4,triangle-count,0,0.6682961770002294,True,upstream CPU reference plus independent known graph count,True,1,3,0.000251,0.001523,224,8e-06,2e-06,,
+3-lpddr4-aes-oracle,PIM_DEVICE_BANK_LEVEL,lpddr4,aes,1,0.06601270099963585,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,4124,0.411538,2.282904,128,5e-06,1e-06,,AES_ENCRYPT_MISMATCH; missing: AES_ENCRYPT_VERIFIED_OPENSSL; missing: AES_DECRYPT_VERIFIED; expected two AES statistics sections
+3-lpddr4-kmeans-oracle,PIM_DEVICE_BANK_LEVEL,lpddr4,kmeans,1,0.034011154999461723,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,27,0.002409,0.014131,224,8e-06,2e-06,,KMEANS_MISMATCH; missing: KMEANS_VERIFIED
+3-lpddr4-random-forest-oracle,PIM_DEVICE_BANK_LEVEL,lpddr4,random-forest,1,0.01792757299972436,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,8,0.000979,0.005467,96,3e-06,1e-06,,RF_MISMATCH; missing: RF_VERIFIED
+3-lpddr4-test-functional,PIM_DEVICE_BANK_LEVEL,lpddr4,test-functional,0,0.07356408800023928,True,upstream integer/floating-point functional checks,False,12,480,0.064284,0.37852399999999997,6000000,1.506779,0.33993,"PIM-Warning: Perf energy model is not precise for PIM command rotate_elem_r
+PIM-Warning: Perf energy model is not precise for PIM command rotate_elem_l
+PIM-Warning: Perf energy model is not precise for PIM command shift_elem_r
+PIM-Warning: Perf energy model is not precise for PIM command shift_elem_l",
+3-gddr5-brightness-8x8,PIM_DEVICE_BANK_LEVEL,gddr5,brightness,0,0.01781671400021878,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.000493,0.001154,768,2.8e-05,1e-05,,
+3-gddr5-histogram-8x8,PIM_DEVICE_BANK_LEVEL,gddr5,histogram,0,0.033462336999946274,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.167383,0.468658,192,7e-06,3e-06,,
+3-gddr5-image-downsampling-8x8,PIM_DEVICE_BANK_LEVEL,gddr5,image-downsampling,0,0.01721475499925873,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.000928,0.002178,240,9e-06,3e-06,,
+3-gddr5-brightness-12x8,PIM_DEVICE_BANK_LEVEL,gddr5,brightness,0,0.033602675999645726,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.000493,0.001154,1152,4.2e-05,1.5e-05,,
+3-gddr5-histogram-12x8,PIM_DEVICE_BANK_LEVEL,gddr5,histogram,0,0.03389602700008254,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.167383,0.468658,288,1e-05,4e-06,,
+3-gddr5-image-downsampling-12x8,PIM_DEVICE_BANK_LEVEL,gddr5,image-downsampling,0,0.017166652999549115,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.000928,0.002178,400,1.5e-05,5e-06,,
+3-gddr5-triangle-count-cycle,PIM_DEVICE_BANK_LEVEL,gddr5,triangle-count,0,0.6678334230000473,True,upstream CPU reference plus independent known graph count,True,1,3,0.000327,0.000867,192,7e-06,3e-06,,
+3-gddr5-triangle-count-four-triangles,PIM_DEVICE_BANK_LEVEL,gddr5,triangle-count,0,0.668557619999774,True,upstream CPU reference plus independent known graph count,True,1,3,0.000327,0.000867,224,8e-06,3e-06,,
+3-gddr5-aes-oracle,PIM_DEVICE_BANK_LEVEL,gddr5,aes,1,0.06612556900017807,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,4124,0.527291,1.231359,128,5e-06,2e-06,,AES_ENCRYPT_MISMATCH; missing: AES_ENCRYPT_VERIFIED_OPENSSL; missing: AES_DECRYPT_VERIFIED; expected two AES statistics sections
+3-gddr5-kmeans-oracle,PIM_DEVICE_BANK_LEVEL,gddr5,kmeans,1,0.03389734499978658,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,27,0.003117,0.007892,224,8e-06,3e-06,,KMEANS_MISMATCH; missing: KMEANS_VERIFIED
+3-gddr5-random-forest-oracle,PIM_DEVICE_BANK_LEVEL,gddr5,random-forest,1,0.03414861100009148,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,8,0.00126,0.002948,96,3e-06,1e-06,,RF_MISMATCH; missing: RF_VERIFIED
+3-gddr5-test-functional,PIM_DEVICE_BANK_LEVEL,gddr5,test-functional,0,0.07790733900037594,True,upstream integer/floating-point functional checks,False,12,480,0.07094,0.25396799999999997,6000000,1.506779,0.551483,"PIM-Warning: Perf energy model is not precise for PIM command rotate_elem_r
+PIM-Warning: Perf energy model is not precise for PIM command rotate_elem_l
+PIM-Warning: Perf energy model is not precise for PIM command shift_elem_r
+PIM-Warning: Perf energy model is not precise for PIM command shift_elem_l",
+3-hbm2-brightness-8x8,PIM_DEVICE_BANK_LEVEL,hbm2,brightness,0,0.01746956199986016,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.000449,0.001153,768,3e-06,0.0,,
+3-hbm2-histogram-8x8,PIM_DEVICE_BANK_LEVEL,hbm2,histogram,0,0.03343285200026003,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.15097,0.467243,192,1e-06,0.0,,
+3-hbm2-image-downsampling-8x8,PIM_DEVICE_BANK_LEVEL,hbm2,image-downsampling,0,0.03347582400056126,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.00084,0.002184,240,1e-06,0.0,,
+3-hbm2-brightness-12x8,PIM_DEVICE_BANK_LEVEL,hbm2,brightness,0,0.01789759600069374,True,upstream CPU reference with deterministic BMP fixture,True,1,3,0.000449,0.001154,1152,4e-06,0.0,,
+3-hbm2-histogram-12x8,PIM_DEVICE_BANK_LEVEL,hbm2,histogram,0,0.0341412110001329,True,upstream CPU reference with deterministic BMP fixture,True,1,1536,0.15097,0.467243,288,1e-06,0.0,,
+3-hbm2-image-downsampling-12x8,PIM_DEVICE_BANK_LEVEL,hbm2,image-downsampling,0,0.03345191100015654,True,upstream CPU reference with deterministic BMP fixture,True,1,7,0.00084,0.002184,400,1e-06,0.0,,
+3-hbm2-triangle-count-cycle,PIM_DEVICE_BANK_LEVEL,hbm2,triangle-count,0,0.6685355279996656,True,upstream CPU reference plus independent known graph count,True,1,3,0.000296,0.000866,192,1e-06,0.0,,
+3-hbm2-triangle-count-four-triangles,PIM_DEVICE_BANK_LEVEL,hbm2,triangle-count,0,0.6684730879997005,True,upstream CPU reference plus independent known graph count,True,1,3,0.000296,0.000866,224,1e-06,0.0,,
+3-hbm2-aes-oracle,PIM_DEVICE_BANK_LEVEL,hbm2,aes,1,0.06640917799995805,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,4124,0.481016,1.235818,128,0.0,0.0,,AES_ENCRYPT_MISMATCH; missing: AES_ENCRYPT_VERIFIED_OPENSSL; missing: AES_DECRYPT_VERIFIED; expected two AES statistics sections
+3-hbm2-kmeans-oracle,PIM_DEVICE_BANK_LEVEL,hbm2,kmeans,1,0.01746546199956356,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,27,0.002828,0.007901,224,1e-06,0.0,,KMEANS_MISMATCH; missing: KMEANS_VERIFIED
+3-hbm2-random-forest-oracle,PIM_DEVICE_BANK_LEVEL,hbm2,random-forest,1,0.0175663859999986,False,external harness calling unchanged upstream kernel; independent known expected outputs,False,1,8,0.001147,0.002949,96,0.0,0.0,,RF_MISMATCH; missing: RF_VERIFIED
+3-hbm2-test-functional,PIM_DEVICE_BANK_LEVEL,hbm2,test-functional,0,0.07372266899983515,True,upstream integer/floating-point functional checks,False,12,480,0.070761,0.28581699999999993,6000000,0.13534600000000002,0.017866,"PIM-Warning: Perf energy model is not precise for PIM command rotate_elem_r
+PIM-Warning: Perf energy model is not precise for PIM command rotate_elem_l
+PIM-Warning: Perf energy model is not precise for PIM command shift_elem_r
+PIM-Warning: Perf energy model is not precise for PIM command shift_elem_l",

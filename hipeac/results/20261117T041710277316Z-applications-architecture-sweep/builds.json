@@ -1,0 +1,80 @@
+[
+  {
+    "command": [
+      "make",
+      "-C",
+      "libpimeval",
+      "clean"
+    ],
+    "exit_status": 0
+  },
+  {
+    "command": [
+      "make",
+      "-C",
+      "libpimeval",
+      "-j4"
+    ],
+    "exit_status": 0
+  },
+  {
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/relu/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0
+  },
+  {
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/pooling/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0
+  },
+  {
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/convolution/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0
+  },
+  {
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/linear-regression/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0
+  },
+  {
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/knn/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0
+  },
+  {
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/hdc/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0
+  }
+]

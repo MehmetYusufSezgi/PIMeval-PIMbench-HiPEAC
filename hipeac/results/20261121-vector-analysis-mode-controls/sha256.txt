@@ -1,0 +1,6 @@
+ca262a705949a7e60cc74a006111dceb061d859280ffda7598868027f3c9bf34  hipeac/results/20261121-vector-analysis-mode-controls/run.sh
+54a2ef8ba112b8f875f2076d57d310bd16b1c0c0684b840abcf862f5e31d5695  hipeac/results/20261121-vector-analysis-mode-controls/build.sh
+22ba3e95b5fd4c5e0dc935a1f3ab3148e90e57743221f17b3d0d53cea6476317  hipeac/results/20261121-vector-analysis-mode-controls/vector_model_driver.cpp
+f2f4ef2ec34da0b936efa9c6ef8610967f3ee2cdbf1fc6e3c1d7b2975f057b60  .hipeac-paper-scale/vector_model_driver.out
+e32034633e3b97c6cd46e3a3157ffcc7995db7a8652cfe0f165fb6c45891e841  .hipeac-paper-scale/PIMbench/vec-add/PIM/vec-add.out
+07a879cffed735ff659ca80e713287c1dbc46ff753e8312151ad0918d4d74300  .hipeac-paper-scale/PIMbench/prefix-sum/PIM/prefix-sum.out

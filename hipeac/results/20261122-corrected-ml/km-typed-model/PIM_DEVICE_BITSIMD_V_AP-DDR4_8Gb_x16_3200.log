@@ -1,0 +1,48 @@
+PIM-Warning: Running analysis only mode. Ignoring computation for fast performance and energy analysis.
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: .hipeac-paper-scale/configs/taco/DDR4_8Gb_x16_3200.ini
+PIM-Config: Memory Protocol: DDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BITSIMD_V_AP
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for bit-serial PIM
+PIM-Info: Created PIM device with 10240 cores of 8192 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 10240
+        Number of Rows per Core : 8192
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 46.620000
+                 Row Write (ns) : 46.620000
+                      tCCD (ns) : 2.520000
+Data Copy Stats:
+                                Host to Device : 23622320128 bytes
+                                Device to Host : 21474836480 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 45097156608 bytes     164.062500 ms Estimated Runtime     441.001390 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  abs.int32.v :         80       0.563472     313.691092      34.229274   43.69   42.36   13.95
+                                  add.int32.v :         40       0.377597     208.934716      25.695630   63.21   31.61    5.18
+                            broadcast.int32.v :         80       0.251597       4.768727       0.000000    0.00   94.87    5.13
+                          convert_type.bool.v :         40       0.123077      67.856005       0.000000    3.03   96.97    0.00
+                                   eq.int32.v :         40       0.262181     145.310118      36.946561   91.04    1.42    7.54
+                                  min.int32.v :         38       0.603863     334.353210      15.254149   75.10   18.78    6.12
+                                  mul.int32.v :         80      12.654029    7008.891769       1.531971   62.25   31.12    6.63
+                                redsum.bool.v :         40       0.189599      42.625427     125.950858    1.97    0.00   98.03
+                               redsum.int32.v :         80       1.092942     214.035026      50.166641   21.84    0.00   78.16
+                                  sub.int32.v :         80       0.755194     417.869432      25.695630   63.21   31.61    5.18
+                              TOTAL --------- :        598      16.873549    8758.335522       7.325145   40.97   36.64   22.39
+----------------------------------------
+Modeled points: 134217728, clusters: 20
+Model trace completed

@@ -1,0 +1,40 @@
+Running GEMM on PIM for matrix of row: 16384 column: 4096 and matrix of row: 4096 column: 16384
+PIM-Warning: Running analysis only mode. Ignoring computation for fast performance and energy analysis.
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: .hipeac-paper-scale/configs/taco/HBM2_8Gb_x128.ini
+PIM-Config: Memory Protocol: HBM
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_FULCRUM
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for Fulcrum
+PIM-Info: Created PIM device with 10240 cores of 8192 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_FULCRUM
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 10240
+        Number of Rows per Core : 8192
+        Number of Cols per Core : 8192
+                Typical Rank BW : 285.000000 GB/s
+                  Row Read (ns) : 47.000000
+                 Row Write (ns) : 47.000000
+                      tCCD (ns) : 2.000000
+Data Copy Stats:
+                                Host to Device : 4398046511104 bytes
+                                Device to Host : 1073741824 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 4399120252928 bytes    1437.543859 ms Estimated Runtime    1897.567103 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  add.int32.h :   67108864    9623.411093 1710619.438623       0.642756   65.55   32.78    1.67
+                            broadcast.int32.h :      16384       0.809370     139.278005       0.000000    0.00   95.14    4.86
+                           mul_scalar.int32.h :   67108864    7125.619187 1141901.822655       0.962878   44.26   44.26   11.47
+                              TOTAL --------- :  134234112   16749.839650 2852660.539283       0.770867   54.90   38.53    6.57
+----------------------------------------

@@ -1,0 +1,6 @@
+?? .codex-cli/
+?? .codex/
+?? hipeac/results/20261117T041619643457Z-architecture-sweep/
+?? hipeac/scripts/__pycache__/
+?? hipeac/scripts/run_architecture_sweep.py
+?? start_codex.sh

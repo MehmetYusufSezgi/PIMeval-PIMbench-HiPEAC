@@ -1,0 +1,6 @@
+Pairs: 2147483648
+Selected: 21474471 (expected 21474471)
+Gather checksum: 96644760 (expected 96644760)
+Cache preparation ms: 19662.910
+Bitmap preparation ms: 221.472
+Host gather ms: 1316.997

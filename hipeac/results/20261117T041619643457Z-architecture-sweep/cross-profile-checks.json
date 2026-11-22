@@ -1,0 +1,122 @@
+[
+  {
+    "architecture": "PIM_DEVICE_FULCRUM",
+    "workload": "gemv",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_FULCRUM",
+    "workload": "radix-sort",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_FULCRUM",
+    "workload": "axpy",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_FULCRUM",
+    "workload": "prefix-sum",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_FULCRUM",
+    "workload": "gemm",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_FULCRUM",
+    "workload": "vec-add",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BANK_LEVEL",
+    "workload": "gemv",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BANK_LEVEL",
+    "workload": "radix-sort",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BANK_LEVEL",
+    "workload": "axpy",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BANK_LEVEL",
+    "workload": "prefix-sum",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BANK_LEVEL",
+    "workload": "gemm",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BANK_LEVEL",
+    "workload": "vec-add",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+    "workload": "gemv",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+    "workload": "radix-sort",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+    "workload": "axpy",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+    "workload": "prefix-sum",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+    "workload": "gemm",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V_AP",
+    "workload": "vec-add",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V",
+    "workload": "gemv",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V",
+    "workload": "radix-sort",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V",
+    "workload": "axpy",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V",
+    "workload": "prefix-sum",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V",
+    "workload": "gemm",
+    "traffic_and_command_counts_match_across_profiles": true
+  },
+  {
+    "architecture": "PIM_DEVICE_BITSIMD_V",
+    "workload": "vec-add",
+    "traffic_and_command_counts_match_across_profiles": true
+  }
+]

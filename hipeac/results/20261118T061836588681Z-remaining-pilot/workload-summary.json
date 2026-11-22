@@ -1,0 +1,42 @@
+{
+  "aes": {
+    "attempted": 16,
+    "verification_passes": 0,
+    "model_screen_passes": 0
+  },
+  "brightness": {
+    "attempted": 32,
+    "verification_passes": 32,
+    "model_screen_passes": 32
+  },
+  "histogram": {
+    "attempted": 32,
+    "verification_passes": 32,
+    "model_screen_passes": 32
+  },
+  "image-downsampling": {
+    "attempted": 32,
+    "verification_passes": 32,
+    "model_screen_passes": 32
+  },
+  "kmeans": {
+    "attempted": 16,
+    "verification_passes": 0,
+    "model_screen_passes": 0
+  },
+  "random-forest": {
+    "attempted": 16,
+    "verification_passes": 0,
+    "model_screen_passes": 0
+  },
+  "test-functional": {
+    "attempted": 16,
+    "verification_passes": 16,
+    "model_screen_passes": 0
+  },
+  "triangle-count": {
+    "attempted": 32,
+    "verification_passes": 32,
+    "model_screen_passes": 32
+  }
+}

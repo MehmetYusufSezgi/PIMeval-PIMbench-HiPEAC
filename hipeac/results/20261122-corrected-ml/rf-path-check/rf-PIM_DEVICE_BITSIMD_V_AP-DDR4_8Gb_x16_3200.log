@@ -1,0 +1,43 @@
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: .hipeac-paper-scale/configs/taco/DDR4_8Gb_x16_3200.ini
+PIM-Config: Memory Protocol: DDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BITSIMD_V_AP
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for bit-serial PIM
+PIM-Info: Created PIM device with 10240 cores of 8192 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+Verified every path: 64000
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 10240
+        Number of Rows per Core : 8192
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 46.620000
+                 Row Write (ns) : 46.620000
+                      tCCD (ns) : 2.520000
+Data Copy Stats:
+                                Host to Device : 7680000 bytes
+                                Device to Host : 8000 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 7688000 bytes       0.027969 ms Estimated Runtime       0.075180 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                   and.bool.v :          9       0.001304       0.720739       0.799179   64.35   32.17    3.48
+                              copy_o2o.bool.v :          1       0.000093       0.051406       0.000000   50.00   50.00    0.00
+                                   eq.int32.v :         10       0.032773      18.163765       0.035235   91.04    1.42    7.54
+                                   lt.int32.v :         10       0.033554      18.624587       0.034363   88.92    1.39    9.69
+                                    or.bool.v :         10       0.001449       0.800821       0.799179   64.35   32.17    3.48
+                              TOTAL --------- :         40       0.069173      38.361319       0.065066   76.81   17.24    5.96
+----------------------------------------
+Trees: 2000, label: 30, expected: 30
+Reference verified

@@ -1,0 +1,118 @@
+{
+  "verified_cases": 32,
+  "paired_checks": [
+    {
+      "target": 0,
+      "memory": "ddr4",
+      "observed_energy_delta_mj": 0.0,
+      "expected_energy_delta_mj": 0,
+      "passed": true
+    },
+    {
+      "target": 0,
+      "memory": "lpddr4",
+      "observed_energy_delta_mj": 0.0,
+      "expected_energy_delta_mj": 0,
+      "passed": true
+    },
+    {
+      "target": 0,
+      "memory": "gddr5",
+      "observed_energy_delta_mj": 0.0,
+      "expected_energy_delta_mj": 0,
+      "passed": true
+    },
+    {
+      "target": 0,
+      "memory": "hbm2",
+      "observed_energy_delta_mj": 0.0,
+      "expected_energy_delta_mj": 0,
+      "passed": true
+    },
+    {
+      "target": 1,
+      "memory": "ddr4",
+      "observed_energy_delta_mj": 0.0,
+      "expected_energy_delta_mj": 0,
+      "passed": true
+    },
+    {
+      "target": 1,
+      "memory": "lpddr4",
+      "observed_energy_delta_mj": 0.0,
+      "expected_energy_delta_mj": 0,
+      "passed": true
+    },
+    {
+      "target": 1,
+      "memory": "gddr5",
+      "observed_energy_delta_mj": 0.0,
+      "expected_energy_delta_mj": 0,
+      "passed": true
+    },
+    {
+      "target": 1,
+      "memory": "hbm2",
+      "observed_energy_delta_mj": 0.0,
+      "expected_energy_delta_mj": 0,
+      "passed": true
+    },
+    {
+      "target": 2,
+      "memory": "ddr4",
+      "observed_energy_delta_mj": 0.0,
+      "expected_energy_delta_mj": 0,
+      "passed": true
+    },
+    {
+      "target": 2,
+      "memory": "lpddr4",
+      "observed_energy_delta_mj": 0.0,
+      "expected_energy_delta_mj": 0,
+      "passed": true
+    },
+    {
+      "target": 2,
+      "memory": "gddr5",
+      "observed_energy_delta_mj": 0.0,
+      "expected_energy_delta_mj": 0,
+      "passed": true
+    },
+    {
+      "target": 2,
+      "memory": "hbm2",
+      "observed_energy_delta_mj": 0.0,
+      "expected_energy_delta_mj": 0,
+      "passed": true
+    },
+    {
+      "target": 3,
+      "memory": "ddr4",
+      "observed_energy_delta_mj": 0.0,
+      "expected_energy_delta_mj": 0,
+      "passed": true
+    },
+    {
+      "target": 3,
+      "memory": "lpddr4",
+      "observed_energy_delta_mj": 0.00020899999999999998,
+      "expected_energy_delta_mj": 0.000208896,
+      "passed": true
+    },
+    {
+      "target": 3,
+      "memory": "gddr5",
+      "observed_energy_delta_mj": 0.000436,
+      "expected_energy_delta_mj": 0.000436224,
+      "passed": true
+    },
+    {
+      "target": 3,
+      "memory": "hbm2",
+      "observed_energy_delta_mj": 0.0,
+      "expected_energy_delta_mj": 0,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

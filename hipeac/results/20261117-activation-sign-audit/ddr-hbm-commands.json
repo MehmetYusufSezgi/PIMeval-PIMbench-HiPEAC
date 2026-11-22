@@ -1,0 +1,24 @@
+[
+  {
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O2",
+      "-I/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/original-source/libpimeval/src",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/diagnostics/check_activation_energy.cpp",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/original-source/libpimeval/lib/libpimeval.a",
+      "-pthread",
+      "-o",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/ddr-hbm-check.out"
+    ],
+    "exit_status": 0
+  },
+  {
+    "command": [
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/ddr-hbm-check.out",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/original-source/configs/taco/DDR4_8Gb_x16_3200.ini",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/original-source/configs/hbm/HBM2_8Gb_x128.ini"
+    ],
+    "exit_status": 0
+  }
+]

@@ -1,0 +1,9 @@
+phase,architecture,variant,exit_code
+encrypt,PIM_DEVICE_BANK_LEVEL,original,0
+encrypt,PIM_DEVICE_BANK_LEVEL,cached,0
+encrypt,PIM_DEVICE_FULCRUM,original,0
+encrypt,PIM_DEVICE_FULCRUM,cached,0
+decrypt,PIM_DEVICE_BANK_LEVEL,original,0
+decrypt,PIM_DEVICE_BANK_LEVEL,cached,0
+decrypt,PIM_DEVICE_FULCRUM,original,0
+decrypt,PIM_DEVICE_FULCRUM,cached,0

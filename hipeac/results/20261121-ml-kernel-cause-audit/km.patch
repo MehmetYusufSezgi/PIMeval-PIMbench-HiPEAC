@@ -1,0 +1,11 @@
+--- km.cpp
++++ km_diagnostic.cpp
+@@ -262,7 +262,7 @@
+       for (uint32_t b = 0; b < dataPointObjectList.size(); ++b)
+       {
+         if (totalNeighbors) {
+-          status = pimAnd(resultObjectList[0], dataPointObjectList[b], resultObjectList[1]);
++          status = pimCondSelectScalar(tempBool, dataPointObjectList[b], 0, resultObjectList[1]);
+           if (status != PIM_OK)
+           {
+             std::cout << "Abort" << std::endl;

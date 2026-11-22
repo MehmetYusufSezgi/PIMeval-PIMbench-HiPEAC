@@ -1,0 +1,2 @@
+b0579ec70ce555bb9b07e45ce6e3116e953a582b00a8a50c84883363a97f6fb9  hipeac/results/20261121-bank-128gib-gddr512/run.py
+fa69eaea326a6a472f1c6f218ac5d30eb4048e91047b5e8f02ee6d6c3307f0e8  hipeac/results/20261121-axpy-gddr-gdl-sensitivity/GDDR5_8Gb_x32_BL16.ini

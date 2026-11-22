@@ -1,0 +1,4 @@
+2439ea20f5d2c9f92c4be2294e71a052fc9d3e398bc7f95ae79f58e33a088c4d  hipeac/results/20261121-linear-regression-12-thread-retry/run.sh
+a25a6915e17646224dd46e7e74b1c5841bb334137ec1f4a0ac526a747b3ffccd  .hipeac-paper-scale/PIMbench/linear-regression/PIM/lr_wide_reference.out
+4d34aa951cf203dcd4543ef5db9f1f7cd95455b703efe48b479d6b4dac2bf760  hipeac/results/20261121-paper-size-linear-regression/lr_wide_reference.cpp
+6d1f83a8deaacdb18836247445587c2232e454fbf99bb205716fb8a87e938b73  .hipeac-paper-scale/configs/taco/DDR4_8Gb_x16_3200.ini

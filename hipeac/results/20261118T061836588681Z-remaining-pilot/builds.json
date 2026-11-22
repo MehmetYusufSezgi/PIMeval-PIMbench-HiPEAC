@@ -1,0 +1,250 @@
+[
+  {
+    "label": "build-library-clean",
+    "command": [
+      "make",
+      "-C",
+      "libpimeval",
+      "clean"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.0038175800000317395
+  },
+  {
+    "label": "build-library",
+    "command": [
+      "make",
+      "-C",
+      "libpimeval",
+      "-j4"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 7.381657617000201
+  },
+  {
+    "label": "build-aes",
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/aes/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 1.8202380610000546
+  },
+  {
+    "label": "build-brightness",
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/brightness/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.7668911219998336
+  },
+  {
+    "label": "build-filter-by-key",
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/filter-by-key/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.7172916119998263
+  },
+  {
+    "label": "build-histogram",
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/histogram/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.766174602999854
+  },
+  {
+    "label": "build-image-downsampling",
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/image-downsampling/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.8168329860000085
+  },
+  {
+    "label": "build-kmeans",
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/kmeans/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.9168898349998926
+  },
+  {
+    "label": "build-random-forest",
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/random-forest/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.8165731959998084
+  },
+  {
+    "label": "build-triangle-count",
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/triangle-count/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 1.1176654850005434
+  },
+  {
+    "label": "build-vgg13",
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/vgg13/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 2.0203760109998257
+  },
+  {
+    "label": "build-vgg16",
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/vgg16/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 2.070153054000002
+  },
+  {
+    "label": "build-vgg19",
+    "command": [
+      "make",
+      "-C",
+      "PIMbench/vgg19/PIM",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 2.121065727000314
+  },
+  {
+    "label": "build-functional",
+    "command": [
+      "make",
+      "-C",
+      "tests/test-functional",
+      "-B",
+      "-j2"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 2.0707488099997136
+  },
+  {
+    "label": "build-aes-harness",
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-Wall",
+      "-Wno-unknown-pragmas",
+      "-DAUDIT_AES",
+      "-Ilibpimeval/include",
+      "-Iutil",
+      "hipeac/diagnostics/verify_remaining_kernels.cpp",
+      "PIMbench/aes/PIM/PIMAuxilary.cpp",
+      "-Llibpimeval/lib",
+      "-lpimeval",
+      "-pthread",
+      "-o",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/aes-verified.out"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 1.8696382560001439
+  },
+  {
+    "label": "build-kmeans-harness",
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-Wall",
+      "-Wno-unknown-pragmas",
+      "-DAUDIT_KMEANS",
+      "-Ilibpimeval/include",
+      "-Iutil",
+      "hipeac/diagnostics/verify_remaining_kernels.cpp",
+      "-Llibpimeval/lib",
+      "-lpimeval",
+      "-pthread",
+      "-o",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/kmeans-verified.out"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.9681213089997982
+  },
+  {
+    "label": "build-random-forest-harness",
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-Wall",
+      "-Wno-unknown-pragmas",
+      "-DAUDIT_RF",
+      "-Ilibpimeval/include",
+      "-Iutil",
+      "hipeac/diagnostics/verify_remaining_kernels.cpp",
+      "-Llibpimeval/lib",
+      "-lpimeval",
+      "-pthread",
+      "-o",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/random-forest-verified.out"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.8672136070008492
+  },
+  {
+    "label": "fixture-openssl",
+    "command": [
+      "openssl",
+      "enc",
+      "-aes-256-ecb",
+      "-K",
+      "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "-nosalt",
+      "-nopad",
+      "-in",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/aes-plain.bin",
+      "-out",
+      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/aes-expected.bin"
+    ],
+    "exit_status": 0,
+    "wall_seconds": 0.007971674999680545
+  }
+]

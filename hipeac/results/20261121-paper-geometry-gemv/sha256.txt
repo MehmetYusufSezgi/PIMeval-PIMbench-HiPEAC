@@ -1,0 +1,6 @@
+417eadd97d7fd8dbd00715d7fc0fb00c122884821f4bf8cc4b912463677eb7fe  hipeac/results/20261121-paper-geometry-gemv/run.sh
+0232ead423adee5ed5eb9c03f001db13db80e086488e49ce3c83081aa1e973aa  .hipeac-paper-scale/PIMbench/gemv/PIM/gemv.out
+6d1f83a8deaacdb18836247445587c2232e454fbf99bb205716fb8a87e938b73  .hipeac-paper-scale/configs/taco/DDR4_8Gb_x16_3200.ini
+a097880935b6c2198562e2ff0b8037fe375bc2b3996a8d02c5bd6e88a1802595  .hipeac-paper-scale/configs/taco/HBM2_8Gb_x128.ini
+15b84d767098f8e447f0da45fede7846929dca143452deaddc8eb8aa50c5ec16  .hipeac-paper-scale/configs/lpddr/LPDDR4_8Gb_x16_2400.ini
+498992f6b4c3517ce056f5a234c4117f19cb6bcda8c1375ab24eacbddde55ea7  .hipeac-paper-scale/configs/gddr/GDDR5_8Gb_x32.ini

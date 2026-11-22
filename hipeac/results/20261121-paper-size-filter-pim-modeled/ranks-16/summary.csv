@@ -1,0 +1,5 @@
+architecture,profile,exit_code,model_completion,wall_time,peak_rss_kib,bytes_transferred,modeled_copy_ms,command_count,modeled_command_ms,modeled_command_mj,reported_host_ms,reported_host_prefix_ms
+PIM_DEVICE_BANK_LEVEL,taco/DDR4_8Gb_x16_3200.ini,0,pass,0:16.29,3150556,17448304640,39.672852,1,5.739039,1932.645451,,
+PIM_DEVICE_BANK_LEVEL,lpddr/LPDDR4_8Gb_x16_2400.ini,0,pass,0:15.68,3150612,17448304640,39.672852,1,3.018960,795.611005,,
+PIM_DEVICE_BANK_LEVEL,gddr/GDDR5_8Gb_x32.ini,0,pass,0:15.53,3150164,17448304640,39.672852,1,1.573706,382.676856,,
+PIM_DEVICE_BANK_LEVEL,taco/HBM2_8Gb_x128.ini,0,pass,0:08.24,3150348,17448304640,3.563596,1,2.555955,2445.468383,,

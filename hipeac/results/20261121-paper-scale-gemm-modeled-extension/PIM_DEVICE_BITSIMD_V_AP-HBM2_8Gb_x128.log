@@ -1,0 +1,40 @@
+Running GEMM on PIM for matrix of row: 16384 column: 4096 and matrix of row: 4096 column: 16384
+PIM-Warning: Running analysis only mode. Ignoring computation for fast performance and energy analysis.
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: <NONE>
+PIM-Config: Memory Config File: .hipeac-paper-scale/configs/taco/HBM2_8Gb_x128.ini
+PIM-Config: Memory Protocol: HBM
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BITSIMD_V_AP
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 4
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for bit-serial PIM
+PIM-Info: Created PIM device with 10240 cores of 8192 rows and 8192 columns.
+PIM-Info: Created thread pool with 3 threads.
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 10240
+        Number of Rows per Core : 8192
+        Number of Cols per Core : 8192
+                Typical Rank BW : 285.000000 GB/s
+                  Row Read (ns) : 47.000000
+                 Row Write (ns) : 47.000000
+                      tCCD (ns) : 2.000000
+Data Copy Stats:
+                                Host to Device : 4398046511104 bytes
+                                Device to Host : 1073741824 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 4399120252928 bytes    1437.543859 ms Estimated Runtime    1897.567103 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  add.int32.v :   67108864  315814.314020 61893828.527125       0.017764   63.92   31.96    4.12
+                            broadcast.int32.v :      16384      25.690112      33.937687       0.000000    0.00   95.92    4.08
+                           mul_scalar.int32.v :   67108864 3680786.970419 802555952.033807       0.001370   45.25   45.25    9.51
+                              TOTAL --------- :  134234112 3996626.974551 864449814.498619       0.002544   54.58   38.61    6.82
+----------------------------------------

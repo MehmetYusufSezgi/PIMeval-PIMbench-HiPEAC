@@ -1,0 +1,25 @@
+{
+  "host": "ekin",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "timeout_seconds": 120,
+  "common_geometry": [
+    "--ra",
+    "1",
+    "--ba",
+    "128",
+    "--sa",
+    "32",
+    "--ro",
+    "1024",
+    "--co",
+    "8192",
+    "--max-threads",
+    "4"
+  ],
+  "load_balance": 1,
+  "suite": "applications",
+  "input_policy": "Unmodified upstream input generators; initial suite uses deterministic i % 1024 vectors. See archived source hashes for application generators.",
+  "scope": "Small compatibility/functional pilot; common logical geometry, not matched physical hardware or architectural resources.",
+  "wall_time_scope": "launcher, simulator, host work and verification"
+}

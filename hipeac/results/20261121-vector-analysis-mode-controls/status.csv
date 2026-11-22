@@ -1,0 +1,7 @@
+workload,architecture,metrics_match
+vec-add,PIM_DEVICE_BANK_LEVEL,pass
+prefix-sum,PIM_DEVICE_BANK_LEVEL,pass
+vec-add,PIM_DEVICE_FULCRUM,pass
+prefix-sum,PIM_DEVICE_FULCRUM,pass
+vec-add,PIM_DEVICE_BITSIMD_V_AP,pass
+prefix-sum,PIM_DEVICE_BITSIMD_V_AP,pass
