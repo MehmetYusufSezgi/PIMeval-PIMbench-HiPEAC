@@ -1,0 +1,69 @@
+# CMD: /home/rana/hipeac2027/PIMeval-PIMbench-HiPEAC/PIMbench/image-downsampling/PIM/image-downsampling.out -i /home/rana/hipeac2027/results_full/data/image_21600x21600.bmp -c /home/rana/hipeac2027/results_full/cfg/PIMeval_GDDR5_Fulcrum_Rank10.cfg
+# MEM: GDDR5
+# ENERGY_MODEL: fix1+fix2
+# SCALE: 1
+# ANALYSIS_MODE: 0
+# NOTE: 
+PIM test: Image Downsampling
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: /home/rana/hipeac2027/results_full/cfg/PIMeval_GDDR5_Fulcrum_Rank10.cfg
+PIM-Config: Memory Config File: /home/rana/hipeac2027/results_full/cfg//GDDR5_8Gb_x32.ini
+PIM-Config: Memory Protocol: GDDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_FULCRUM
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 16
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for Fulcrum
+PIM-Info: Created PIM device with 10240 cores of 8192 rows and 8192 columns.
+PIM-Info: Created thread pool with 15 threads.
+Input Image: 21600x21600
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_FULCRUM
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 10240
+        Number of Rows per Core : 8192
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 53.360000
+                 Row Write (ns) : 53.360000
+                      tCCD (ns) : 1.334000
+Data Copy Stats:
+                                Host to Device : 1399680000 bytes
+                                Device to Host : 349920000 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 1749600000 bytes       6.365008 ms Estimated Runtime      23.295948 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  add.uint8.h :          3       0.047083      26.390277      39.778286   23.12   11.56   65.32
+                         shift_bits_r.uint8.h :          4       0.041433       0.452610    3092.460949    0.52    0.52   98.97
+                              TOTAL --------- :          7       0.088516      26.842887      91.250988   10.20    5.25   84.55
+----------------------------------------
+	Command being timed: "/home/rana/hipeac2027/PIMeval-PIMbench-HiPEAC/PIMbench/image-downsampling/PIM/image-downsampling.out -i /home/rana/hipeac2027/results_full/data/image_21600x21600.bmp -c /home/rana/hipeac2027/results_full/cfg/PIMeval_GDDR5_Fulcrum_Rank10.cfg"
+	User time (seconds): 70.52
+	System time (seconds): 5.27
+	Percent of CPU this job got: 862%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.79
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 5242580
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2264546
+	Voluntary context switches: 720470
+	Involuntary context switches: 1113
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+# EXIT: 0  WALL_S: 9

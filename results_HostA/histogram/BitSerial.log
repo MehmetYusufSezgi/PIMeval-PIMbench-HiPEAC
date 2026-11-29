@@ -1,0 +1,69 @@
+# CMD: /home/rana/hipeac2027/PIMeval-PIMbench-HiPEAC/PIMbench/histogram/PIM/hist.out -i /home/rana/hipeac2027/results_full/data/image_21600x21600.bmp -c /home/rana/hipeac2027/results_full/cfg/PIMeval_BitSerial_Rank10.cfg
+# MEM: DDR4
+# ENERGY_MODEL: fix1+fix2
+# SCALE: 1
+# ANALYSIS_MODE: 0
+# NOTE: 
+Input file : '/home/rana/hipeac2027/results_full/data/image_21600x21600.bmp'
+This file has 1399680000 bytes of image data, 466560000 pixels
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: /home/rana/hipeac2027/results_full/cfg/PIMeval_BitSerial_Rank10.cfg
+PIM-Config: Memory Config File: /home/rana/hipeac2027/results_full/cfg//DDR4_8Gb_x16_3200.ini
+PIM-Config: Memory Protocol: DDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BITSIMD_V_AP
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 16
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for bit-serial PIM
+PIM-Info: Created PIM device with 10240 cores of 8192 rows and 8192 columns.
+PIM-Info: Created thread pool with 15 threads.
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 10240
+        Number of Rows per Core : 8192
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 46.620000
+                 Row Write (ns) : 46.620000
+                      tCCD (ns) : 2.520000
+Data Copy Stats:
+                                Host to Device : 1399680000 bytes
+                                Device to Host : 0 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 1399680000 bytes       5.092006 ms Estimated Runtime      13.687354 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                            eq_scalar.uint8.v :        768       2.328238    1298.852878     275.872723   73.82    9.23   16.96
+                                redsum.bool.v :        768       4.082361     898.171299     398.941806    5.26    0.00   94.74
+                              TOTAL --------- :       1536       6.410599    2197.024177     326.184922   39.54    4.61   55.85
+----------------------------------------
+	Command being timed: "/home/rana/hipeac2027/PIMeval-PIMbench-HiPEAC/PIMbench/histogram/PIM/hist.out -i /home/rana/hipeac2027/results_full/data/image_21600x21600.bmp -c /home/rana/hipeac2027/results_full/cfg/PIMeval_BitSerial_Rank10.cfg"
+	User time (seconds): 81221.65
+	System time (seconds): 181.14
+	Percent of CPU this job got: 1500%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:30:25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6863000
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2471110
+	Voluntary context switches: 68221289
+	Involuntary context switches: 6067588
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+# EXIT: 0  WALL_S: 5425

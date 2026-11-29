@@ -1,0 +1,72 @@
+# CMD: /home/rana/hipeac2027/PIMeval-PIMbench-HiPEAC/PIMbench/radix-sort/PIM/radix-sort.out -n 134217728 -c /home/rana/hipeac2027/results_full/cfg/PIMeval_Bank_Rank10.cfg
+# MEM: DDR4
+# ENERGY_MODEL: fix1+fix2
+# SCALE: 1
+# ANALYSIS_MODE: 0
+# NOTE: 
+PIM test: Radix Sort
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: /home/rana/hipeac2027/results_full/cfg/PIMeval_Bank_Rank10.cfg
+PIM-Config: Memory Config File: /home/rana/hipeac2027/results_full/cfg//DDR4_8Gb_x16_3200.ini
+PIM-Config: Memory Protocol: DDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BANK_LEVEL
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 16
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate all subarrays within a bank as a single core
+PIM-Info: Created performance energy model for bank-level PIM
+PIM-Info: Created PIM device with 1280 cores of 65536 rows and 8192 columns.
+PIM-Info: Created thread pool with 15 threads.
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BANK_LEVEL
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 1280
+        Number of Rows per Core : 65536
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 46.620000
+                 Row Write (ns) : 46.620000
+                      tCCD (ns) : 2.520000
+Data Copy Stats:
+                                Host to Device : 2147491840 bytes
+                                Device to Host : 8192 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 2147500032 bytes       7.812560 ms Estimated Runtime      21.000223 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                            eq_scalar.int32.h :       1024     293.915382   39969.946717       3.438557    3.98   49.99   46.03
+                           prefix_sum.int64.h :          4       0.001188       0.040443       0.050639   40.73   40.73   18.54
+                          redsum_range.bool.h :       1024      16.455071    1576.882231      87.158667   70.84    0.00   29.16
+                              TOTAL --------- :       2052     310.371641   41546.869392       6.616092   37.42   25.03   37.56
+----------------------------------------
+All correct!
+Host elapsed time: 2674.926 ms.
+Host elapsed time for Prefix Sum: 0.000 ms.
+	Command being timed: "/home/rana/hipeac2027/PIMeval-PIMbench-HiPEAC/PIMbench/radix-sort/PIM/radix-sort.out -n 134217728 -c /home/rana/hipeac2027/results_full/cfg/PIMeval_Bank_Rank10.cfg"
+	User time (seconds): 33136.75
+	System time (seconds): 3661.28
+	Percent of CPU this job got: 1476%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 41:31.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7738180
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 5097806
+	Voluntary context switches: 500507620
+	Involuntary context switches: 223142
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+# EXIT: 0  WALL_S: 2492
