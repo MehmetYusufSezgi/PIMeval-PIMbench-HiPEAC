@@ -26,7 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 ORIGINAL = "19ae831ccb522af8e66cad73677655d6e676d764"
-FIRST_FIX = ROOT / "hipeac/results/20261102T040725003575Z-energy-regression"
+FIRST_FIX = ROOT / "hipeac/results/host-b/20261102T040725003575Z-energy-regression"
 PROFILES = {
     "ddr4": ("DDR", "configs/taco/DDR4_8Gb_x16_3200.ini"),
     "lpddr4": ("LPDDR", "configs/lpddr/LPDDR4_8Gb_x16_2400.ini"),
@@ -77,7 +77,7 @@ def sha256(path):
 def original_log(memory, kernel):
     directory = ("2026-10-30-ddr4-baseline" if memory == "ddr4"
                  else "20261030T043406Z-memory-smoke")
-    return ROOT / "hipeac/results" / directory / (kernel + "-" + memory + ".log")
+    return ROOT / "hipeac/results/host-b" / directory / (kernel + "-" + memory + ".log")
 
 
 def parse_log(text, memory, kernel, *, banks=128, expected_traffic=None):
@@ -222,7 +222,7 @@ def main():
 
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
     suffix = "-clock-energy-regression" if clock_fix else "-energy-regression"
-    run = ROOT / "hipeac/results" / (stamp + suffix)
+    run = ROOT / "hipeac/results/host-b" / (stamp + suffix)
     run.mkdir(parents=True, exist_ok=False)
     print("Saving results to " + str(run.relative_to(ROOT)), flush=True)
     (run / "commit.txt").write_text(git("rev-parse", "HEAD"))

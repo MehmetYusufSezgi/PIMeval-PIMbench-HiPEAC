@@ -2,8 +2,8 @@
 
 ## Evidence
 
-- [Initial sweep](../results/20261117T041619643457Z-architecture-sweep/README.md): AXPY, GEMV, GEMM, vector addition, prefix sum and radix sort; 96/96 upstream verifier-output checks passed.
-- [Application sweep](../results/20261117T041710277316Z-applications-architecture-sweep/README.md): ReLU, pooling, convolution, linear regression, kNN and HDC; 96/96 checks passed.
+- [Initial sweep](../results/host-b/20261117T041619643457Z-architecture-sweep/README.md): AXPY, GEMV, GEMM, vector addition, prefix sum and radix sort; 96/96 upstream verifier-output checks passed.
+- [Application sweep](../results/host-b/20261117T041710277316Z-applications-architecture-sweep/README.md): ReLU, pooling, convolution, linear regression, kNN and HDC; 96/96 checks passed.
 
 Each suite crossed BitSIMD-V, BitSIMD-V-AP, Fulcrum and bank-level PIM with DDR4, LPDDR4, GDDR5 and HBM2. These are all four targets exposed by app_launcher.py, not every device enum implemented in the library. Both suites clean rebuilt the library and force rebuilt their six benchmark binaries. Prior raw captures were preserved.
 

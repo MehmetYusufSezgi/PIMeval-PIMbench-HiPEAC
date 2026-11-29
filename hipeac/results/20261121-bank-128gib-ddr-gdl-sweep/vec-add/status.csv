@@ -1,6 +1,0 @@
-architecture,profile,exit_code,model_completion
-PIM_DEVICE_BANK_LEVEL,hipeac/results/20261121-axpy-ddr-gdl-sweep/DDR4_BL4.ini,0,pass
-PIM_DEVICE_BANK_LEVEL,hipeac/results/20261121-axpy-ddr-gdl-sweep/DDR4_BL8.ini,0,pass
-PIM_DEVICE_BANK_LEVEL,hipeac/results/20261121-axpy-ddr-gdl-sweep/DDR4_BL16.ini,0,pass
-PIM_DEVICE_BANK_LEVEL,hipeac/results/20261121-axpy-ddr-gdl-sweep/DDR4_BL32.ini,0,pass
-PIM_DEVICE_BANK_LEVEL,hipeac/results/20261121-axpy-ddr-gdl-sweep/DDR4_BL64.ini,0,pass

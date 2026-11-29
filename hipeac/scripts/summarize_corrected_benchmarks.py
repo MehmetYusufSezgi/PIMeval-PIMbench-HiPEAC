@@ -6,7 +6,7 @@ from pathlib import Path
 import re
 
 
-RESULTS = Path(__file__).resolve().parents[1] / "results"
+RESULTS = Path(__file__).resolve().parents[1] / "results" / "host-b"
 ML = Path("20261122-corrected-ml")
 AES = Path("20261121-aes-corrected-model")
 CACHED = Path("20261122-corrected-aes-horizontal/allocator-check")

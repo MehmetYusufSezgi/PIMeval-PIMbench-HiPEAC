@@ -1,6 +1,0 @@
-architecture,profile,exit_code,model_completion,wall_time,peak_rss_kib,bytes_transferred,modeled_copy_ms,command_count,modeled_command_ms,modeled_command_mj,reported_host_ms,reported_host_prefix_ms
-PIM_DEVICE_BANK_LEVEL,hipeac/results/20261121-axpy-ddr-gdl-sweep/DDR4_BL4.ini,0,pass,0:05.35,70528,68736253952,156.288147,4195328,671.225426,118658.191336,,
-PIM_DEVICE_BANK_LEVEL,hipeac/results/20261121-axpy-ddr-gdl-sweep/DDR4_BL8.ini,0,pass,0:05.24,70272,68736253952,156.288147,4195328,650.086134,118567.275459,,
-PIM_DEVICE_BANK_LEVEL,hipeac/results/20261121-axpy-ddr-gdl-sweep/DDR4_BL16.ini,0,pass,0:05.43,70400,68736253952,156.288147,4195328,639.516488,118521.817516,,
-PIM_DEVICE_BANK_LEVEL,hipeac/results/20261121-axpy-ddr-gdl-sweep/DDR4_BL32.ini,0,pass,0:04.92,70528,68736253952,156.288147,4195328,634.231665,118499.088566,,
-PIM_DEVICE_BANK_LEVEL,hipeac/results/20261121-axpy-ddr-gdl-sweep/DDR4_BL64.ini,0,pass,0:05.17,70528,68736253952,156.288147,4195328,631.589253,118487.724069,,

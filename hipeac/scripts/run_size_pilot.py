@@ -84,7 +84,7 @@ def main():
 
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
     suffix = "-shape-sweep" if shape_sweep else "-size-pilot"
-    run = root / "hipeac/results" / (stamp + suffix)
+    run = root / "hipeac/results/host-b" / (stamp + suffix)
     run.mkdir(parents=True, exist_ok=False)
     print("Saving results to " + str(run.relative_to(root)), flush=True)
     (run / "commit.txt").write_text(regression.git("rev-parse", "HEAD"))

@@ -62,7 +62,7 @@ Reference: https://kolegite.com/EE_library/application_notes/memories/TN41_01DDR
 
 ## Fresh isolated original-source experiment
 
-Evidence: [capture](../results/20261117-activation-sign-audit/README.md).
+Evidence: [capture](../results/host-b/20261117-activation-sign-audit/README.md).
 Exported the pinned upstream source into an isolated directory, built its original
 library and linked a minimal broadcast program. All 1024 INT32 outputs were checked
 against the broadcast value 7. Ran four launcher targets and four profiles, then

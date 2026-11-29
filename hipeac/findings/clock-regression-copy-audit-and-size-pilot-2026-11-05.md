@@ -8,8 +8,8 @@ the first-fix captures. Numerical verification, payload bytes, command mix,
 modeled timing and copy energy passed. The change in PIM-command energy matched
 the predicted activation/precharge correction at the logged precision.
 
-- pilot host run: `hipeac/results/20261105T041851710339Z-clock-energy-regression`
-- First-fix reference: `hipeac/results/20261102T040725003575Z-energy-regression`
+- pilot host run: `hipeac/results/host-b/20261105T041851710339Z-clock-energy-regression`
+- First-fix reference: `hipeac/results/host-b/20261102T040725003575Z-energy-regression`
 - Evidence: the pilot host console transcript and an independent local rebuild of
   upstream `19ae831ccb522af8e66cad73677655d6e676d764` with both fixes, which
   reproduced all 12 printed command-energy totals. The pilot host run directory
@@ -109,7 +109,7 @@ separate measurement from modeled device timings.
 
 ### pilot host results
 
-- pilot host capture: `hipeac/results/20261105T042535409674Z-size-pilot`
+- pilot host capture: `hipeac/results/host-b/20261105T042535409674Z-size-pilot`
 - SHA-256 of the pilot host `summary.csv`: `8488910c1344f3059712d6531017e82b7ddccb933f75854012a1e92164e20e58`
 - All 36 expected cases were present and passed with launcher status 0.
   The modeled times, energies, payload sizes and command counts matched
@@ -157,7 +157,7 @@ difference from the prediction was 0.002 µs.
 ### Completed pilot host matrix
 
 The pilot host fourth-tier summary is from
-`hipeac/results/20261105T044149580207Z-size-pilot`. Its SHA-256 is
+`hipeac/results/host-b/20261105T044149580207Z-size-pilot`. Its SHA-256 is
 `fe4b422f3e132bbbb5157e849ef528faa72eeca661b03138f53df5569d74e60b`.
 All 12 rows report passing verdicts and launcher status 0. Their modeled
 statistics match the local reproduction. The pilot host summary also confirms
@@ -166,7 +166,7 @@ largest residual is 0.002 µs. The pre-commit review checked the 12 raw
 logs, exit statuses and input hashes against the recorded results and build.
 
 The two pilot host captures together cover the full initial 48-case matrix.
-The [combined CSV](../results/size-bank-matrix-2026-11-05.csv) records the
+The [combined CSV](../results/host-b/size-bank-matrix-2026-11-05.csv) records the
 source capture on every row. For GEMV, the modeled command times are:
 
 | Memory | 32,768 outputs, 128 banks (µs) | 65,536 outputs, 128 banks (µs) | 32,768 outputs, 64 banks (µs) | 65,536 outputs, 64 banks (µs) |
@@ -186,7 +186,7 @@ GDL width, timing parameters and assumed logic energy affect those
 rankings. The matrix uses two output lengths, fixed inner dimensions
 for GEMV/GEMM and the four selected profiles.
 
-The [November 6 pilot host shape sweep](../results/20261106T040600853459Z-shape-sweep)
+The [November 6 pilot host shape sweep](../results/host-b/20261106T040600853459Z-shape-sweep)
 extends this comparison to additional GEMV and GEMM inner dimensions and
 GEMM output widths. The [results draft](../report/pilot-results.md#workload-shape-sensitivity)
 records the scaling and rankings for those cases.

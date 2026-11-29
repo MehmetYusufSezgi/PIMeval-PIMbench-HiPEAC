@@ -49,7 +49,7 @@ def main():
     parser.add_argument('--suite', choices=['initial','applications'], default='initial')
     args = parser.parse_args()
     cases = CASES if args.suite == 'initial' else APPLICATIONS
-    run = ROOT / 'hipeac/results' / (datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ') + '-' + args.suite + '-architecture-sweep')
+    run = ROOT / 'hipeac/results/host-b' / (datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ') + '-' + args.suite + '-architecture-sweep')
     run.mkdir(parents=True)
     print('Saving results to ' + str(run.relative_to(ROOT)), flush=True)
     def save(name, obj):

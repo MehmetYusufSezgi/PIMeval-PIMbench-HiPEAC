@@ -112,7 +112,7 @@ def collect(compare_to=None):
         if not (compare_to / "parameters.csv").is_file():
             raise ValueError("reference audit parameters.csv not found: " + str(compare_to))
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
-    run = ROOT / "hipeac/results" / (stamp + "-parameter-audit")
+    run = ROOT / "hipeac/results/host-b" / (stamp + "-parameter-audit")
     run.mkdir(parents=True, exist_ok=False)
     print("Saving audit to " + str(run.relative_to(ROOT)), flush=True)
     (run / "commit.txt").write_text(git("rev-parse", "HEAD"))

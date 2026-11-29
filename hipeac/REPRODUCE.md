@@ -31,7 +31,7 @@ The expected pass counts are 12, 36, 12 and 32. Compare the modeled results and 
 
 ```bash
 set -o pipefail
-run_dir="hipeac/results/$(date -u +%Y%m%dT%H%M%SZ)-ddr4-baseline"
+run_dir="hipeac/results/host-b/$(date -u +%Y%m%dT%H%M%SZ)-ddr4-baseline"
 mkdir -p "$run_dir"
 git rev-parse HEAD > "$run_dir/commit.txt"
 git status --short > "$run_dir/working-tree.txt"
@@ -63,7 +63,7 @@ The first nine runs are recorded under results/20261030T043406Z-memory-smoke. Th
 
 ```bash
 set -o pipefail
-run_dir="hipeac/results/$(date -u +%Y%m%dT%H%M%SZ)-memory-smoke"
+run_dir="hipeac/results/host-b/$(date -u +%Y%m%dT%H%M%SZ)-memory-smoke"
 mkdir -p "$run_dir"
 git rev-parse HEAD > "$run_dir/commit.txt"
 git status --short > "$run_dir/working-tree.txt"
@@ -134,7 +134,7 @@ The clean rebuild and parameter check passed on the pilot host on 2 November 202
 python3 hipeac/scripts/run_energy_regression.py
 ```
 
-The runner executes AXPY 1024, GEMV 64 x 32 and GEMM (32 x 16) x (16 x 8) for DDR4, LPDDR4, GDDR5 and HBM2, using target 3, the original geometry, four simulator threads and verification enabled. It checks that the four INIs match the pinned baseline before running. Original raw logs under results/2026-10-30-ddr4-baseline and results/20261030T043406Z-memory-smoke must be present.
+The runner executes AXPY 1024, GEMV 64 x 32 and GEMM (32 x 16) x (16 x 8) for DDR4, LPDDR4, GDDR5 and HBM2, using target 3, the original geometry, four simulator threads and verification enabled. It checks that the four INIs match the pinned baseline before running. Original raw logs under results/host-b/2026-10-30-ddr4-baseline and results/host-b/20261030T043406Z-memory-smoke must be present.
 
 Expected: 12/12 cases pass. For each case it requires zero launcher status, expected verification/configuration markers, no printed numerical mismatch, expected traffic/command counts, and completed statistics. It compares modeled times and copy energy exactly at their printed precision. DDR4/HBM2 command energy should be unchanged; LPDDR4/GDDR5 command energy should increase and all new total command energies should be nonnegative. AXPY/GEMM verification evidence is still limited to their original verifiers' output.
 
@@ -156,11 +156,11 @@ This compiles the new C++ inspector against the current library and saves a fres
 
 ## Separate activation/precharge clock-unit correction
 
-The pilot host audit recorded at results/20261102T044229042932Z-parameter-audit reproduced the missing clock dependence in all four activation/precharge parameter classes. The clock-period correction multiplies the three affected energy getters by tCK. Run the clean rebuild and comparison with the correction applied.
+The pilot host audit recorded at results/host-b/20261102T044229042932Z-parameter-audit reproduced the missing clock dependence in all four activation/precharge parameter classes. The clock-period correction multiplies the three affected energy getters by tCK. Run the clean rebuild and comparison with the correction applied.
 
 ```bash
 bash hipeac/scripts/check_clock_energy_fix.sh \
-    hipeac/results/20261102T044229042932Z-parameter-audit
+    hipeac/results/host-b/20261102T044229042932Z-parameter-audit
 ```
 
 This clean rebuilds the library and the three executables, retaining build logs and exit statuses, then invokes the audit with --compare-to. Expected: all four row-read and combined ACT/PRE ratios are 2, and the eight-row clock-unit comparison reports PASS. It checks the converted components against the old values times tCK, unchanged timing/bandwidth/read-write/background getters and original INI fields, nonnegativity and the sum identity. Outputs remain in fresh timestamped directories.
@@ -171,7 +171,7 @@ After that clean rebuild, use the clock-specific workload comparison against the
 python3 -B hipeac/scripts/run_energy_regression.py --clock-fix
 ```
 
-Expected: 12/12 cases pass. This mode predicts the change in PIM-command energy from the activation/precharge terms, with exact printed agreement for HBM2. The pilot host evidence is under [results/20261105T041851710339Z-clock-energy-regression](results/20261105T041851710339Z-clock-energy-regression).
+Expected: 12/12 cases pass. This mode predicts the change in PIM-command energy from the activation/precharge terms, with exact printed agreement for HBM2. The pilot host evidence is under [results/host-b/20261105T041851710339Z-clock-energy-regression](results/host-b/20261105T041851710339Z-clock-energy-regression).
 
 ## Size and bank-count comparison
 
@@ -182,7 +182,7 @@ python3 -B hipeac/scripts/run_size_pilot.py
 python3 -B hipeac/scripts/run_size_pilot.py --tier large-64
 ```
 
-Each invocation writes a fresh capture. The pilot host [36-case run](results/20261105T042535409674Z-size-pilot) and [12-case run](results/20261105T044149580207Z-size-pilot) form the [combined 48-case matrix](results/size-bank-matrix-2026-11-05.csv). The [pilot findings and copy audit](findings/clock-regression-copy-audit-and-size-pilot-2026-11-05.md) describe the workload shapes, transfer-energy limitation and expected command-time scaling.
+Each invocation writes a fresh capture. The pilot host [36-case run](results/host-b/20261105T042535409674Z-size-pilot) and [12-case run](results/host-b/20261105T044149580207Z-size-pilot) form the [combined 48-case matrix](results/host-b/size-bank-matrix-2026-11-05.csv). The [pilot findings and copy audit](findings/clock-regression-copy-audit-and-size-pilot-2026-11-05.md) describe the workload shapes, transfer-energy limitation and expected command-time scaling.
 
 ## GEMV and GEMM shape sweep
 
@@ -213,7 +213,7 @@ rows with `mid-128` in the initial matrix. For GEMM, the current benchmark
 streams the left matrix again for each output column, so the output-width
 sweep measures that implementation's transfer and command scaling.
 
-The [pilot host shape capture](results/20261106T040600853459Z-shape-sweep)
+The [pilot host shape capture](results/host-b/20261106T040600853459Z-shape-sweep)
 passed 32/32. Its modeled results match the local sweep, and all eight
 repeated cases agree with the initial `mid-128` values at printed precision.
 
@@ -269,8 +269,8 @@ Recheck historical evidence:
 
 ```bash
 python3 hipeac/scripts/validate_remaining_pilot.py \
-  hipeac/results/20261118T061836588681Z-remaining-pilot \
-  hipeac/results/20261118T062113517918Z-followup-remaining-pilot
+  hipeac/results/host-b/20261118T061836588681Z-remaining-pilot \
+  hipeac/results/host-b/20261118T062113517918Z-followup-remaining-pilot
 ```
 
 See [findings and coverage](findings/remaining-benchmarks-2026-11-18.md) before using
@@ -297,23 +297,23 @@ Each capture has its own replay script. A replay overwrites its original case ou
 
 ```bash
 python3 -B hipeac/scripts/summarize_paper_scale.py \
-    hipeac/results/20261121-paper-scale-axpy \
-    hipeac/results/20261121-paper-scale-axpy-128gib \
-    hipeac/results/20261121-paper-geometry-gemv \
-    hipeac/results/20261121-paper-size-knn
+    hipeac/results/host-b/20261121-paper-scale-axpy \
+    hipeac/results/host-b/20261121-paper-scale-axpy-128gib \
+    hipeac/results/host-b/20261121-paper-geometry-gemv \
+    hipeac/results/host-b/20261121-paper-size-knn
 ```
 
-The [combined comparison CSV](results/paper-scale-comparison-2026-11-21.csv) preserves each raw summary source, geometry, profile, and evidence basis. Run `python3 -B hipeac/scripts/build_paper_scale_comparison.py` after refreshing the relevant summaries. Its DDR4 ratios compare matched workload and architecture within one geometry. Analysis-mode metrics, functionally verified runs, and model sensitivity probes have distinct capture directories.
+The [combined comparison CSV](results/host-b/paper-scale-comparison-2026-11-21.csv) preserves each raw summary source, geometry, profile, and evidence basis. Run `python3 -B hipeac/scripts/build_paper_scale_comparison.py` after refreshing the relevant summaries. Its DDR4 ratios compare matched workload and architecture within one geometry. Analysis-mode metrics, functionally verified runs, and model sensitivity probes have distinct capture directories.
 
-The same comparison script rebuilds the [GDL width sweep CSV](results/paper-scale-gdl-sweep-2026-11-21.csv) from its five-width summaries. The vector, filter, and other analysis-storage drivers require the archived `prepare.py` and `build.sh` from [the storage retry](results/20261121-vector-model-storage-retry/). The corrected AES modeling driver requires the generated source from the [PIM known-answer run](results/20261121-aes-round-key-audit/pim-round-trip/) before its own prepare/build step.
+The same comparison script rebuilds the [GDL width sweep CSV](results/host-b/paper-scale-gdl-sweep-2026-11-21.csv) from its five-width summaries. The vector, filter, and other analysis-storage drivers require the archived `prepare.py` and `build.sh` from [the storage retry](results/host-b/20261121-vector-model-storage-retry/). The corrected AES modeling driver requires the generated source from the [PIM known-answer run](results/host-b/20261121-aes-round-key-audit/pim-round-trip/) before its own prepare/build step.
 
 ## Overnight functional checks
 
-The [functional check index](results/overnight-functional-checks-2026-11-21.csv) points to the exact captured command and log for each completed case. Run `python3 -B hipeac/scripts/summarize_overnight_checks.py` to refresh it from the case ledgers. Prefix sum, vector addition, and the end-to-end filter use archived diagnostic drivers linked against the unmodified pinned simulator. The radix control invokes the stock benchmark. Each capture includes its build or run script and source hashes. Replay into a fresh dated capture to preserve the original logs.
+The [functional check index](results/host-b/overnight-functional-checks-2026-11-21.csv) points to the exact captured command and log for each completed case. Run `python3 -B hipeac/scripts/summarize_overnight_checks.py` to refresh it from the case ledgers. Prefix sum, vector addition, and the end-to-end filter use archived diagnostic drivers linked against the unmodified pinned simulator. The radix control invokes the stock benchmark. Each capture includes its build or run script and source hashes. Replay into a fresh dated capture to preserve the original logs.
 
 ## Corrected AES, k-means and random-forest follow-up
 
-The [corrected benchmark index](results/corrected-benchmark-comparison-2026-11-22.csv) records the evidence basis, rank count, configuration and raw log for each case. Regenerate it with `python3 -B hipeac/scripts/summarize_corrected_benchmarks.py`. The captures contain the test drivers and replay scripts. The AES horizontal runner links the isolated allocator build under [allocator-check](results/20261122-corrected-aes-horizontal/allocator-check/). To rebuild it, first prepare the corrected AES driver and the analysis-storage library documented above, then run the allocator capture's `build.sh`, `control.sh`, and `check-placement.sh`. For the k-means modeled cases, the functional and analysis controls run before the full-size traces. Random forest uses the checked-in synthetic generator, 2,000 trees, depth 5 and 10 input dimensions.
+The [corrected benchmark index](results/host-b/corrected-benchmark-comparison-2026-11-22.csv) records the evidence basis, rank count, configuration and raw log for each case. Regenerate it with `python3 -B hipeac/scripts/summarize_corrected_benchmarks.py`. The captures contain the test drivers and replay scripts. The AES horizontal runner links the isolated allocator build under [allocator-check](results/host-b/20261122-corrected-aes-horizontal/allocator-check/). To rebuild it, first prepare the corrected AES driver and the analysis-storage library documented above, then run the allocator capture's `build.sh`, `control.sh`, and `check-placement.sh`. For the k-means modeled cases, the functional and analysis controls run before the full-size traces. Random forest uses the checked-in synthetic generator, 2,000 trees, depth 5 and 10 input dimensions.
 
 
 

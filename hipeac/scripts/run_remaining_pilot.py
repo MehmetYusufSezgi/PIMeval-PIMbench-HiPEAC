@@ -47,7 +47,7 @@ def main():
     parser.add_argument('--timeout',type=int,default=45)
     parser.add_argument('--focus',choices=['all','followup'],default='all')
     args=parser.parse_args()
-    run=ROOT/'hipeac/results'/(datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')+'-'+args.focus+'-remaining-pilot')
+    run=ROOT/'hipeac/results/host-b'/(datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')+'-'+args.focus+'-remaining-pilot')
     run.mkdir(parents=True)
     print('Saving results to '+str(run.relative_to(ROOT)),flush=True)
     def save(name,obj): (run/name).write_text(json.dumps(obj,indent=2)+'\n')

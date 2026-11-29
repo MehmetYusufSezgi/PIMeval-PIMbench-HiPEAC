@@ -58,12 +58,12 @@ Exit zero means collection completed. The ratios describe the modeled parameters
 
 ## Consequences for the main study
 
-The pilot host [November 2 audit](../results/20261102T044229042932Z-parameter-audit) reproduced row-read ×2 and combined ACT/PRE ×1 for all four profiles when tCK doubled. After applying the [clock-period correction](clock-energy-units-2026-11-02.md), the [November 5 audit](../results/20261105T035501161266Z-parameter-audit/REVIEW.md) recorded combined ACT/PRE ×2 for every profile and a pass across all eight parameter rows. The subsequent [workload regression](../results/20261105T041851710339Z-clock-energy-regression) passed 12/12.
+The pilot host [November 2 audit](../results/host-b/20261102T044229042932Z-parameter-audit) reproduced row-read ×2 and combined ACT/PRE ×1 for all four profiles when tCK doubled. After applying the [clock-period correction](clock-energy-units-2026-11-02.md), the [November 5 audit](../results/host-b/20261105T035501161266Z-parameter-audit/REVIEW.md) recorded combined ACT/PRE ×2 for every profile and a pass across all eight parameter rows. The subsequent [workload regression](../results/host-b/20261105T041851710339Z-clock-energy-regression) passed 12/12.
 
 - Keep performance/copy/energy results separate and describe the current geometry as a controlled model comparison.
 - Use the actual 128/256/256/256-bit widths and documented bandwidth convention when interpreting results.
 - The host-copy dimensional audit identifies the dynamic term as a diagnostic. Physical profile provenance and the intended transfer-energy model remain open. [Copy audit](clock-regression-copy-audit-and-size-pilot-2026-11-05.md#host-copy-model-audit)
-- The PC study covers the [48-case size and bank-count matrix](../results/size-bank-matrix-2026-11-05.csv) and the [32-case shape sweep](../results/20261106T040600853459Z-shape-sweep). Both use bounded INT32 inputs.
+- The PC study covers the [48-case size and bank-count matrix](../results/host-b/size-bank-matrix-2026-11-05.csv) and the [32-case shape sweep](../results/host-b/20261106T040600853459Z-shape-sweep). Both use bounded INT32 inputs.
 - Preserve the tested correction, current baseline behavior and any later energy-model revision as separate recorded stages.
 
 ## Primary sources

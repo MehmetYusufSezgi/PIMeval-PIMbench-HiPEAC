@@ -17,8 +17,8 @@ if [[ ! -f "$reference/parameters.csv" || ! -f "$reference/ini-values.json" ]]; 
     exit 2
 fi
 
-build_dir="hipeac/results/$(date -u +%Y%m%dT%H%M%S%NZ)-clock-unit-rebuild"
-mkdir -p hipeac/results
+build_dir="hipeac/results/host-b/$(date -u +%Y%m%dT%H%M%S%NZ)-clock-unit-rebuild"
+mkdir -p hipeac/results/host-b
 mkdir "$build_dir"
 git rev-parse HEAD > "$build_dir/parent-commit.txt"
 git status --short > "$build_dir/working-tree.txt"

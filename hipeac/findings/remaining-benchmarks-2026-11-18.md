@@ -11,8 +11,8 @@ not 64 distinct benchmark defects. All failures remain in the result tables.
 
 | Capture | Cases | Verification passed | Failed | Model-screen passed |
 | --- | ---: | ---: | ---: | ---: |
-| [Remaining pilot](../results/20261118T061836588681Z-remaining-pilot/README.md) | 192 | 144 | 48 | 128 |
-| [AES/filter follow-up](../results/20261118T062113517918Z-followup-remaining-pilot/README.md) | 64 | 48 | 16 | 48 |
+| [Remaining pilot](../results/host-b/20261118T061836588681Z-remaining-pilot/README.md) | 192 | 144 | 48 | 128 |
+| [AES/filter follow-up](../results/host-b/20261118T062113517918Z-followup-remaining-pilot/README.md) | 64 | 48 | 16 | 48 |
 
 Each matrix covers BitSIMD-V, BitSIMD-V-AP, Fulcrum and bank-level PIM crossed
 with DDR4, LPDDR4, GDDR5 and HBM2. Positive model screening means the numerical

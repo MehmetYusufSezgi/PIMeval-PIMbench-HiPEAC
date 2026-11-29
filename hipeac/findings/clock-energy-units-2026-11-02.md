@@ -2,7 +2,7 @@
 
 ## Observed on the pilot host
 
-The [November 2 audit](../results/20261102T044229042932Z-parameter-audit) captures four profiles. Doubling only tCK doubled the row-read getter and left the combined activation/precharge getter unchanged for every profile. The pre-commit review confirmed the parameter CSV against the recorded probe output.
+The [November 2 audit](../results/host-b/20261102T044229042932Z-parameter-audit) captures four profiles. Doubling only tCK doubled the row-read getter and left the combined activation/precharge getter unchanged for every profile. The pre-commit review confirmed the parameter CSV against the recorded probe output.
 
 ## Unit derivation and downstream use
 
@@ -34,13 +34,13 @@ The correction adds the clock-period factor to 12 return expressions in four par
 
 An off-host check tested the compiled parameter getters with the earlier activation fixes and the clock-period correction. The comparison rejected the stale library and accepted all eight rows after a clean rebuild. It checked the expected tCK factors, nonnegative phase energies, the activation-plus-precharge sum and the timing, bandwidth and profile controls.
 
-On 5 November 2026, the pilot host cleanly rebuilt the library and all three benchmarks. The audit reported row-read and combined activation/precharge ratios of 2 for all four profiles when tCK doubled, followed by `Clock-unit comparison: PASS (8 parameter rows)`. The [pilot host run review](../results/20261105T035501161266Z-parameter-audit/REVIEW.md) links the reported evidence and the pre-correction audit.
+On 5 November 2026, the pilot host cleanly rebuilt the library and all three benchmarks. The audit reported row-read and combined activation/precharge ratios of 2 for all four profiles when tCK doubled, followed by `Clock-unit comparison: PASS (8 parameter rows)`. The [pilot host run review](../results/host-b/20261105T035501161266Z-parameter-audit/REVIEW.md) links the reported evidence and the pre-correction audit.
 
 The optional --compare-to mode in audit_memory_parameters.py compares against an audit captured before this clock correction. It records per-row checks in clock-unit-validation.json and returns nonzero on failure. Without that option, the original observation-only audit behavior remains available.
 
 ```bash
 bash hipeac/scripts/check_clock_energy_fix.sh \
-    hipeac/results/20261102T044229042932Z-parameter-audit
+    hipeac/results/host-b/20261102T044229042932Z-parameter-audit
 ```
 
 The workflow clean rebuilds the library and all three benchmarks with logs, runs a new audit and compares it with the original pilot host audit. Expected: four rows with row-read x2 and combined ACT/PRE x2, followed by Clock-unit comparison: PASS (8 parameter rows). The production profile bytes are not changed; temporary clock variants remain in a new results directory.
@@ -49,7 +49,7 @@ The workflow clean rebuilds the library and all three benchmarks with logs, runs
 
 1. Original upstream: LPDDR/GDDR activation-term inconsistency and negative GDDR workload energy.
 2. First correction: correct tRAS selection; 12/12 workload regression passed, but activation/precharge units still omitted tCK.
-3. The clock-period correction applies tCK to the three activation/precharge getters in all four classes. The pilot host parameter comparison passed all eight rows, and the [workload regression](../results/20261105T041851710339Z-clock-energy-regression) passed all 12 cases on 5 November 2026.
+3. The clock-period correction applies tCK to the three activation/precharge getters in all four classes. The pilot host parameter comparison passed all eight rows, and the [workload regression](../results/host-b/20261105T041851710339Z-clock-energy-regression) passed all 12 cases on 5 November 2026.
 
 Use `python3 -B hipeac/scripts/run_energy_regression.py --clock-fix` for the build with both corrections. It compares the command energy with the recorded first-fix results and checks the predicted change from the clock-period factor. The earlier captures retain the results for their own source revisions.
 

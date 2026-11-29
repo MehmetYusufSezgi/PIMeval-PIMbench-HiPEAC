@@ -26,7 +26,7 @@ Source checkpoint: `6cf3c053c68c95d2f11441081014047da9a26866`. Reference: local 
 - Main DDR controls use ten ranks, 128 banks per rank, 16 subarrays per bank, 4,096 rows per subarray and 8,192 bit columns. The Python launcher rejects non-power-of-two rank counts. The direct simulator environment settings accept ten ranks and print the applied geometry in the AXPY run.
 - The repository TACO configurations map bit-serial to `PIM_DEVICE_BITSIMD_V_AP`, Fulcrum to `PIM_DEVICE_FULCRUM`, and bank-level to `PIM_DEVICE_BANK_LEVEL`. The AXPY extension uses the main DDR geometry across four profiles as a controlled comparison.
 - Figure 11 uses a separate matched-capacity DDR/HBM comparison. The repository's Rank16 DDR and HBM bank configurations both have 128 banks per rank, but use 4,096 and 2,048 rows per subarray, respectively. Establish the exact paper configuration before declaring a matched-capacity reproduction.
-- Archive for the first run group: [commands, logs, time/RAM, build and hashes](../results/20261121-paper-scale-axpy/).
+- Archive for the first run group: [commands, logs, time/RAM, build and hashes](../results/host-b/20261121-paper-scale-axpy/).
 
 ## Source and input checks from the initial runs
 
@@ -43,7 +43,7 @@ Source checkpoint: `6cf3c053c68c95d2f11441081014047da9a26866`. Reference: local 
 
 ## Verification follow-up on three excluded kernels
 
-- [AES odd-round encryption check](../results/20261121-aes-round-key-audit/) used a 16-byte known-answer input and key bytes 00–1f. Stock CPU encryption produced `94ca841ebbfc6592f570afec911df7ef` instead of OpenSSL's `8ea2b7ca516745bfeafc49904b496089`. An isolated CPU encryption change selecting the second half of the expanded key on odd rounds matched OpenSSL. This confirms the cause for that CPU vector. PIM encryption and decryption still require their own corrections and checks.
-- [Random forest diagnostic](../results/20261121-ml-kernel-cause-audit/) confirmed that uploading `inputFeatures` in place of the duplicated model parameters made the prior two-tree fixture pass on all three PIM architectures. It remains a kernel fixture, with the full stock main and paper dataset unresolved.
+- [AES odd-round encryption check](../results/host-b/20261121-aes-round-key-audit/) used a 16-byte known-answer input and key bytes 00–1f. Stock CPU encryption produced `94ca841ebbfc6592f570afec911df7ef` instead of OpenSSL's `8ea2b7ca516745bfeafc49904b496089`. An isolated CPU encryption change selecting the second half of the expanded key on odd rounds matched OpenSSL. This confirms the cause for that CPU vector. PIM encryption and decryption still require their own corrections and checks.
+- [Random forest diagnostic](../results/host-b/20261121-ml-kernel-cause-audit/) confirmed that uploading `inputFeatures` in place of the duplicated model parameters made the prior two-tree fixture pass on all three PIM architectures. It remains a kernel fixture, with the full stock main and paper dataset unresolved.
 - The same diagnostic confirmed two k-means issues. Applying the membership flag to select coordinates fixed the masking step, but the second centroid still came back as (14,14) because the reduction accumulated into the old centroid. Starting each sum at zero and assigning the mean made the fixture pass on all three architectures. The tested conditional-select command has missing model coverage in Fulcrum and bit-serial, so its modeled metrics are unsuitable for a cross-architecture ranking.
 - Section 7 identifies VGG-16 as the published VGG result and says it batches images within PIM. The stock VGG-16 CLI accepts one input image and the inspected source has no matching batch driver. The published VGG-16/ResNet images, weights, and runnable batch setup remain needed.

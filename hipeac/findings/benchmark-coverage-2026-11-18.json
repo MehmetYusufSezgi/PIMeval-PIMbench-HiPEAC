@@ -2,7 +2,7 @@
   {
     "workload": "aes",
     "status": "new independent expected-output check failed; investigate before ranking",
-    "evidence": "hipeac/results/20261118T062113517918Z-followup-remaining-pilot"
+    "evidence": "hipeac/results/host-b/20261118T062113517918Z-followup-remaining-pilot"
   },
   {
     "workload": "axpy",
@@ -12,7 +12,7 @@
   {
     "workload": "brightness",
     "status": "new verified fixture cases passed",
-    "evidence": "hipeac/results/20261118T061836588681Z-remaining-pilot"
+    "evidence": "hipeac/results/host-b/20261118T061836588681Z-remaining-pilot"
   },
   {
     "workload": "convolution",
@@ -22,7 +22,7 @@
   {
     "workload": "filter-by-key",
     "status": "bounded PIM bitmap pipeline passed; full host application unverified",
-    "evidence": "hipeac/results/20261118T062113517918Z-followup-remaining-pilot"
+    "evidence": "hipeac/results/host-b/20261118T062113517918Z-followup-remaining-pilot"
   },
   {
     "workload": "gemm",
@@ -42,17 +42,17 @@
   {
     "workload": "histogram",
     "status": "new verified fixture cases passed",
-    "evidence": "hipeac/results/20261118T061836588681Z-remaining-pilot"
+    "evidence": "hipeac/results/host-b/20261118T061836588681Z-remaining-pilot"
   },
   {
     "workload": "image-downsampling",
     "status": "new verified fixture cases passed",
-    "evidence": "hipeac/results/20261118T061836588681Z-remaining-pilot"
+    "evidence": "hipeac/results/host-b/20261118T061836588681Z-remaining-pilot"
   },
   {
     "workload": "kmeans",
     "status": "new independent expected-output check failed; investigate before ranking",
-    "evidence": "hipeac/results/20261118T061836588681Z-remaining-pilot"
+    "evidence": "hipeac/results/host-b/20261118T061836588681Z-remaining-pilot"
   },
   {
     "workload": "knn",
@@ -82,7 +82,7 @@
   {
     "workload": "random-forest",
     "status": "new independent expected-output check failed; investigate before ranking",
-    "evidence": "hipeac/results/20261118T061836588681Z-remaining-pilot"
+    "evidence": "hipeac/results/host-b/20261118T061836588681Z-remaining-pilot"
   },
   {
     "workload": "relu",
@@ -92,7 +92,7 @@
   {
     "workload": "triangle-count",
     "status": "new verified fixture cases passed",
-    "evidence": "hipeac/results/20261118T061836588681Z-remaining-pilot"
+    "evidence": "hipeac/results/host-b/20261118T061836588681Z-remaining-pilot"
   },
   {
     "workload": "vec-add",
@@ -102,16 +102,16 @@
   {
     "workload": "vgg13",
     "status": "build passed; full-network execution and reference verification pending",
-    "evidence": "hipeac/results/20261118T061836588681Z-remaining-pilot"
+    "evidence": "hipeac/results/host-b/20261118T061836588681Z-remaining-pilot"
   },
   {
     "workload": "vgg16",
     "status": "build passed; full-network execution and reference verification pending",
-    "evidence": "hipeac/results/20261118T061836588681Z-remaining-pilot"
+    "evidence": "hipeac/results/host-b/20261118T061836588681Z-remaining-pilot"
   },
   {
     "workload": "vgg19",
     "status": "build passed; full-network execution and reference verification pending",
-    "evidence": "hipeac/results/20261118T061836588681Z-remaining-pilot"
+    "evidence": "hipeac/results/host-b/20261118T061836588681Z-remaining-pilot"
   }
 ]

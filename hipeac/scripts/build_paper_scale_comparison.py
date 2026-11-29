@@ -7,7 +7,7 @@ from pathlib import Path
 import re
 
 
-RESULTS = Path(__file__).resolve().parents[1] / "results"
+RESULTS = Path(__file__).resolve().parents[1] / "results" / "host-b"
 CAPTURES = {
     "AXPY": ("functional", "Published element count", (
         "paper-scale-axpy",)),

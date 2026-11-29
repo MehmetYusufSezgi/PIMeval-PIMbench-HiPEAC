@@ -1,0 +1,9 @@
+profile,tck_ns,row_read_ns,row_activate_ns,row_precharge_ns,tccd_s_ns,tccd_l_ns,device_width_bits,burst_length,derived_gdl_bits,chips_per_rank,rank_bw_label_gbps,activate_raw,precharge_raw,actpre_raw,read_raw,write_raw,logic_raw,active_background_mw,memory,clock_factor
+./hipeac/results/host-b/20261102T044229042932Z-parameter-audit/ddr4.ini,0.63,46.62,13.86,13.86,2.52,5.04,16,8,128,4,25.6,2433.6,1531.2,3964.8,223.1712,201.3984,0.01764,67.2,ddr4,1
+./hipeac/results/host-b/20261102T044229042932Z-parameter-audit/ddr4-tck2.ini,1.26,93.24,27.72,27.72,5.04,10.08,16,8,128,4,25.6,2433.6,1531.2,3964.8,446.3424,402.7968,0.03528,67.2,ddr4,2
+./hipeac/results/host-b/20261102T044229042932Z-parameter-audit/lpddr4.ini,0.83,39.01,12.45,12.45,3.32,4.98,16,16,256,4,25.6,1267.2,828,2095.2,175.6944,162.2484,0.02324,56.4,lpddr4,1
+./hipeac/results/host-b/20261102T044229042932Z-parameter-audit/lpddr4-tck2.ini,1.66,78.02,24.9,24.9,6.64,9.96,16,16,256,4,25.6,1267.2,828,2095.2,351.3888,324.4968,0.04648,56.4,lpddr4,2
+./hipeac/results/host-b/20261102T044229042932Z-parameter-audit/gddr5.ini,0.667,53.36,16.008,16.008,1.334,2.001,32,8,256,4,25.6,840,396,1236,84.192075,76.53825,0.009338,91.5,gddr5,1
+./hipeac/results/host-b/20261102T044229042932Z-parameter-audit/gddr5-tck2.ini,1.334,106.72,32.016,32.016,2.668,4.002,32,8,256,4,25.6,840,396,1236,168.38415,153.0765,0.018676,91.5,gddr5,2
+./hipeac/results/host-b/20261102T044229042932Z-parameter-audit/hbm2.ini,1,47,14,14,2,4,64,4,256,2,285,396.000030518,420.000030518,816.000061035,241.200009584,320.400012732,0.014,66,hbm2,1
+./hipeac/results/host-b/20261102T044229042932Z-parameter-audit/hbm2-tck2.ini,2,94,28,28,4,8,64,4,256,2,285,396.000030518,420.000030518,816.000061035,482.400019169,640.800025463,0.028,66,hbm2,2

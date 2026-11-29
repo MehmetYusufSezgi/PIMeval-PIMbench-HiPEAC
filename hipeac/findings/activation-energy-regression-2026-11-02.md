@@ -1,6 +1,6 @@
 # Corrected activation-energy workload regression — 2 November 2026
 
-The pilot host [first-fix regression](../results/20261102T040725003575Z-energy-regression) passed 12/12. The pre-commit review confirmed its summary against the captured logs and exit statuses.
+The pilot host [first-fix regression](../results/host-b/20261102T040725003575Z-energy-regression) passed 12/12. The pre-commit review confirmed its summary against the captured logs and exit statuses.
 
 All cases used bank-level PIM, bounded INT32 inputs, the original fixed geometry and four simulator threads. Inputs: AXPY length 1024; GEMV 64 x 32; GEMM (32 x 16) x (16 x 8).
 
@@ -23,4 +23,4 @@ PASS requires zero launcher status, expected configuration/verification markers,
 
 The unchanged reference results and timing/traffic checks support that this narrow correction affects energy accounting for LPDDR/GDDR. The LPDDR totals were positive before the fix but were still affected by the faulty activation term; checking only the sign would have missed it.
 
-These values describe 12 bounded cases at the first-fix stage. The later [clock-period regression](../results/20261105T041851710339Z-clock-energy-regression) records the results with both fixes, and the [size matrix](../results/size-bank-matrix-2026-11-05.csv) and [shape sweep](../results/20261106T040600853459Z-shape-sweep) extend the PC evaluation. Physical energy interpretation remains subject to profile provenance and the intended transfer-energy model.
+These values describe 12 bounded cases at the first-fix stage. The later [clock-period regression](../results/host-b/20261105T041851710339Z-clock-energy-regression) records the results with both fixes, and the [size matrix](../results/host-b/size-bank-matrix-2026-11-05.csv) and [shape sweep](../results/host-b/20261106T040600853459Z-shape-sweep) extend the PC evaluation. Physical energy interpretation remains subject to profile provenance and the intended transfer-energy model.
