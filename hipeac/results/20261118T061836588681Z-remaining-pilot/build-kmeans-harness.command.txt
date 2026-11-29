@@ -1,1 +1,1 @@
-g++ -std=c++17 -O3 -Wall -Wno-unknown-pragmas -DAUDIT_KMEANS -Ilibpimeval/include -Iutil hipeac/diagnostics/verify_remaining_kernels.cpp -Llibpimeval/lib -lpimeval -pthread -o /home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/kmeans-verified.out
+g++ -std=c++17 -O3 -Wall -Wno-unknown-pragmas -DAUDIT_KMEANS -Ilibpimeval/include -Iutil hipeac/diagnostics/verify_remaining_kernels.cpp -Llibpimeval/lib -lpimeval -pthread -o ./hipeac/results/20261118T061836588681Z-remaining-pilot/kmeans-verified.out

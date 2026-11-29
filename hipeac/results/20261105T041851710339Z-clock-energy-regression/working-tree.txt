@@ -1,4 +1,4 @@
- M hipeac/PROGRESS.md
+ M hipeac/EVIDENCE.md
  M hipeac/README.md
  M hipeac/REPRODUCE.md
  M hipeac/scripts/run_energy_regression.py
@@ -7,8 +7,8 @@
  M libpimeval/src/pimParamsHBMDram.h
  M libpimeval/src/pimParamsLPDDRDram.h
 ?? hipeac/diagnostics/inspect_memory_parameters.cpp
-?? hipeac/findings/assistant-clock-scaling.json
-?? hipeac/findings/assistant-clock-unit-check.json
+?? hipeac/findings/clock-scaling-probe.json
+?? hipeac/findings/clock-unit-check.json
 ?? hipeac/findings/clock-energy-units-2026-11-02.md
 ?? hipeac/findings/memory-parameter-audit-2026-11-02.md
 ?? hipeac/results/20261102T044229042932Z-parameter-audit/

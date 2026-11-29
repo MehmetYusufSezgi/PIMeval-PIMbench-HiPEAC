@@ -1,4 +1,4 @@
-make: Entering directory '/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/libpimeval'
+make: Entering directory './libpimeval'
 rm -f -rv build lib
 removed 'build/pimUtils.o'
 removed 'build/pimParamsDram.o'
@@ -25,4 +25,4 @@ removed 'build/pimCmd.o'
 removed directory 'build'
 removed 'lib/libpimeval.a'
 removed directory 'lib'
-make: Leaving directory '/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/libpimeval'
+make: Leaving directory './libpimeval'

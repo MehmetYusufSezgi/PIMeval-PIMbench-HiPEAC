@@ -1,6 +1,6 @@
-# Ekin parameter audit: supplied console output
+# pilot host parameter audit: supplied console output
 
-The Ekin run was captured on 2 November 2026 at 04:42:29 UTC. The audit used the compiled first-fix library. This directory contains the [parameter CSV](parameters.csv), [clock ratios](clock-scaling.json) and source metadata. The pre-commit review confirmed the CSV against the recorded probe output.
+The pilot host run was captured on 2 November 2026 at 04:42:29 UTC. The audit used the compiled first-fix library. This directory contains the [parameter CSV](parameters.csv), [clock ratios](clock-scaling.json) and source metadata. The pre-commit review confirmed the CSV against the recorded probe output.
 
 | Profile | Derived GDL (bits) | Rank BW label (GB/s) | tCK multiplier | Row-read multiplier | Combined ACT/PRE multiplier |
 | --- | --- | --- | --- | --- | --- |

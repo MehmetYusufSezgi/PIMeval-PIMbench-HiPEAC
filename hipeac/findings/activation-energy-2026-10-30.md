@@ -2,7 +2,7 @@
 
 ## Evidence
 
-The original bank-level GDDR5 smoke runs produced PIM-command energies of -0.000603 mJ (AXPY), -0.019613 mJ (GEMV) and -0.142302 mJ (GEMM), despite correct numerical outputs. Raw logs remain under ../results/20261030T043406Z-ekin-memory-smoke/.
+The original bank-level GDDR5 smoke runs produced PIM-command energies of -0.000603 mJ (AXPY), -0.019613 mJ (GEMV) and -0.142302 mJ (GEMM), despite correct numerical outputs. Raw logs remain under ../results/20261030T043406Z-memory-smoke/.
 
 At source revision 9d0ab1da1150b6f431812fa4458bfe30253d75df:
 
@@ -35,7 +35,7 @@ This is not a new PIM architecture, pipeline or bandwidth model. It repairs the 
 
 ## Validation status
 
-The Ekin [November 2 parameter diagnostic](../results/20261102T035818Z-ekin-energy-check) passed after a clean library rebuild and relinking all three workloads. The first-fix LPDDR4 and GDDR5 activation values were 1267.2 and 840 in the original getter convention. All four profiles passed the nonnegativity and consistency checks.
+The pilot host [November 2 parameter diagnostic](../results/20261102T035818Z-energy-check) passed after a clean library rebuild and relinking all three workloads. The first-fix LPDDR4 and GDDR5 activation values were 1267.2 and 840 in the original getter convention. All four profiles passed the nonnegativity and consistency checks.
 
 The [first-fix workload regression](activation-energy-regression-2026-11-02.md) passed 12/12. LPDDR4 command energy increased in all three workloads, and all three GDDR5 command energies became positive. The numerical checks passed, and traffic, command counts, modeled times and copy energy matched at printed precision.
 

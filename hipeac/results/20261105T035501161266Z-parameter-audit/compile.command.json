@@ -3,9 +3,9 @@
   "-std=c++17",
   "-O2",
   "-Ilibpimeval/src",
-  "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/diagnostics/inspect_memory_parameters.cpp",
+  "./hipeac/diagnostics/inspect_memory_parameters.cpp",
   "-Llibpimeval/lib",
   "-lpimeval",
   "-o",
-  "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261105T035501161266Z-parameter-audit/probe.out"
+  "./hipeac/results/20261105T035501161266Z-parameter-audit/probe.out"
 ]

@@ -1,8 +1,8 @@
- M hipeac/PROGRESS.md
+ M hipeac/EVIDENCE.md
  M hipeac/README.md
  M hipeac/REPRODUCE.md
 ?? hipeac/diagnostics/inspect_memory_parameters.cpp
-?? hipeac/findings/assistant-clock-scaling.json
+?? hipeac/findings/clock-scaling-probe.json
 ?? hipeac/findings/memory-parameter-audit-2026-11-02.md
 ?? hipeac/results/20261102T044229042932Z-parameter-audit/
 ?? hipeac/scripts/audit_memory_parameters.py

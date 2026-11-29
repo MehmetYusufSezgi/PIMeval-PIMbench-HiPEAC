@@ -1,6 +1,6 @@
-# Ekin clock-period validation — 5 November 2026
+# pilot host clock-period validation — 5 November 2026
 
-Recorded from the Ekin terminal output. The clean rebuild regenerated `libpimeval.a` and relinked AXPY, GEMV and GEMM. The [rebuild log](../20261105T035451702049068Z-clock-unit-rebuild/clock-audit.log) contains the audit console output.
+Recorded from the pilot host terminal output. The clean rebuild regenerated `libpimeval.a` and relinked AXPY, GEMV and GEMM. The [rebuild log](../20261105T035451702049068Z-clock-unit-rebuild/clock-audit.log) contains the audit console output.
 
 | Memory profile | Clock period multiplier | Row-read time multiplier | Combined activation/precharge energy multiplier |
 | --- | ---: | ---: | ---: |

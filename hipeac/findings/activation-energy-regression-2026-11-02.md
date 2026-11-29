@@ -1,6 +1,6 @@
 # Corrected activation-energy workload regression — 2 November 2026
 
-The Ekin [first-fix regression](../results/20261102T040725003575Z-energy-regression) passed 12/12. The pre-commit review confirmed its summary against the captured logs and exit statuses.
+The pilot host [first-fix regression](../results/20261102T040725003575Z-energy-regression) passed 12/12. The pre-commit review confirmed its summary against the captured logs and exit statuses.
 
 All cases used bank-level PIM, bounded INT32 inputs, the original fixed geometry and four simulator threads. Inputs: AXPY length 1024; GEMV 64 x 32; GEMM (32 x 16) x (16 x 8).
 

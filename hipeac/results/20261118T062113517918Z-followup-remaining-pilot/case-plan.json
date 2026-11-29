@@ -2,11 +2,11 @@
   {
     "name": "aes-oracle",
     "workload": "aes",
-    "binary": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/aes-verified.out",
+    "binary": "./hipeac/results/20261118T062113517918Z-followup-remaining-pilot/aes-verified.out",
     "args": [
-      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/fixtures/aes-plain.bin",
-      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/fixtures/aes-key.bin",
-      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/fixtures/aes-expected.bin"
+      "./hipeac/results/20261118T062113517918Z-followup-remaining-pilot/fixtures/aes-plain.bin",
+      "./hipeac/results/20261118T062113517918Z-followup-remaining-pilot/fixtures/aes-key.bin",
+      "./hipeac/results/20261118T062113517918Z-followup-remaining-pilot/fixtures/aes-expected.bin"
     ],
     "markers": [
       "AES_ENCRYPT_VERIFIED_OPENSSL",
@@ -17,7 +17,7 @@
   {
     "name": "filter-key-0",
     "workload": "filter-by-key",
-    "binary": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/filter-bounded.out",
+    "binary": "./hipeac/results/20261118T062113517918Z-followup-remaining-pilot/filter-bounded.out",
     "args": [
       "-n",
       "1024",
@@ -32,7 +32,7 @@
   {
     "name": "filter-key-500",
     "workload": "filter-by-key",
-    "binary": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/filter-bounded.out",
+    "binary": "./hipeac/results/20261118T062113517918Z-followup-remaining-pilot/filter-bounded.out",
     "args": [
       "-n",
       "1024",
@@ -47,7 +47,7 @@
   {
     "name": "filter-key-1000",
     "workload": "filter-by-key",
-    "binary": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/filter-bounded.out",
+    "binary": "./hipeac/results/20261118T062113517918Z-followup-remaining-pilot/filter-bounded.out",
     "args": [
       "-n",
       "1024",

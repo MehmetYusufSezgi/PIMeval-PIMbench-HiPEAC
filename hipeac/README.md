@@ -1,22 +1,28 @@
-# HiPEAC study records
+# HiPEAC research artifacts
 
-This directory records the bank-level LPDDR4 and GDDR5 evaluation against DDR4 and HBM2. The PC checkpoint includes the two energy corrections, the 48-case size and bank-count matrix, and the 32-case GEMV and GEMM shape sweep.
+This study reproduces aspects of the published PIMeval/PIMbench characterization and extends it to a matched DDR4, LPDDR4, GDDR5, and HBM2 comparison. The manuscript covers 15 workloads on bit-serial, Fulcrum, and bank-level PIM and studies bank-level global data-line width. Two energy accounting fixes were merged upstream in [PR 324](https://github.com/UVA-LavaLab/PIMeval-PIMbench/pull/324). Isolated research drivers exercise the AES, k-means, and random-forest benchmark corrections proposed in [PR 325](https://github.com/UVA-LavaLab/PIMeval-PIMbench/pull/325).
 
-- [PROGRESS.md](PROGRESS.md): completed work, decisions, pending work and limitations.
-- [REPRODUCE.md](REPRODUCE.md) gives the build commands, the regression for both energy fixes, and the two experiment runners.
-- [Initial matrix](results/size-bank-matrix-2026-11-05.csv) combines the 48 Ekin cases and identifies each source capture.
-- [Shape sweep](results/20261106T040600853459Z-shape-sweep/) holds the 32 Ekin cases, including eight repeated controls.
-- [Results draft](report/HiPEAC_Results_Draft.md) and [comparison figures](report/HiPEAC_Initial_Matrix_Figures.pdf) present the PC evaluation.
-- [Clock regression](results/20261105T041851710339Z-clock-energy-regression/) holds the 12-case comparison with both energy fixes.
-- [findings/memory-parameter-audit-2026-11-02.md](findings/memory-parameter-audit-2026-11-02.md): profile table, bandwidth/geometry interpretation and unresolved energy-unit questions.
-- [scripts/audit_memory_parameters.py](scripts/audit_memory_parameters.py): collect compiled parameters and controlled clock-scaling observations from the current checkout.
+## Reproduce
 
-## Recording future work
+Use Linux with Bash, GNU Make, a C++17 compiler, Python 3.8 or later, and ripgrep. The recorded paper-scale commands also use GNU coreutils and GNU time. AES reference checks use OpenSSL. The [reproduction guide](REPRODUCE.md) gives build commands, the pinned source export for Host B, and instructions for replaying captures into new output directories. Some full-size functional runs require tens of GiB of host RAM.
 
-For each session, append a dated entry to PROGRESS.md with the code revision, changed files, commands, outcome and next step. Save small raw logs, the platform/environment, input dimensions and configurations under a new directory in hipeac/results/. Keep results from different PCs and dates separate.
+## Results and logs
 
-Commit reviewed records with the corresponding changes. Record failed experiments as failures. A successful build or a zero exit code alone is not a numerical correctness result: the original AXPY/GEMM verifiers can print a mismatch without returning a failing exit status.
+| Record | Contents |
+| --- | --- |
+| [Paper-scale comparison](results/paper-scale-comparison-2026-11-21.csv) | Host B profile comparisons with geometry, evidence basis, traffic, model estimates, and source summaries. |
+| [Corrected benchmark comparison](results/corrected-benchmark-comparison-2026-11-22.csv) | AES encryption/decryption, random forest, and k-means, with per-case logs. |
+| [Functional checks](results/overnight-functional-checks-2026-11-21.csv) | Prefix sum, chunked vector addition, filter-by-key, and radix sort. |
+| [GDL width sweep](results/paper-scale-gdl-sweep-2026-11-21.csv) | Data for the manuscript's width-sensitivity figure. |
+| [Energy regressions](findings/activation-energy-regression-2026-11-02.md) | First-fix workload comparisons. The [clock regression](results/20261105T041851710339Z-clock-energy-regression/) records results with both corrections. |
+| [Pilot results](report/pilot-results.md) | Separate size/bank and shape studies, with the source ledgers for the pilot figures. |
 
-The first archived logs were extracted from terminal output supplied by the user. They are labelled transcript copies; their process exit statuses and simulator wall times were not captured. Future tee captures should be saved directly in this directory.
+The ledgers link to capture directories under [results](results/). These contain logs, commands, configuration snapshots, and diagnostic drivers where available. [Evidence notes](EVIDENCE.md) document controls, provenance, and limits. [Workload mapping](findings/paper-workload-mapping-2026-11-21.md) records inputs and unresolved settings. The Host A reproduction, histogram, downsampling, and VGG captures are on the separate Host A branch at this stage. The combined manuscript tables and plotting source are absent from this branch.
 
-Build outputs (*.out, *.o and libpimeval build/library directories) remain covered by the original .gitignore. Keep the original repository license and attribution.
+Functional checks compare computed outputs with a host reference or known answer. Analysis-mode runs estimate command and transfer statistics without computing the outputs. The modeled copy-plus-command subtotal excludes host processing. Keep chunked or reduced-size functional controls distinct from monolithic analytical runs.
+
+## Capture provenance
+
+The [publication edits manifest](results/publication-edits.tsv) identifies public capture copies with normalized checkout paths or machine labels and gives the SHA-256 hashes before and after those edits. Relative checkout paths in those records are based at the repository root. Capture-time hash inventories describe the original artifacts. The 30 October DDR4 logs were extracted from terminal output, with no recorded process exit status or wall time. The original capture tree is available at the starting research commit `5ba261da984ec2edaa4d8a078b2ca19794815feb`.
+
+PIMeval and PIMbench are from the [UVA LavaLab upstream project](https://github.com/UVA-LavaLab/PIMeval-PIMbench) under the repository's [MIT license](../LICENSE).

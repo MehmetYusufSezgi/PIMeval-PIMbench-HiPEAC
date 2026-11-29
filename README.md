@@ -1,3 +1,23 @@
+# HiPEAC 2027 PIMeval/PIMbench artifact
+
+Mehmet Yusuf Sezgi and Rana Elif Albayrak, advised by Prof. Süleyman Tosun, Hacettepe University.
+
+This artifact accompanies *Processing in Memory Using PIMeval: A Reproduction and Extension to LPDDR4 and GDDR5*. We reproduce parts of the published DDR4/HBM2 characterization, compare four DRAM profiles across three PIM architectures, and examine bank-level datapath-width sensitivity. The artifact records two upstream energy-accounting corrections and three proposed benchmark correctness fixes.
+
+The [artifact index](hipeac/README.md) links the result ledgers and supporting logs. The [reproduction guide](hipeac/REPRODUCE.md) records dependencies, pinned snapshots, experiment commands, and the distinctions between functional checks and analytical model results.
+
+For a bounded build and energy regression, run from the repository root with GNU Make, a C++17 compiler, Bash, and Python 3.8 or later.
+
+```bash
+make -C libpimeval -j4
+make -C PIMbench/axpy/PIM -j4
+make -C PIMbench/gemv/PIM -j4
+make -C PIMbench/gemm/PIM -j4
+python3 -B hipeac/scripts/run_energy_regression.py --clock-fix
+```
+
+The documentation below is from the [UVA LavaLab PIMeval/PIMbench project](https://github.com/UVA-LavaLab/PIMeval-PIMbench). See the [MIT license](LICENSE).
+
 ## PIMeval Simulator and PIMbench Suite
 
 ![Contribution](https://img.shields.io/badge/Contribution-Welcome-blue) ![License](https://img.shields.io/badge/license-MIT-green.svg)

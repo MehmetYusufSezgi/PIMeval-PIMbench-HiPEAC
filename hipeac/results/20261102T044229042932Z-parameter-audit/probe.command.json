@@ -1,11 +1,11 @@
 [
-  "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261102T044229042932Z-parameter-audit/probe.out",
-  "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261102T044229042932Z-parameter-audit/ddr4.ini",
-  "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261102T044229042932Z-parameter-audit/ddr4-tck2.ini",
-  "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261102T044229042932Z-parameter-audit/lpddr4.ini",
-  "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261102T044229042932Z-parameter-audit/lpddr4-tck2.ini",
-  "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261102T044229042932Z-parameter-audit/gddr5.ini",
-  "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261102T044229042932Z-parameter-audit/gddr5-tck2.ini",
-  "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261102T044229042932Z-parameter-audit/hbm2.ini",
-  "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261102T044229042932Z-parameter-audit/hbm2-tck2.ini"
+  "./hipeac/results/20261102T044229042932Z-parameter-audit/probe.out",
+  "./hipeac/results/20261102T044229042932Z-parameter-audit/ddr4.ini",
+  "./hipeac/results/20261102T044229042932Z-parameter-audit/ddr4-tck2.ini",
+  "./hipeac/results/20261102T044229042932Z-parameter-audit/lpddr4.ini",
+  "./hipeac/results/20261102T044229042932Z-parameter-audit/lpddr4-tck2.ini",
+  "./hipeac/results/20261102T044229042932Z-parameter-audit/gddr5.ini",
+  "./hipeac/results/20261102T044229042932Z-parameter-audit/gddr5-tck2.ini",
+  "./hipeac/results/20261102T044229042932Z-parameter-audit/hbm2.ini",
+  "./hipeac/results/20261102T044229042932Z-parameter-audit/hbm2-tck2.ini"
 ]

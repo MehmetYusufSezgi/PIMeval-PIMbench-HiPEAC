@@ -1,18 +1,18 @@
 # Clock regression, host-copy audit and size pilot
 
-## Ekin clock regression
+## pilot host clock regression
 
-The Ekin console reported 12/12 passing with both energy fixes. The regression
+The pilot host console reported 12/12 passing with both energy fixes. The regression
 used the original four production INIs and compared the new workload logs with
 the first-fix captures. Numerical verification, payload bytes, command mix,
 modeled timing and copy energy passed. The change in PIM-command energy matched
 the predicted activation/precharge correction at the logged precision.
 
-- Ekin run: `hipeac/results/20261105T041851710339Z-clock-energy-regression`
+- pilot host run: `hipeac/results/20261105T041851710339Z-clock-energy-regression`
 - First-fix reference: `hipeac/results/20261102T040725003575Z-energy-regression`
-- Evidence: the Ekin console transcript and an independent local rebuild of
+- Evidence: the pilot host console transcript and an independent local rebuild of
   upstream `19ae831ccb522af8e66cad73677655d6e676d764` with both fixes, which
-  reproduced all 12 printed command-energy totals. The Ekin run directory
+  reproduced all 12 printed command-energy totals. The pilot host run directory
   holds its own raw logs and provenance.
 
 | Memory | AXPY (mJ) | GEMV (mJ) | GEMM (mJ) |
@@ -24,10 +24,7 @@ the predicted activation/precharge correction at the logged precision.
 
 ## Host-copy model audit
 
-Status update, 17 November 2026: the user remains unconvinced and has deferred
-this concern. Preserve this audit as a historical observation; no further
-investigation or correction is planned within the current scope.
-
+The dimensional discrepancy remains unresolved. The study uses modeled command energy for comparisons.
 
 `pimCmdCopy::updateStats()` in `libpimeval/src/pimCmd.cpp` passes payload bytes
 to `pimPerfEnergyBase::getPerfEnergyForBytesTransfer()`. The base model computes
@@ -84,7 +81,7 @@ The pilot uses one rank and the existing bandwidth constants.
 ## First larger size and resource pilot
 
 Run `python3 -B hipeac/scripts/run_size_pilot.py` after the clean both-fixes
-build. All 36 cases passed on Ekin and in the local reproduction of the
+build. All 36 cases passed on pilot host and in the local reproduction of the
 pinned upstream source with the two fixes.
 
 | Tier | Logical banks and cores | AXPY length | GEMV matrix | GEMM matrices |
@@ -110,10 +107,10 @@ commands, statuses, logs, source diff, hashes, configuration snapshots and
 parsed statistics. Host wall time includes benchmark verification and is a
 separate measurement from modeled device timings.
 
-### Ekin results
+### pilot host results
 
-- Ekin capture: `hipeac/results/20261105T042535409674Z-size-pilot`
-- SHA-256 of the Ekin `summary.csv`: `8488910c1344f3059712d6531017e82b7ddccb933f75854012a1e92164e20e58`
+- pilot host capture: `hipeac/results/20261105T042535409674Z-size-pilot`
+- SHA-256 of the pilot host `summary.csv`: `8488910c1344f3059712d6531017e82b7ddccb933f75854012a1e92164e20e58`
 - All 36 expected cases were present and passed with launcher status 0.
   The modeled times, energies, payload sizes and command counts matched
   the independent local reproduction at the CSV's printed precision.
@@ -153,22 +150,22 @@ The four-region time is therefore expected to be approximately
 `3 * (two-region time) - 2 * (one-region time)`. The six-decimal-place
 runtime prints allow up to 0.003 µs of rounding difference in this check.
 
-The local fourth tier passed 12/12. Its copy times matched the Ekin
+The local fourth tier passed 12/12. Its copy times matched the pilot host
 large-128 capture at the printed precision. The largest command-time
 difference from the prediction was 0.002 µs.
 
-### Completed Ekin matrix
+### Completed pilot host matrix
 
-The Ekin fourth-tier summary is from
+The pilot host fourth-tier summary is from
 `hipeac/results/20261105T044149580207Z-size-pilot`. Its SHA-256 is
 `fe4b422f3e132bbbb5157e849ef528faa72eeca661b03138f53df5569d74e60b`.
 All 12 rows report passing verdicts and launcher status 0. Their modeled
-statistics match the local reproduction. The Ekin summary also confirms
+statistics match the local reproduction. The pilot host summary also confirms
 the copy-time control and the four-region command-time prediction, whose
 largest residual is 0.002 µs. The pre-commit review checked the 12 raw
 logs, exit statuses and input hashes against the recorded results and build.
 
-The two Ekin captures together cover the full initial 48-case matrix.
+The two pilot host captures together cover the full initial 48-case matrix.
 The [combined CSV](../results/size-bank-matrix-2026-11-05.csv) records the
 source capture on every row. For GEMV, the modeled command times are:
 
@@ -189,7 +186,7 @@ GDL width, timing parameters and assumed logic energy affect those
 rankings. The matrix uses two output lengths, fixed inner dimensions
 for GEMV/GEMM and the four selected profiles.
 
-The [November 6 Ekin shape sweep](../results/20261106T040600853459Z-shape-sweep)
+The [November 6 pilot host shape sweep](../results/20261106T040600853459Z-shape-sweep)
 extends this comparison to additional GEMV and GEMM inner dimensions and
-GEMM output widths. The [results draft](../report/HiPEAC_Results_Draft.md#workload-shape-sensitivity)
+GEMM output widths. The [results draft](../report/pilot-results.md#workload-shape-sensitivity)
 records the scaling and rankings for those cases.

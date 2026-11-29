@@ -1,3 +1,3 @@
-make: Entering directory '/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/.hipeac-paper-scale/PIMbench/histogram/PIM'
+make: Entering directory './.hipeac-paper-scale/PIMbench/histogram/PIM'
 g++ hist.cpp -std=c++17 -Wall -I../../../libpimeval/include -I../../../util -L../../../libpimeval/lib -lpimeval -O3 -Wno-unknown-pragmas -o hist.out
-make: Leaving directory '/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/.hipeac-paper-scale/PIMbench/histogram/PIM'
+make: Leaving directory './.hipeac-paper-scale/PIMbench/histogram/PIM'

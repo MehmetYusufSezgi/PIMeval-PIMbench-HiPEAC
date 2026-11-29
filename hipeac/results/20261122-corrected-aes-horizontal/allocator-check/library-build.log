@@ -1,4 +1,4 @@
-make: Entering directory '/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/.hipeac-paper-scale/aes-first-free-lib'
+make: Entering directory './.hipeac-paper-scale/aes-first-free-lib'
 mkdir -p build
 mkdir -p lib
 g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/libpimeval.cpp -o build/libpimeval.o
@@ -25,4 +25,4 @@ g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVI
 g++ -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE  -c src/pimUtils.cpp -o build/pimUtils.o
 ar rcs lib/libpimeval.a build/libpimeval.o build/pimCmd.o build/pimCmdFuse.o build/pimCore.o build/pimDevice.o build/pimParamsDDRDram.o build/pimParamsDram.o build/pimParamsGDDRDram.o build/pimParamsHBMDram.o build/pimParamsLPDDRDram.o build/pimPerfEnergyAim.o build/pimPerfEnergyAquabolt.o build/pimPerfEnergyBankLevel.o build/pimPerfEnergyBase.o build/pimPerfEnergyBitSerial.o build/pimPerfEnergyFulcrum.o build/pimPerfEnergyTables.o build/pimResMgr.o build/pimSim.o build/pimSimConfig.o build/pimStats.o build/pimUtils.o 
 INFO: libpimeval target = perf, CXXFLAGS = -Wall -Wextra -std=c++17 -O3 -Wno-unused-parameter -DPIM_SIM_TARGET=PIM_DEVICE_NONE
-make: Leaving directory '/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/.hipeac-paper-scale/aes-first-free-lib'
+make: Leaving directory './.hipeac-paper-scale/aes-first-free-lib'

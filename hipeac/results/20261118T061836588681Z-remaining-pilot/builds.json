@@ -182,7 +182,7 @@
       "-lpimeval",
       "-pthread",
       "-o",
-      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/aes-verified.out"
+      "./hipeac/results/20261118T061836588681Z-remaining-pilot/aes-verified.out"
     ],
     "exit_status": 0,
     "wall_seconds": 1.8696382560001439
@@ -203,7 +203,7 @@
       "-lpimeval",
       "-pthread",
       "-o",
-      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/kmeans-verified.out"
+      "./hipeac/results/20261118T061836588681Z-remaining-pilot/kmeans-verified.out"
     ],
     "exit_status": 0,
     "wall_seconds": 0.9681213089997982
@@ -224,7 +224,7 @@
       "-lpimeval",
       "-pthread",
       "-o",
-      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/random-forest-verified.out"
+      "./hipeac/results/20261118T061836588681Z-remaining-pilot/random-forest-verified.out"
     ],
     "exit_status": 0,
     "wall_seconds": 0.8672136070008492
@@ -240,9 +240,9 @@
       "-nosalt",
       "-nopad",
       "-in",
-      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/aes-plain.bin",
+      "./hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/aes-plain.bin",
       "-out",
-      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/aes-expected.bin"
+      "./hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/aes-expected.bin"
     ],
     "exit_status": 0,
     "wall_seconds": 0.007971674999680545

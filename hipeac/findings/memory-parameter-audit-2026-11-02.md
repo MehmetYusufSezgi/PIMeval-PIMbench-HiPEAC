@@ -6,7 +6,7 @@ This note records the audit after the activation cycle-count fix and before the 
 
 This source audit uses upstream revision 19ae831ccb522af8e66cad73677655d6e676d764 plus the two already-validated LPDDR/GDDR activation corrections. Relevant base/bank-level/device/configuration files were fetched at that exact revision. Parameter-source blobs already fetched from the documentation-only descendant 9d0ab1d were retained; they are unchanged by that documentation commit. Saved source bytes were checked against the returned Git blob hashes before inspection.
 
-The four INIs are the original profiles used by the 12-case study. The assistant's initial parameter probe used the parameter factory, constructors and utilities with the two activation multipliers corrected. The Ekin observations are recorded below.
+The four INIs are the original profiles used by the 12-case study. The initial off-host parameter probe used the parameter factory, constructors and utilities with the two activation multipliers corrected. The pilot host observations are recorded below.
 
 ## Selected model parameters
 
@@ -42,7 +42,7 @@ The transfer equation is bytes / (rankBW * numRanks * 1024^3 / 1000), yielding m
 2. The host-copy path multiplies m_eW or m_eR, already stored as mJ, by msRuntime, then adds a W * ms background term. Under the declared units, the first term has units mJ*ms rather than mJ. Resolving the intended event count versus power interpretation requires a separate model decision. No correction is included in this audit.
 3. Current values and the bank-level arithmetic-energy constants require provenance/operating-condition review. The paper describes Micron-based DRAM energy and Fulcrum-derived ALU energy; the profile filenames alone do not identify manufacturer part numbers or establish a common current measurement condition across technologies.
 
-The first issue was exercised with temporary INI copies where only tCK was doubled. On the assistant's real compiled parameter implementation, every profile showed row-read/read-energy/write-energy ratios of 2, but activation, precharge and combined getter ratios of 1. See assistant-clock-scaling.json. This is a controlled unit-sensitivity experiment, not a proposal that real-device current remains constant when its clock changes. It does not invalidate the earlier algebraic correction; it demonstrates why energy calibration remained a separate audit item.
+The first issue was exercised with temporary INI copies where only tCK was doubled. In the compiled parameter probe, every profile showed row-read/read-energy/write-energy ratios of 2, but activation, precharge and combined getter ratios of 1. See clock-scaling-probe.json. This is a controlled unit-sensitivity experiment, not a proposal that real-device current remains constant when its clock changes. It does not invalidate the earlier algebraic correction; it demonstrates why energy calibration remained a separate audit item.
 
 ## Collect the current private checkout
 
@@ -54,11 +54,11 @@ python3 hipeac/scripts/audit_memory_parameters.py
 
 The standard-library collector compiles a read-only C++ probe against the existing libpimeval.a and creates a fresh timestamped results directory. It saves the real revision, working status, source diff against the pinned baseline, source/library/config hashes, INI fields, exact commands, compiler/probe logs and exit statuses, parameters.csv and clock-scaling.json. Only temporary copies inside the results directory receive the changed tCK. It does not change production INIs, model source or existing evidence, and performs no workload runs.
 
-Exit zero means collection completed. The ratios describe the modeled parameters. The assistant validated the collector against the pinned parameter implementation with the two initial corrections, including a comparison of the production profile bytes.
+Exit zero means collection completed. The ratios describe the modeled parameters. The collector was validated against the pinned parameter implementation with the two initial corrections, including a comparison of the production profile bytes.
 
 ## Consequences for the main study
 
-The Ekin [November 2 audit](../results/20261102T044229042932Z-parameter-audit) reproduced row-read ×2 and combined ACT/PRE ×1 for all four profiles when tCK doubled. After applying the [clock-period correction](clock-energy-units-2026-11-02.md), the [November 5 audit](../results/20261105T035501161266Z-parameter-audit/REVIEW.md) recorded combined ACT/PRE ×2 for every profile and a pass across all eight parameter rows. The subsequent [workload regression](../results/20261105T041851710339Z-clock-energy-regression) passed 12/12.
+The pilot host [November 2 audit](../results/20261102T044229042932Z-parameter-audit) reproduced row-read ×2 and combined ACT/PRE ×1 for all four profiles when tCK doubled. After applying the [clock-period correction](clock-energy-units-2026-11-02.md), the [November 5 audit](../results/20261105T035501161266Z-parameter-audit/REVIEW.md) recorded combined ACT/PRE ×2 for every profile and a pass across all eight parameter rows. The subsequent [workload regression](../results/20261105T041851710339Z-clock-energy-regression) passed 12/12.
 
 - Keep performance/copy/energy results separate and describe the current geometry as a controlled model comparison.
 - Use the actual 128/256/256/256-bit widths and documented bandwidth convention when interpreting results.

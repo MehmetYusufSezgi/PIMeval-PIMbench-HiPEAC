@@ -1,0 +1,4 @@
+date,host,baseline_commit,architecture,memory,datatype,workload,input_shape,h2d_bytes,d2h_bytes,total_copy_bytes,copy_runtime_ms,pim_command_runtime_ms,copy_energy_mj,pim_command_energy_mj,pim_command_count,verification_evidence,process_exit_code,simulator_wall_seconds
+2026-10-30,pilot-host,19ae831ccb522af8e66cad73677655d6e676d764,BANK_LEVEL,DDR4,INT32,AXPY,1024,8192,4096,12288,0.000447,0.000175,0.000120,0.002127,1,no_mismatch_reported,,
+2026-10-30,pilot-host,19ae831ccb522af8e66cad73677655d6e676d764,BANK_LEVEL,DDR4,INT32,GEMV,64x32,8192,256,8448,0.000307,0.004930,0.000083,0.067694,33,explicit_correct_answer,,
+2026-10-30,pilot-host,19ae831ccb522af8e66cad73677655d6e676d764,BANK_LEVEL,DDR4,INT32,GEMM,32x16_times_16x8,16384,1024,17408,0.000633,0.039120,0.000170,0.409705,264,verification_ran_no_mismatch_reported,,

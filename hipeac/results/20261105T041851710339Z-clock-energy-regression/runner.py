@@ -75,8 +75,8 @@ def sha256(path):
 
 
 def original_log(memory, kernel):
-    directory = ("2026-10-30-ekin-ddr4" if memory == "ddr4"
-                 else "20261030T043406Z-ekin-memory-smoke")
+    directory = ("2026-10-30-ddr4-baseline" if memory == "ddr4"
+                 else "20261030T043406Z-memory-smoke")
     return ROOT / "hipeac/results" / directory / (kernel + "-" + memory + ".log")
 
 

@@ -1,1 +1,1 @@
-/usr/bin/python3 app_launcher.py 1 /home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/filter-bounded.out --mem-config configs/taco/DDR4_8Gb_x16_3200.ini --ra 1 --ba 128 --sa 32 --ro 1024 --co 8192 --max-threads 4 --load-balance 1 -n 1024 -k 500
+/usr/bin/python3 app_launcher.py 1 ./hipeac/results/20261118T062113517918Z-followup-remaining-pilot/filter-bounded.out --mem-config configs/taco/DDR4_8Gb_x16_3200.ini --ra 1 --ba 128 --sa 32 --ro 1024 --co 8192 --max-threads 4 --load-balance 1 -n 1024 -k 500

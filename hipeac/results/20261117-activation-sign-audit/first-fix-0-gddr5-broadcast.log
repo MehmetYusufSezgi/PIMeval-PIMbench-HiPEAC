@@ -1,7 +1,7 @@
 ----------------------------------------
 PIM-Config: Debug Flags = 0x0
 PIM-Config: Simulator Config File: <NONE>
-PIM-Config: Memory Config File: /home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261117-activation-sign-audit/original-source/configs/gddr/GDDR5_8Gb_x32.ini
+PIM-Config: Memory Config File: ./hipeac/results/20261117-activation-sign-audit/original-source/configs/gddr/GDDR5_8Gb_x32.ini
 PIM-Config: Memory Protocol: GDDR
 PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BITSIMD_V
 PIM-Config: #ranks = 1, #banksPerRank = 128, #subarraysPerBank = 32, #rowsPerSubarray = 1024, #colsPerSubarray = 8192

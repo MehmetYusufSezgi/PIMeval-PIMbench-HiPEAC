@@ -1,0 +1,45 @@
+{
+  "execution_environment": "independent validation container",
+  "scope": "Real compiled parameter factory/getters; no workload execution",
+  "source_baseline": "19ae831ccb522af8e66cad73677655d6e676d764",
+  "source_correction": "Previously validated two LPDDR/GDDR activation multipliers",
+  "experiment": "Double only tCK in temporary profile copies; hold current and cycle parameters constant",
+  "observations": {
+    "ddr4": {
+      "tck_ns_ratio": 2.0,
+      "row_read_ns_ratio": 2.0,
+      "activate_raw_ratio": 1.0,
+      "precharge_raw_ratio": 1.0,
+      "actpre_raw_ratio": 1.0,
+      "read_raw_ratio": 2.0,
+      "write_raw_ratio": 2.0
+    },
+    "lpddr4": {
+      "tck_ns_ratio": 2.0,
+      "row_read_ns_ratio": 2.0,
+      "activate_raw_ratio": 1.0,
+      "precharge_raw_ratio": 1.0,
+      "actpre_raw_ratio": 1.0,
+      "read_raw_ratio": 2.0,
+      "write_raw_ratio": 2.0
+    },
+    "gddr5": {
+      "tck_ns_ratio": 2.0,
+      "row_read_ns_ratio": 2.0,
+      "activate_raw_ratio": 1.0,
+      "precharge_raw_ratio": 1.0,
+      "actpre_raw_ratio": 1.0,
+      "read_raw_ratio": 2.0,
+      "write_raw_ratio": 2.0
+    },
+    "hbm2": {
+      "tck_ns_ratio": 2.0,
+      "row_read_ns_ratio": 2.0,
+      "activate_raw_ratio": 1.0,
+      "precharge_raw_ratio": 1.0,
+      "actpre_raw_ratio": 1.0,
+      "read_raw_ratio": 2.000000000004146,
+      "write_raw_ratio": 1.999999999996879
+    }
+  }
+}

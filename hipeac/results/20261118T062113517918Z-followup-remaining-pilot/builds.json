@@ -62,7 +62,7 @@
       "-lpimeval",
       "-pthread",
       "-o",
-      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/aes-verified.out"
+      "./hipeac/results/20261118T062113517918Z-followup-remaining-pilot/aes-verified.out"
     ],
     "exit_status": 0,
     "wall_seconds": 1.9693089860002146
@@ -76,12 +76,12 @@
       "-Wno-unknown-pragmas",
       "-Ilibpimeval/include",
       "-Iutil",
-      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/filter-bounded.cpp",
+      "./hipeac/results/20261118T062113517918Z-followup-remaining-pilot/filter-bounded.cpp",
       "-Llibpimeval/lib",
       "-lpimeval",
       "-pthread",
       "-o",
-      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/filter-bounded.out"
+      "./hipeac/results/20261118T062113517918Z-followup-remaining-pilot/filter-bounded.out"
     ],
     "exit_status": 0,
     "wall_seconds": 0.7158548689994859
@@ -97,9 +97,9 @@
       "-nosalt",
       "-nopad",
       "-in",
-      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/fixtures/aes-plain.bin",
+      "./hipeac/results/20261118T062113517918Z-followup-remaining-pilot/fixtures/aes-plain.bin",
       "-out",
-      "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T062113517918Z-followup-remaining-pilot/fixtures/aes-expected.bin"
+      "./hipeac/results/20261118T062113517918Z-followup-remaining-pilot/fixtures/aes-expected.bin"
     ],
     "exit_status": 0,
     "wall_seconds": 0.007857259999582311

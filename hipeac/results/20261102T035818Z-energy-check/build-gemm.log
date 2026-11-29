@@ -1,0 +1,3 @@
+make: Entering directory './PIMbench/gemm/PIM'
+g++ gemm.cpp -std=c++17 -Wall -I../../../libpimeval/include -I../../../util -L../../../libpimeval/lib -lpimeval -O3 -Wno-unknown-pragmas -o gemm.out
+make: Leaving directory './PIMbench/gemm/PIM'

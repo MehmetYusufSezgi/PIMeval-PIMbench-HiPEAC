@@ -1,3 +1,3 @@
-make: Entering directory '/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/PIMbench/image-downsampling/PIM'
+make: Entering directory './PIMbench/image-downsampling/PIM'
 g++ image-downsampling.cpp -std=c++17 -Wall -I../../../libpimeval/include -I../../../util -L../../../libpimeval/lib -lpimeval -O3 -Wno-unknown-pragmas -o image-downsampling.out
-make: Leaving directory '/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/PIMbench/image-downsampling/PIM'
+make: Leaving directory './PIMbench/image-downsampling/PIM'

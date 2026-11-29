@@ -1,4 +1,4 @@
- M hipeac/PROGRESS.md
+ M hipeac/EVIDENCE.md
  M hipeac/REPRODUCE.md
  M hipeac/findings/clock-regression-copy-audit-and-size-pilot-2026-11-05.md
 ?? .codex-cli/

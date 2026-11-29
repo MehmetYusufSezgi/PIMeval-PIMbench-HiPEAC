@@ -1,6 +1,6 @@
 {
   "revision": "19ae831ccb522af8e66cad73677655d6e676d764",
-  "host": "ekin",
+  "host": "pilot-host",
   "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
   "purpose": "Test whether original negative activation energy is compensated before reported broadcast totals."
 }

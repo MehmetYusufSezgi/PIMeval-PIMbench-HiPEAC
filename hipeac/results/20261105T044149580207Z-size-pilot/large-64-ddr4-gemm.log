@@ -2,7 +2,7 @@ Running GEMM on PIM for matrix of row: 65536 column: 32 and matrix of row: 32 co
 ----------------------------------------
 PIM-Config: Debug Flags = 0x0
 PIM-Config: Simulator Config File: <NONE>
-PIM-Config: Memory Config File: /home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/configs/taco/DDR4_8Gb_x16_3200.ini
+PIM-Config: Memory Config File: ./configs/taco/DDR4_8Gb_x16_3200.ini
 PIM-Config: Memory Protocol: DDR
 PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BANK_LEVEL
 PIM-Config: #ranks = 1, #banksPerRank = 64, #subarraysPerBank = 32, #rowsPerSubarray = 1024, #colsPerSubarray = 8192

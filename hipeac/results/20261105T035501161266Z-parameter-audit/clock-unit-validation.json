@@ -1,5 +1,5 @@
 {
-  "reference_directory": "/home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261102T044229042932Z-parameter-audit",
+  "reference_directory": "./hipeac/results/20261102T044229042932Z-parameter-audit",
   "identical_original_ini_fields": true,
   "checked_rows": 8,
   "row_checks": [

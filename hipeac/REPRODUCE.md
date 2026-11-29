@@ -2,7 +2,7 @@
 
 Run these commands in Bash from the repository root with a C++17 compiler and Python 3.8 or later.
 
-## Current PC checkpoint
+## Build and bounded checks
 
 Build with both energy fixes applied. Clean the library before compiling so the build includes the parameter-header changes.
 
@@ -14,9 +14,9 @@ make -C PIMbench/gemv/PIM -j4
 make -C PIMbench/gemm/PIM -j4
 ```
 
-Stop and save the output if any build fails. For the archived original runs, libpimeval used PIM_SIM_TARGET=PIM_DEVICE_NONE; app_launcher.py selects bank-level PIM at runtime with target 3.
+For the archived original runs, libpimeval used PIM_SIM_TARGET=PIM_DEVICE_NONE; app_launcher.py selects bank-level PIM at runtime with target 3.
 
-Run the clock regression against the archived first-fix results, then reproduce the two PC experiments.
+Run the clock regression against the archived first-fix results, then reproduce the size and shape pilots.
 
 ```bash
 python3 -B hipeac/scripts/run_energy_regression.py --clock-fix
@@ -25,13 +25,13 @@ python3 -B hipeac/scripts/run_size_pilot.py --tier large-64
 python3 -B hipeac/scripts/run_size_pilot.py --tier shape-128
 ```
 
-The expected pass counts are 12, 36, 12 and 32. Compare the modeled results and verification against the Ekin captures linked below. Host wall time depends on the machine.
+The expected pass counts are 12, 36, 12 and 32. Compare the modeled results and verification against the pilot host captures linked below. Host wall time depends on the machine.
 
 ## Original DDR4 baseline
 
 ```bash
 set -o pipefail
-run_dir="hipeac/results/$(date -u +%Y%m%dT%H%M%SZ)-ekin-ddr4"
+run_dir="hipeac/results/$(date -u +%Y%m%dT%H%M%SZ)-ddr4-baseline"
 mkdir -p "$run_dir"
 git rev-parse HEAD > "$run_dir/commit.txt"
 git status --short > "$run_dir/working-tree.txt"
@@ -59,11 +59,11 @@ Use the same environment/toolchain record as the archived environment.txt, or co
 
 ## Original LPDDR4, GDDR5 and HBM2 smoke checks
 
-The first nine runs are recorded under results/20261030T043406Z-ekin-memory-smoke. Their functional checks passed; LPDDR/GDDR energy results require the correction described below. Repeat into a new directory after rebuilding the corrected model.
+The first nine runs are recorded under results/20261030T043406Z-memory-smoke. Their functional checks passed; LPDDR/GDDR energy results require the correction described below. Repeat into a new directory after rebuilding the corrected model.
 
 ```bash
 set -o pipefail
-run_dir="hipeac/results/$(date -u +%Y%m%dT%H%M%SZ)-ekin-memory-smoke"
+run_dir="hipeac/results/$(date -u +%Y%m%dT%H%M%SZ)-memory-smoke"
 mkdir -p "$run_dir"
 git rev-parse HEAD > "$run_dir/commit.txt"
 git status --short > "$run_dir/working-tree.txt"
@@ -128,21 +128,21 @@ Expected after correction: nonnegative=1 and consistent=1 for all four profiles,
 
 ## Historical first-fix workload regression
 
-The clean rebuild and parameter check passed on the Ekin PC on 2 November 2026. This command reproduces the historical stage with only the LPDDR/GDDR activation cycle-count fix. Use the `--clock-fix` command in the current checkpoint above for the build with both corrections.
+The clean rebuild and parameter check passed on the pilot host on 2 November 2026. This command reproduces the historical stage with only the LPDDR/GDDR activation cycle-count fix. Use the `--clock-fix` command in the current checkpoint above for the build with both corrections.
 
 ```bash
 python3 hipeac/scripts/run_energy_regression.py
 ```
 
-The runner executes AXPY 1024, GEMV 64 x 32 and GEMM (32 x 16) x (16 x 8) for DDR4, LPDDR4, GDDR5 and HBM2, using target 3, the original geometry, four simulator threads and verification enabled. It checks that the four INIs match the pinned baseline before running. Original raw logs under results/2026-10-30-ekin-ddr4 and results/20261030T043406Z-ekin-memory-smoke must be present.
+The runner executes AXPY 1024, GEMV 64 x 32 and GEMM (32 x 16) x (16 x 8) for DDR4, LPDDR4, GDDR5 and HBM2, using target 3, the original geometry, four simulator threads and verification enabled. It checks that the four INIs match the pinned baseline before running. Original raw logs under results/2026-10-30-ddr4-baseline and results/20261030T043406Z-memory-smoke must be present.
 
 Expected: 12/12 cases pass. For each case it requires zero launcher status, expected verification/configuration markers, no printed numerical mismatch, expected traffic/command counts, and completed statistics. It compares modeled times and copy energy exactly at their printed precision. DDR4/HBM2 command energy should be unchanged; LPDDR4/GDDR5 command energy should increase and all new total command energies should be nonnegative. AXPY/GEMM verification evidence is still limited to their original verifiers' output.
 
 Each run creates a fresh UTC timestamped results directory with the source parent revision, working-tree diff, source/binary/config/baseline hashes, INI snapshots, exact commands, raw logs, exit statuses, per-case validation.json and summary.csv. A copy of the runner is included. Simulator wall time is measured separately from analytical copy/command time. Existing results are never overwritten. A nonzero runner exit or fewer than 12 passing cases requires inspection before claiming success.
 
-The runner captures uncommitted source changes as well as the parent commit. It does not rebuild, commit, push, update PROGRESS.md automatically or establish physical energy calibration. Save its outcome and review the logs before the next commit.
+The runner records working-tree source changes and the parent commit. Build the library and benchmarks before running it. The comparison checks internal model consistency.
 
-Runner validation in the assistant environment: parsed all 12 original logs, then exercised simulated successful output and deliberate negative-energy, zero-exit numerical-mismatch, timing-change, reference-energy-change and missing-statistics cases. Each injected fault caused a failure. A modified INI was rejected before execution. These checks validate the collection/comparison tool; they are not actual corrected PIM workload runs on either PC.
+Off-host runner validation: parsed all 12 original logs, then exercised simulated successful output and deliberate negative-energy, zero-exit numerical-mismatch, timing-change, reference-energy-change and missing-statistics cases. Each injected fault caused a failure. A modified INI was rejected before execution. These checks validate the collection/comparison tool; they are not actual corrected PIM workload runs on either PC.
 
 ## Current-checkout parameter audit
 
@@ -156,7 +156,7 @@ This compiles the new C++ inspector against the current library and saves a fres
 
 ## Separate activation/precharge clock-unit correction
 
-The Ekin audit recorded at results/20261102T044229042932Z-parameter-audit reproduced the missing clock dependence in all four activation/precharge parameter classes. The clock-period correction multiplies the three affected energy getters by tCK. Run the clean rebuild and comparison with the correction applied.
+The pilot host audit recorded at results/20261102T044229042932Z-parameter-audit reproduced the missing clock dependence in all four activation/precharge parameter classes. The clock-period correction multiplies the three affected energy getters by tCK. Run the clean rebuild and comparison with the correction applied.
 
 ```bash
 bash hipeac/scripts/check_clock_energy_fix.sh \
@@ -171,7 +171,7 @@ After that clean rebuild, use the clock-specific workload comparison against the
 python3 -B hipeac/scripts/run_energy_regression.py --clock-fix
 ```
 
-Expected: 12/12 cases pass. This mode predicts the change in PIM-command energy from the activation/precharge terms, with exact printed agreement for HBM2. The Ekin evidence is under [results/20261105T041851710339Z-clock-energy-regression](results/20261105T041851710339Z-clock-energy-regression).
+Expected: 12/12 cases pass. This mode predicts the change in PIM-command energy from the activation/precharge terms, with exact printed agreement for HBM2. The pilot host evidence is under [results/20261105T041851710339Z-clock-energy-regression](results/20261105T041851710339Z-clock-energy-regression).
 
 ## Size and bank-count comparison
 
@@ -182,7 +182,7 @@ python3 -B hipeac/scripts/run_size_pilot.py
 python3 -B hipeac/scripts/run_size_pilot.py --tier large-64
 ```
 
-Each invocation writes a fresh capture. The Ekin [36-case run](results/20261105T042535409674Z-size-pilot) and [12-case run](results/20261105T044149580207Z-size-pilot) form the [combined 48-case matrix](results/size-bank-matrix-2026-11-05.csv). The [pilot findings and copy audit](findings/clock-regression-copy-audit-and-size-pilot-2026-11-05.md) describe the workload shapes, transfer-energy limitation and expected command-time scaling.
+Each invocation writes a fresh capture. The pilot host [36-case run](results/20261105T042535409674Z-size-pilot) and [12-case run](results/20261105T044149580207Z-size-pilot) form the [combined 48-case matrix](results/size-bank-matrix-2026-11-05.csv). The [pilot findings and copy audit](findings/clock-regression-copy-audit-and-size-pilot-2026-11-05.md) describe the workload shapes, transfer-energy limitation and expected command-time scaling.
 
 ## GEMV and GEMM shape sweep
 
@@ -213,7 +213,7 @@ rows with `mid-128` in the initial matrix. For GEMM, the current benchmark
 streams the left matrix again for each output column, so the output-width
 sweep measures that implementation's transfer and command scaling.
 
-The [Ekin shape capture](results/20261106T040600853459Z-shape-sweep)
+The [pilot host shape capture](results/20261106T040600853459Z-shape-sweep)
 passed 32/32. Its modeled results match the local sweep, and all eight
 repeated cases agree with the initial `mid-128` values at printed precision.
 
@@ -280,9 +280,18 @@ input replay across profiles.
 
 ## Paper-scale extension (21 November 2026)
 
-Use `6cf3c053c68c95d2f11441081014047da9a26866` as the source checkpoint for these captures. The recorded commands expect its source export under `.hipeac-paper-scale` and should be run from the parent repository root. The [workload mapping](findings/paper-workload-mapping-2026-11-21.md) records input flags, dataset needs, architecture mappings, and unresolved details from the supplied TACO PDF.
+Use `6cf3c053c68c95d2f11441081014047da9a26866` as the source checkpoint for these captures. Export the pinned source and build the simulator and a representative workload from the repository root.
 
-The paper's ten-rank main configuration is passed directly via `PIMEVAL_*` environment variables because `app_launcher.py` requires a power-of-two rank count. The runs use the stock functional simulator and four simulator threads unless otherwise recorded. The capture scripts record exact commands before invocation, stdout and stderr, wall time and peak RSS when available, exit status, and the output-based verification decision. The smaller GEMV/GEMM probes and default-parameter k-NN runs are documented in [the progress log](PROGRESS.md).
+```bash
+mkdir .hipeac-paper-scale
+git archive 6cf3c053c68c95d2f11441081014047da9a26866 | tar -xf - -C .hipeac-paper-scale
+make -C .hipeac-paper-scale/libpimeval -j4
+make -C .hipeac-paper-scale/PIMbench/axpy/PIM -j4
+```
+
+Build each remaining executable as required by its capture script. The [workload mapping](findings/paper-workload-mapping-2026-11-21.md) records input flags, dataset needs, architecture mappings, and unresolved details from the supplied TACO PDF.
+
+The paper's ten-rank main configuration is passed directly via `PIMEVAL_*` environment variables because `app_launcher.py` requires a power-of-two rank count. The runs use the stock functional simulator and four simulator threads unless otherwise recorded. The capture scripts record exact commands before invocation, stdout and stderr, wall time and peak RSS when available, exit status, and the output-based verification decision. The smaller GEMV/GEMM probes and default-parameter k-NN runs are documented in [the evidence notes](EVIDENCE.md).
 
 Each capture has its own replay script. A replay overwrites its original case outputs, so copy the script and change its output directory to a new dated location before starting. To regenerate the summary CSVs from existing raw logs without rerunning a benchmark:
 

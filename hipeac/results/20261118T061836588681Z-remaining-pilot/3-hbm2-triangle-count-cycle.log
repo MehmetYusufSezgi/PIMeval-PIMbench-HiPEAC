@@ -1,11 +1,11 @@
-Running triangle count on input graph file: /home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/cycle.edges
+Running triangle count on input graph file: ./hipeac/results/20261118T061836588681Z-remaining-pilot/fixtures/cycle.edges
 Edge list size: 24
 Number of nodes: 12
 -----------createDevice-----------
 ----------------------------------------
 PIM-Config: Debug Flags = 0x0
 PIM-Config: Simulator Config File: <NONE>
-PIM-Config: Memory Config File: /home/ekin/Desktop/hipeac/PIMeval-PIMbench-HiPEAC/configs/hbm/HBM2_8Gb_x128.ini
+PIM-Config: Memory Config File: ./configs/hbm/HBM2_8Gb_x128.ini
 PIM-Config: Memory Protocol: HBM
 PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BANK_LEVEL
 PIM-Config: #ranks = 1, #banksPerRank = 128, #subarraysPerBank = 32, #rowsPerSubarray = 1024, #colsPerSubarray = 8192
