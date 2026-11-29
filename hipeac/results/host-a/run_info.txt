@@ -1,0 +1,14 @@
+Date:    Sat 21 Nov 2026 23:14:24 +03
+Machine: Linux 6.8.0-149-generic x86_64, 16 cores, 15 GB RAM
+Repo:    . @ 6cf3c05
+Scale:   1/1   Architectures: BitSerial,Fulcrum,Bank   Memories: DDR4,LPDDR4,GDDR5,HBM2
+Analysis mode: gemm,vgg13,vgg16,vgg19,random-forest
+Energy model: fix1+fix2  (fix1: LPDDR/GDDR tRAS, fix2: act/pre × tCK)
+Config:  10 ranks × 128 banks × 16 subarrays × 4096×8192 (derived from the Rank8 configs)
+  DDR4: configs/taco/DDR4_8Gb_x16_3200.ini
+  LPDDR4: configs/lpddr/LPDDR4_8Gb_x16_2400.ini
+  GDDR5: configs/gddr/GDDR5_8Gb_x32.ini
+  HBM2: configs/taco/HBM2_8Gb_x128.ini  (taco HBM configs; bank-level: 2048 rows/subarray)
+Note:    DDR4/LPDDR4/GDDR5 rank bandwidth is hard-coded as 25.6 GB/s (HBM2: 285);
+         copy times are therefore identical for the first three by construction.
+Missing: BFS, PageRank, ResNet (not in the public repo)

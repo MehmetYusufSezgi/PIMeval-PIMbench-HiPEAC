@@ -1,0 +1,70 @@
+# CMD: ./PIMbench/knn/PIM/knn.out -n 6710886 -d 2 -c hipeac/results/host-a/cfg/PIMeval_LPDDR4_Bank_Rank10.cfg
+# MEM: LPDDR4
+# ENERGY_MODEL: fix1+fix2
+# SCALE: 1
+# ANALYSIS_MODE: 0
+# NOTE: number of test points not given in the paper; repo default (20)
+Running KNN on PIM for datapoints: 6710886
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: hipeac/results/host-a/cfg/PIMeval_LPDDR4_Bank_Rank10.cfg
+PIM-Config: Memory Config File: hipeac/results/host-a/cfg//LPDDR4_8Gb_x16_2400.ini
+PIM-Config: Memory Protocol: LPDDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BANK_LEVEL
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 16
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate all subarrays within a bank as a single core
+PIM-Info: Created performance energy model for bank-level PIM
+PIM-Info: Created PIM device with 1280 cores of 65536 rows and 8192 columns.
+PIM-Info: Created thread pool with 15 threads.
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BANK_LEVEL
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 1280
+        Number of Rows per Core : 65536
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 39.010000
+                 Row Write (ns) : 39.010000
+                      tCCD (ns) : 3.320000
+Data Copy Stats:
+                                Host to Device : 53687088 bytes
+                                Device to Host : 536870880 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 590557968 bytes       2.148437 ms Estimated Runtime       4.846890 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                  abs.int32.h :         40       0.303058      32.933675       8.150789    6.90   50.02   43.08
+                                  add.int32.h :         20       0.227325      24.949081       5.379666   37.94   33.34   28.71
+                           sub_scalar.int32.h :         40       0.304818      33.049171       8.122305    7.44   49.73   42.83
+                              TOTAL --------- :        100       0.835200      90.931926       7.380121   13.32   46.57   40.11
+----------------------------------------
+Host elapsed time: 110.967 ms.
+	Command being timed: "./PIMbench/knn/PIM/knn.out -n 6710886 -d 2 -c hipeac/results/host-a/cfg/PIMeval_LPDDR4_Bank_Rank10.cfg"
+	User time (seconds): 18.19
+	System time (seconds): 13.15
+	Percent of CPU this job got: 1182%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 743004
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 191433
+	Voluntary context switches: 1225726
+	Involuntary context switches: 314
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+# EXIT: 0  WALL_S: 2

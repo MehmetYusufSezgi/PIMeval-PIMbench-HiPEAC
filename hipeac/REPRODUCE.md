@@ -315,3 +315,14 @@ The [functional check index](results/overnight-functional-checks-2026-11-21.csv)
 
 The [corrected benchmark index](results/corrected-benchmark-comparison-2026-11-22.csv) records the evidence basis, rank count, configuration and raw log for each case. Regenerate it with `python3 -B hipeac/scripts/summarize_corrected_benchmarks.py`. The captures contain the test drivers and replay scripts. The AES horizontal runner links the isolated allocator build under [allocator-check](results/20261122-corrected-aes-horizontal/allocator-check/). To rebuild it, first prepare the corrected AES driver and the analysis-storage library documented above, then run the allocator capture's `build.sh`, `control.sh`, and `check-placement.sh`. For the k-means modeled cases, the functional and analysis controls run before the full-size traces. Random forest uses the checked-in synthetic generator, 2,000 trees, depth 5 and 10 input dimensions.
 
+
+
+## Host A reproduction captures
+
+See the [Host A archive](results/host-a/) for the original capture layout, configuration snapshots, evidence modes, and provenance. Use a fresh output directory. Build the selected benchmarks against the recorded simulator before replay. The runner launches the full Host A campaign.
+
+```bash
+bash hipeac/scripts/run_host_a_paper.sh /path/to/pinned/source /path/to/new/output
+```
+
+The replay generates a new synthetic BMP unless one already exists at the documented output path. Consult the [manuscript evidence audit](MANUSCRIPT-EVIDENCE.md) for verification limits and the different treatments of workloads measured on both hosts.

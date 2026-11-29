@@ -1,0 +1,7 @@
+# Host A captures
+
+The [summary](summary.csv) indexes 132 captures across 11 workloads, three architectures, and four profiles. DDR4 logs use the architecture name; other logs use the profile and architecture. [Configuration snapshots](cfg/) specify the ten-rank geometry and selected profile. [Run metadata](run_info.txt) records the source checkpoint and energy corrections. The [runner](../../scripts/run_host_a_paper.sh) records commands and regenerates the CSV at the end of a replay. Its image fixture is generated from random bytes and the original BMP is absent.
+
+A zero exit status indicates completion and the presence of PIM statistics. GEMM, stock random forest, and the three VGG variants use analysis mode. The histogram and downsampling commands use the functional simulator with the verification flags left at their defaults (disabled). See the [manuscript evidence audit](../../MANUSCRIPT-EVIDENCE.md) for the matched selection and functional controls.
+
+The [publication edits manifest](publication-edits.tsv) labels public copies whose checkout or output paths were normalized and gives original and public SHA-256 hashes. The unchanged originals, including the pre-publication runner and capture directory, are recoverable from the Host A merge parent `dc2fafc7d70348c0b68218403210f2a6f18d856c` under its original paths. Captured metrics, profiles, and the summary CSV retain their original values.

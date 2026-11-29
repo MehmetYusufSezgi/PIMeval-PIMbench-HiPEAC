@@ -1,0 +1,69 @@
+# CMD: ./PIMbench/histogram/PIM/hist.out -i hipeac/results/host-a/data/image_21600x21600.bmp -c hipeac/results/host-a/cfg/PIMeval_HBM2_BitSerial_Rank10.cfg
+# MEM: HBM2
+# ENERGY_MODEL: fix1+fix2
+# SCALE: 1
+# ANALYSIS_MODE: 0
+# NOTE: 
+Input file : 'hipeac/results/host-a/data/image_21600x21600.bmp'
+This file has 1399680000 bytes of image data, 466560000 pixels
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: hipeac/results/host-a/cfg/PIMeval_HBM2_BitSerial_Rank10.cfg
+PIM-Config: Memory Config File: hipeac/results/host-a/cfg//HBM2_8Gb_x128.ini
+PIM-Config: Memory Protocol: HBM
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BITSIMD_V_AP
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 16
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate every two subarrays as a single core
+PIM-Info: Created performance energy model for bit-serial PIM
+PIM-Info: Created PIM device with 10240 cores of 8192 rows and 8192 columns.
+PIM-Info: Created thread pool with 15 threads.
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BITSIMD_V_AP
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 10240
+        Number of Rows per Core : 8192
+        Number of Cols per Core : 8192
+                Typical Rank BW : 285.000000 GB/s
+                  Row Read (ns) : 47.000000
+                 Row Write (ns) : 47.000000
+                      tCCD (ns) : 2.000000
+Data Copy Stats:
+                                Host to Device : 1399680000 bytes
+                                Device to Host : 0 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 1399680000 bytes       0.457387 ms Estimated Runtime       0.603754 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                            eq_scalar.uint8.v :        768       2.262528     533.516358     671.615920   76.58    9.57   13.85
+                                redsum.bool.v :        768       4.084112     813.230531     440.610708    5.30    0.00   94.70
+                              TOTAL --------- :       1536       6.346640    1346.746889     532.123865   40.94    4.79   54.27
+----------------------------------------
+	Command being timed: "./PIMbench/histogram/PIM/hist.out -i hipeac/results/host-a/data/image_21600x21600.bmp -c hipeac/results/host-a/cfg/PIMeval_HBM2_BitSerial_Rank10.cfg"
+	User time (seconds): 80161.40
+	System time (seconds): 177.64
+	Percent of CPU this job got: 1500%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:29:14
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6862996
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2471108
+	Voluntary context switches: 68465190
+	Involuntary context switches: 6646237
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+# EXIT: 0  WALL_S: 5354

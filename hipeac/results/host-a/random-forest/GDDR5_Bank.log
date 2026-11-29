@@ -1,0 +1,73 @@
+# CMD: ./PIMbench/random-forest/PIM/rf.out -n 2000 -c hipeac/results/host-a/cfg/PIMeval_GDDR5_Bank_Rank10.cfg
+# MEM: GDDR5
+# ENERGY_MODEL: fix1+fix2
+# SCALE: 1
+# ANALYSIS_MODE: 1
+# NOTE: 2k trees; depth/size left at repo defaults
+PIM-Warning: Running analysis only mode. Ignoring computation for fast performance and energy analysis.
+----------------------------------------
+PIM-Config: Debug Flags = 0x0
+PIM-Config: Simulator Config File: hipeac/results/host-a/cfg/PIMeval_GDDR5_Bank_Rank10.cfg
+PIM-Config: Memory Config File: hipeac/results/host-a/cfg//GDDR5_8Gb_x32.ini
+PIM-Config: Memory Protocol: GDDR
+PIM-Config: Current Device = PIM_FUNCTIONAL, Simulation Target = PIM_DEVICE_BANK_LEVEL
+PIM-Config: #ranks = 10, #banksPerRank = 128, #subarraysPerBank = 16, #rowsPerSubarray = 4096, #colsPerSubarray = 8192
+PIM-Config: Number of Threads = 16
+PIM-Config: Load Balanced = 1
+----------------------------------------
+PIM-Info: Aggregate all subarrays within a bank as a single core
+PIM-Info: Created performance energy model for bank-level PIM
+PIM-Info: Created PIM device with 1280 cores of 65536 rows and 8192 columns.
+PIM-Info: Created thread pool with 15 threads.
+----------------------------------------
+PIM Params:
+           PIM Device Type Enum : PIM_FUNCTIONAL
+          PIM Simulation Target : PIM_DEVICE_BANK_LEVEL
+ Rank, Bank, Subarray, Row, Col : 10, 128, 16, 4096, 8192
+            Number of PIM Cores : 1280
+        Number of Rows per Core : 65536
+        Number of Cols per Core : 8192
+                Typical Rank BW : 25.600000 GB/s
+                  Row Read (ns) : 53.360000
+                 Row Write (ns) : 53.360000
+                      tCCD (ns) : 1.334000
+Data Copy Stats:
+                                Host to Device : 7680000 bytes
+                                Device to Host : 8000 bytes
+                              Device to Device : 0 bytes
+                               TOTAL --------- : 7688000 bytes       0.027969 ms Estimated Runtime       0.102366 mj Estimated Energy
+PIM Command Stats:
+                                      PIM-CMD :        CNT    Runtime(ms)     Energy(mJ)         GOPS/W      %R      %W      %L
+                                   and.bool.h :          9       0.001480       0.040966      14.060502   66.10   33.66    0.24
+                              copy_o2o.bool.h :          1       0.000111       0.003030       0.000000   50.00   50.00    0.00
+                                   eq.int32.h :         10       0.002006       0.093956       6.811703   60.18   33.58    6.23
+                                   lt.int32.h :         10       0.002006       0.093956       6.811703   60.18   33.58    6.23
+                                    or.bool.h :         10       0.001645       0.045518      14.060502   66.10   33.66    0.24
+                              TOTAL --------- :         40       0.007248       0.277425       8.997014   62.74   34.03    3.23
+----------------------------------------
+Host elapsed time for preprocessing: 0.939 ms.
+Host elapsed time: 0.011 ms.
+	Command being timed: "./PIMbench/random-forest/PIM/rf.out -n 2000 -c hipeac/results/host-a/cfg/PIMeval_GDDR5_Bank_Rank10.cfg"
+	User time (seconds): 0.01
+	System time (seconds): 0.01
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.02
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 36624
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 8373
+	Voluntary context switches: 16
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+# EXIT: 0  WALL_S: 0
